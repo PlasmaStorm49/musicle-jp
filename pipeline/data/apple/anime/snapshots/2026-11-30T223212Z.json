@@ -1,0 +1,777 @@
+{
+  "anime": [
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 64,
+      "name": "Rozen Maiden",
+      "season": "fall",
+      "series": [
+        {
+          "name": "Rozen Maiden",
+          "slug": "rozen_maiden"
+        }
+      ],
+      "slug": "rozen_maiden",
+      "synonyms": [],
+      "themes": [
+        {
+          "artists": [
+            "ALI PROJECT"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 5
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Kinjirareta Asobi",
+          "stats": {
+            "animethemes": 113,
+            "anisongdb": 50.0
+          },
+          "track": "1588712852",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "refio",
+            "Haruka Shimotsuki"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "Tomei Shelter",
+          "stats": {
+            "animethemes": 21,
+            "anisongdb": 23.0
+          },
+          "track": null,
+          "type": "ED"
+        }
+      ],
+      "year": 2004
+    },
+    {
+      "levels": {
+        "mal": 3
+      },
+      "malId": 61323,
+      "name": "Ao no Hako Season 2",
+      "season": "fall",
+      "series": [
+        {
+          "name": "Ao no Hako",
+          "slug": "ao_no_hako"
+        }
+      ],
+      "slug": "ao_no_hako_season_2",
+      "synonyms": [
+        "Blue Box Season 2",
+        "アオのハコ Season２"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "aiko"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Anata no Hana no Iro",
+          "stats": {
+            "animethemes": 20,
+            "anisongdb": 33.0
+          },
+          "track": "6813320397",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Elsewhere Kikou",
+            "エルスウェア紀行"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "blue in",
+          "stats": {
+            "animethemes": 13,
+            "anisongdb": 27.0
+          },
+          "track": "6810983457",
+          "type": "ED"
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 55830,
+      "name": "Fate/strange Fake",
+      "season": "winter",
+      "series": [
+        {
+          "name": "Fate",
+          "slug": "fate"
+        }
+      ],
+      "slug": "fatestrange_fake",
+      "synonyms": [],
+      "themes": [
+        {
+          "artists": [
+            "SawanoHiroyuki[nZk]",
+            "Jean-Ken Johnny",
+            "TAKUMA"
+          ],
+          "levels": {
+            "animethemes": 6,
+            "anisongdb": 5
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "PROVANT",
+          "stats": {
+            "animethemes": 151,
+            "anisongdb": 54.0
+          },
+          "track": "1858500507",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "13.3g"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Senzaiteki na Ai",
+          "stats": {
+            "animethemes": 66,
+            "anisongdb": 45.0
+          },
+          "track": "1863631438",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Yosh"
+          ],
+          "levels": {
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "BELONG",
+          "stats": {
+            "anisongdb": 31.0
+          },
+          "track": "1537910549",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Benjamin & mpi"
+          ],
+          "levels": {
+            "anisongdb": 5
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "THE COIL",
+          "stats": {
+            "anisongdb": 51.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Mica Caldito"
+          ],
+          "levels": {
+            "anisongdb": 3
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "AVALONIAN",
+          "stats": {
+            "anisongdb": 30.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Sophia Nicole"
+          ],
+          "levels": {
+            "anisongdb": 3
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "CURTSY",
+          "stats": {
+            "anisongdb": 35.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Laco"
+          ],
+          "levels": {
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "red",
+          "stats": {
+            "anisongdb": 29.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "SennaRin"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "SYRINGE -reprise-",
+          "stats": {
+            "anisongdb": 19.0
+          },
+          "track": null,
+          "type": "IN"
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 11123,
+      "name": "Sekaiichi Hatsukoi 2",
+      "season": "fall",
+      "series": [
+        {
+          "name": "Junjou Romantica",
+          "slug": "junjou_romantica"
+        }
+      ],
+      "slug": "sekaiichi_hatsukoi_2",
+      "synonyms": [
+        "Sekai Ichi Hatsukoi - The World's Greatest First Love Season 2",
+        "世界一初恋 2",
+        "Sekai Ichi Hatsukoi - The World's Greatest First Love"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Shuhei Kita"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Sekai no Hate ni Kimi ga Itemo",
+          "stats": {
+            "animethemes": 18,
+            "anisongdb": 23.0
+          },
+          "track": "1498012367",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Sakura Merry-Men"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Aikotoba",
+          "stats": {
+            "animethemes": 11,
+            "anisongdb": 21.0
+          },
+          "track": "1498012477",
+          "type": "ED"
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 55265,
+      "name": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "season": "spring",
+      "series": [
+        {
+          "name": "Tensei Kizoku, Kantei Skill de Nariagaru",
+          "slug": "tensei_kizoku_kantei_skill_de_nariagaru"
+        }
+      ],
+      "slug": "tensei_kizoku_kantei_skill_de_nariagaru",
+      "synonyms": [
+        "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+        "転生貴族、鑑定スキルで成り上がる",
+        "KanteiSkill"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "TRUE"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Blue Days",
+          "stats": {
+            "animethemes": 78,
+            "anisongdb": 33.0
+          },
+          "track": "1737146850",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Kana Hanazawa",
+            "花澤香菜"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 3
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "Finally",
+          "stats": {
+            "animethemes": 22,
+            "anisongdb": 31.0
+          },
+          "track": null,
+          "type": "ED"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 31251,
+      "name": "Mobile Suit Gundam: Iron-Blooded Orphans",
+      "season": "fall",
+      "series": [
+        {
+          "name": "Mobile Suit Gundam",
+          "slug": "gundam"
+        }
+      ],
+      "slug": "mobile_suit_gundam_iron_blooded_orphans",
+      "synonyms": [
+        "Mobile Suit GUNDAM Iron Blooded Orphans",
+        "機動戦士ガンダム 鉄血のオルフェンズ",
+        "Kidou Senshi Gundam: Tekketsu no Orphans",
+        "G-Tekketsu"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "MAN WITH A MISSION"
+          ],
+          "levels": {
+            "animethemes": 7,
+            "anisongdb": 6
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "Raise your flag",
+          "stats": {
+            "animethemes": 236,
+            "anisongdb": 64.0
+          },
+          "track": "1537455214",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "BLUE ENCOUNT"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "Survivor",
+          "stats": {
+            "animethemes": 112,
+            "anisongdb": 41.0
+          },
+          "track": "1536460740",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "MISIA"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "Orphans no Namida",
+          "stats": {
+            "animethemes": 75,
+            "anisongdb": 35.0
+          },
+          "track": "1536016102",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "TRUE"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "STEEL -Tekketsu no Kizuna",
+          "stats": {
+            "animethemes": 39,
+            "anisongdb": 24.0
+          },
+          "track": "1085053383",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Yuuko Suzuhana"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 1
+          },
+          "result": "no-artist",
+          "sequence": 3,
+          "song": "Senka no Tomoshibi",
+          "stats": {
+            "animethemes": 13,
+            "anisongdb": 16.0
+          },
+          "track": null,
+          "type": "ED"
+        }
+      ],
+      "year": 2015
+    }
+  ],
+  "artists": {
+    "1037234138": {
+      "artistName": "Mica Caldito"
+    },
+    "1139014441": {
+      "artistName": "TRUE"
+    },
+    "1518514196": {
+      "artistName": "Sophia Nicole"
+    },
+    "1529421002": {
+      "artistName": "Elsewhere-KIKOU"
+    },
+    "1571060301": {
+      "artistName": "13.3g"
+    },
+    "160531526": {
+      "artistName": "SAKURA MERRY MEN"
+    },
+    "164283721": {
+      "artistName": "MISIA"
+    },
+    "1723126725": {
+      "artistName": "Sophia Nicole"
+    },
+    "1837172298": {
+      "artistName": "Refio"
+    },
+    "1895228145": {
+      "artistName": "Sophia Nicole"
+    },
+    "298383252": {
+      "artistName": "BLUE ENCOUNT"
+    },
+    "339140423": {
+      "artistName": "Shuhei Kita"
+    },
+    "424817976": {
+      "artistName": "MAN WITH A MISSION"
+    },
+    "514215772": {
+      "artistName": "Jean-Ken Johnny"
+    },
+    "635154255": {
+      "artistName": "aiko"
+    },
+    "75163978": {
+      "artistName": "ALI PROJECT"
+    },
+    "912316913": {
+      "artistName": "SawanoHiroyuki[nZk]"
+    }
+  },
+  "fetchedAt": "2026-11-30T22:32:12Z",
+  "id": "2026-11-30T223212Z",
+  "provider": "apple",
+  "resolved": {
+    "13.3g": [
+      "1571060301"
+    ],
+    "Elsewhere Kikou": [
+      "1529421002"
+    ],
+    "Haruka Shimotsuki": [],
+    "Jean-Ken Johnny": [
+      "514215772"
+    ],
+    "MISIA": [
+      "164283721"
+    ],
+    "Mica Caldito": [
+      "1037234138"
+    ],
+    "Sakura Merry-Men": [
+      "160531526"
+    ],
+    "Sophia Nicole": [
+      "1518514196",
+      "1723126725",
+      "1895228145"
+    ],
+    "Yuuko Suzuhana": [],
+    "refio": [
+      "1837172298"
+    ],
+    "エルスウェア紀行": []
+  },
+  "storefront": "jp",
+  "tracks": {
+    "1085053383": {
+      "artistId": "1139014441",
+      "artistName": "TRUE",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e6/dc/4c/e6dc4c3c-2f07-ec86-d54d-1f503e4fe5a3/LACM-14461.jpg/100x100bb.jpg",
+      "collectionId": "1085053380",
+      "collectionName": "STEEL -鉄血の絆- - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/46/6d/47466d44-2d11-f664-4d45-699f1a3d28f0/mzaf_13212223324124921829.plus.aac.p.m4a",
+      "releaseDate": "2016-02-24T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1085053383",
+      "trackName": "STEEL -鉄血の絆-",
+      "trackTimeMillis": 322927,
+      "trackViewUrl": "https://music.apple.com/jp/album/steel-%E9%89%84%E8%A1%80%E3%81%AE%E7%B5%86/1085053380?i=1085053383&uo=4"
+    },
+    "1498012367": {
+      "artistId": "339140423",
+      "artistName": "喜多修平",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/77/23/3d772394-6ef5-b1a4-1887-67fde81ff67c/021838_J.jpg/100x100bb.jpg",
+      "collectionId": "1498012200",
+      "collectionName": "ユメノキセキ",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/7f/46/337f46a6-5292-f8af-6bf7-18e95a58d94f/mzaf_10902693122671173790.plus.aac.p.m4a",
+      "releaseDate": "2011-10-26T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1498012367",
+      "trackName": "世界の果てに君がいても",
+      "trackTimeMillis": 237507,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB%E5%90%9B%E3%81%8C%E3%81%84%E3%81%A6%E3%82%82/1498012200?i=1498012367&uo=4"
+    },
+    "1498012477": {
+      "artistId": "160531526",
+      "artistName": "サクラメリーメン",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/40/74/fe/4074fed1-07dc-a6a0-a355-787050d54a06/021008_J.jpg/100x100bb.jpg",
+      "collectionId": "1498012264",
+      "collectionName": "アイコトバ - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0c/c8/df/0cc8dfeb-998b-7bb9-d5a0-369a1ccc1f71/mzaf_3164391823324669197.plus.aac.p.m4a",
+      "releaseDate": "2011-11-09T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1498012477",
+      "trackName": "アイコトバ",
+      "trackTimeMillis": 256107,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%88%E3%83%90/1498012264?i=1498012477&uo=4"
+    },
+    "1536016102": {
+      "artistId": "164283721",
+      "artistName": "MISIA",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/e2/f5/1de2f58d-2dc5-8889-d709-e3017a50e788/jacket_BVXX00747B00Z_550.jpg/100x100bb.jpg",
+      "collectionId": "1536016101",
+      "collectionName": "オルフェンズの涙 - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/bb/24/2cbb24b2-b50b-1042-1cc7-65b25356db3c/mzaf_11559288737955674189.plus.aac.p.m4a",
+      "releaseDate": "2015-11-25T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1536016102",
+      "trackName": "オルフェンズの涙",
+      "trackTimeMillis": 306213,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AB%E3%83%95%E3%82%A7%E3%83%B3%E3%82%BA%E3%81%AE%E6%B6%99/1536016101?i=1536016102&uo=4"
+    },
+    "1536460740": {
+      "artistId": "298383252",
+      "artistName": "BLUE ENCOUNT",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/d2/1d/b8d21d64-81c6-8915-a128-d7aafc27ca9b/jacket_KSCL02705B00Z_550.jpg/100x100bb.jpg",
+      "collectionId": "1536460739",
+      "collectionName": "Survivor - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/eb/86/adeb860d-e481-4a60-6918-c9cb0c6c7187/mzaf_9825622950268697705.plus.aac.p.m4a",
+      "releaseDate": "2016-03-09T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1536460740",
+      "trackName": "Survivor",
+      "trackTimeMillis": 221133,
+      "trackViewUrl": "https://music.apple.com/jp/album/survivor/1536460739?i=1536460740&uo=4"
+    },
+    "1537455214": {
+      "artistId": "424817976",
+      "artistName": "MAN WITH A MISSION",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/61/89/17/6189176b-3354-3365-c424-80f06cc47fd6/jacket_SRCL08933B00Z_550.jpg/100x100bb.jpg",
+      "collectionId": "1537455213",
+      "collectionName": "Raise your flag - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/ea/e6/7beae607-21b3-5361-c887-32476915831f/mzaf_1753185588529556831.plus.aac.p.m4a",
+      "releaseDate": "2015-10-14T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1537455214",
+      "trackName": "Raise your flag",
+      "trackTimeMillis": 247000,
+      "trackViewUrl": "https://music.apple.com/jp/album/raise-your-flag/1537455213?i=1537455214&uo=4"
+    },
+    "1537910549": {
+      "artistId": "912316913",
+      "artistName": "SawanoHiroyuki[nZk]",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/57/13/015713a2-a237-9f11-51c7-2c19a5acc32a/jacket_VVXX00548B00Z_550.jpg/100x100bb.jpg",
+      "collectionId": "1537910548",
+      "collectionName": "BELONG (feat. Yosh) - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/92/d8/d892d8ac-5cf8-3d99-ac3b-1e16f07356e6/mzaf_14533882401470847369.plus.aac.p.m4a",
+      "releaseDate": "2020-03-08T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1537910549",
+      "trackName": "BELONG (feat. Yosh)",
+      "trackTimeMillis": 230187,
+      "trackViewUrl": "https://music.apple.com/jp/album/belong-feat-yosh/1537910548?i=1537910549&uo=4"
+    },
+    "1588712852": {
+      "artistId": "75163978",
+      "artistName": "ALI PROJECT",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2d/f8/91/2df89162-f2fd-d39d-88a8-de344925d403/LHCM-1001.jpg/100x100bb.jpg",
+      "collectionId": "1588712851",
+      "collectionName": "禁じられた遊び - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/45/b4/7145b44e-de25-2f4f-3b87-e123d5ea0eec/mzaf_11669524689597368668.plus.aac.p.m4a",
+      "releaseDate": "2004-10-22T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1588712852",
+      "trackName": "禁じられた遊び",
+      "trackTimeMillis": 267253,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E7%A6%81%E3%81%98%E3%82%89%E3%82%8C%E3%81%9F%E9%81%8A%E3%81%B3/1588712851?i=1588712852&uo=4"
+    },
+    "1737146850": {
+      "artistId": "1139014441",
+      "artistName": "TRUE",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/3d/12/4a3d127b-4660-70d1-2394-a0fe7bb6d9f0/4540774739486.jpg/100x100bb.jpg",
+      "collectionId": "1737146849",
+      "collectionName": "ブルーデイズ - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/e6/d1/17e6d11b-6386-7c51-9d22-43f013ea8937/mzaf_13646894624913722604.plus.aac.p.m4a",
+      "releaseDate": "2024-04-08T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1737146850",
+      "trackName": "ブルーデイズ",
+      "trackTimeMillis": 187901,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA/1737146849?i=1737146850&uo=4"
+    },
+    "1858500507": {
+      "artistId": "912316913",
+      "artistName": "SawanoHiroyuki[nZk]",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/ac/ed/aeaced0e-4b09-9825-32f6-8b79eaa1bc32/4547366793970.jpg/100x100bb.jpg",
+      "collectionId": "1858500506",
+      "collectionName": "PROVANT - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/22/5d/b0225d90-c009-0fd4-c4f1-080d17877ff6/mzaf_18368694807167727659.plus.aac.p.m4a",
+      "releaseDate": "2026-01-04T08:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1858500507",
+      "trackName": "PROVANT (feat. Jean-Ken Johnny & TAKUMA)",
+      "trackTimeMillis": 170994,
+      "trackViewUrl": "https://music.apple.com/jp/album/provant-feat-jean-ken-johnny-takuma/1858500506?i=1858500507&uo=4"
+    },
+    "1863631438": {
+      "artistId": "1571060301",
+      "artistName": "13.3g",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/d8/8e/45d88ec0-60dc-a2c6-aaca-55cfc5962b94/4547366793949.jpg/100x100bb.jpg",
+      "collectionId": "1863631436",
+      "collectionName": "潜在的なアイ - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/b5/41/ccb541b4-796e-8803-953f-0ffc9b58a4f3/mzaf_11466603804998101557.plus.aac.p.m4a",
+      "releaseDate": "2026-01-11T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1863631438",
+      "trackName": "潜在的なアイ",
+      "trackTimeMillis": 206279,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E6%BD%9C%E5%9C%A8%E7%9A%84%E3%81%AA%E3%82%A2%E3%82%A4/1863631436?i=1863631438&uo=4"
+    },
+    "6810983457": {
+      "artistId": "1529421002",
+      "artistName": "エルスウェア紀行",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/4d/25/c24d25c2-3b1e-4410-31a5-f9de45f5a77b/4517331102007.jpg/100x100bb.jpg",
+      "collectionId": "6810983447",
+      "collectionName": "blue in - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/1b/2a/9c1b2a7f-536d-dae9-90a2-d677ea30cf87/mzaf_11507363045362583101.plus.aac.p.m4a",
+      "releaseDate": "2026-10-05T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "6810983457",
+      "trackName": "blue in",
+      "trackTimeMillis": 233400,
+      "trackViewUrl": "https://music.apple.com/jp/album/blue-in/6810983447?i=6810983457&uo=4"
+    },
+    "6813320397": {
+      "artistId": "635154255",
+      "artistName": "aiko",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/bb/d2/ccbbd243-dd6f-4913-cb2d-ff86f7377e70/28897.jpg/100x100bb.jpg",
+      "collectionId": "6813318544",
+      "collectionName": "最後に熱い日々を狂わしき想いで",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/4b/de/c24bde06-939d-d707-e477-a93fd315f2f3/mzaf_8399683614149580354.plus.aac.p.m4a",
+      "releaseDate": "2026-10-02T07:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "6813320397",
+      "trackName": "あなたの花の色",
+      "trackTimeMillis": 240867,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%8A%B1%E3%81%AE%E8%89%B2/6813318544?i=6813320397&uo=4"
+    }
+  }
+}

@@ -781,6 +781,19 @@
       "type": "ep"
     },
     {
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e6/dc/4c/e6dc4c3c-2f07-ec86-d54d-1f503e4fe5a3/LACM-14461.jpg/300x300bb.jpg",
+      "id": "apple:al:1085053380",
+      "latinSource": null,
+      "releaseDate": "2016-02-24",
+      "title": "STEEL -鉄血の絆- - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
       "artistDisplay": "加治ひとみ",
       "artistIds": [
         "apple:ar:1005384845"
@@ -4292,6 +4305,32 @@
       "type": "ep"
     },
     {
+      "artistDisplay": "喜多修平",
+      "artistIds": [
+        "apple:ar:339140423"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/77/23/3d772394-6ef5-b1a4-1887-67fde81ff67c/021838_J.jpg/300x300bb.jpg",
+      "id": "apple:al:1498012200",
+      "latinSource": null,
+      "releaseDate": "2011-10-26",
+      "title": "ユメノキセキ",
+      "titleLatin": null,
+      "type": "album"
+    },
+    {
+      "artistDisplay": "サクラメリーメン",
+      "artistIds": [
+        "apple:ar:160531526"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/40/74/fe/4074fed1-07dc-a6a0-a355-787050d54a06/021008_J.jpg/300x300bb.jpg",
+      "id": "apple:al:1498012264",
+      "latinSource": null,
+      "releaseDate": "2011-11-09",
+      "title": "アイコトバ - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
       "artistDisplay": "結城アイラ",
       "artistIds": [
         "apple:ar:338981676"
@@ -5512,6 +5551,19 @@
       "title": "AS ONE",
       "titleLatin": null,
       "type": "album"
+    },
+    {
+      "artistDisplay": "MISIA",
+      "artistIds": [
+        "apple:ar:164283721"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/e2/f5/1de2f58d-2dc5-8889-d709-e3017a50e788/jacket_BVXX00747B00Z_550.jpg/300x300bb.jpg",
+      "id": "apple:al:1536016101",
+      "latinSource": null,
+      "releaseDate": "2015-11-25",
+      "title": "オルフェンズの涙 - Single",
+      "titleLatin": null,
+      "type": "single"
     },
     {
       "artistDisplay": "さユり",
@@ -6981,6 +7033,19 @@
       "title": "Steppin' out - EP",
       "titleLatin": null,
       "type": "ep"
+    },
+    {
+      "artistDisplay": "BLUE ENCOUNT",
+      "artistIds": [
+        "apple:ar:298383252"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/d2/1d/b8d21d64-81c6-8915-a128-d7aafc27ca9b/jacket_KSCL02705B00Z_550.jpg/300x300bb.jpg",
+      "id": "apple:al:1536460739",
+      "latinSource": null,
+      "releaseDate": "2016-03-09",
+      "title": "Survivor - Single",
+      "titleLatin": null,
+      "type": "single"
     },
     {
       "artistDisplay": "ASIAN KUNG-FU GENERATION",
@@ -8609,6 +8674,19 @@
       "type": "ep"
     },
     {
+      "artistDisplay": "MAN WITH A MISSION",
+      "artistIds": [
+        "apple:ar:424817976"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/61/89/17/6189176b-3354-3365-c424-80f06cc47fd6/jacket_SRCL08933B00Z_550.jpg/300x300bb.jpg",
+      "id": "apple:al:1537455213",
+      "latinSource": null,
+      "releaseDate": "2015-10-14",
+      "title": "Raise your flag - EP",
+      "titleLatin": null,
+      "type": "ep"
+    },
+    {
       "artistDisplay": "sumika",
       "artistIds": [
         "apple:ar:586120102"
@@ -9387,6 +9465,19 @@
       "latinSource": null,
       "releaseDate": "2019-10-07",
       "title": "パパパ - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
+      "artistDisplay": "SawanoHiroyuki[nZk]",
+      "artistIds": [
+        "apple:ar:912316913"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/57/13/015713a2-a237-9f11-51c7-2c19a5acc32a/jacket_VVXX00548B00Z_550.jpg/300x300bb.jpg",
+      "id": "apple:al:1537910548",
+      "latinSource": null,
+      "releaseDate": "2020-03-08",
+      "title": "BELONG (feat. Yosh) - Single",
       "titleLatin": null,
       "type": "single"
     },
@@ -11394,6 +11485,19 @@
       "title": "Get up! Shout! - Single",
       "titleLatin": null,
       "type": "single"
+    },
+    {
+      "artistDisplay": "ALI PROJECT",
+      "artistIds": [
+        "apple:ar:75163978"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2d/f8/91/2df89162-f2fd-d39d-88a8-de344925d403/LHCM-1001.jpg/300x300bb.jpg",
+      "id": "apple:al:1588712851",
+      "latinSource": null,
+      "releaseDate": "2004-10-22",
+      "title": "禁じられた遊び - EP",
+      "titleLatin": null,
+      "type": "ep"
     },
     {
       "artistDisplay": "ALI PROJECT",
@@ -14415,6 +14519,19 @@
       "title": "Reflection",
       "titleLatin": null,
       "type": "album"
+    },
+    {
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/3d/12/4a3d127b-4660-70d1-2394-a0fe7bb6d9f0/4540774739486.jpg/300x300bb.jpg",
+      "id": "apple:al:1737146849",
+      "latinSource": null,
+      "releaseDate": "2024-04-08",
+      "title": "ブルーデイズ - Single",
+      "titleLatin": null,
+      "type": "single"
     },
     {
       "artistDisplay": "来栖りん",
@@ -17594,6 +17711,19 @@
       "type": "album"
     },
     {
+      "artistDisplay": "SawanoHiroyuki[nZk]",
+      "artistIds": [
+        "apple:ar:912316913"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/ac/ed/aeaced0e-4b09-9825-32f6-8b79eaa1bc32/4547366793970.jpg/300x300bb.jpg",
+      "id": "apple:al:1858500506",
+      "latinSource": null,
+      "releaseDate": "2026-01-04",
+      "title": "PROVANT - EP",
+      "titleLatin": null,
+      "type": "ep"
+    },
+    {
       "artistDisplay": "King Gnu",
       "artistIds": [
         "apple:ar:1258439196"
@@ -17644,6 +17774,19 @@
       "title": "The Story of Us - Single",
       "titleLatin": null,
       "type": "single"
+    },
+    {
+      "artistDisplay": "13.3g",
+      "artistIds": [
+        "apple:ar:1571060301"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/d8/8e/45d88ec0-60dc-a2c6-aaca-55cfc5962b94/4547366793949.jpg/300x300bb.jpg",
+      "id": "apple:al:1863631436",
+      "latinSource": null,
+      "releaseDate": "2026-01-11",
+      "title": "潜在的なアイ - EP",
+      "titleLatin": null,
+      "type": "ep"
     },
     {
       "artistDisplay": "ちゃんみな",
@@ -20159,6 +20302,19 @@
       "type": "ep"
     },
     {
+      "artistDisplay": "エルスウェア紀行",
+      "artistIds": [
+        "apple:ar:1529421002"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/4d/25/c24d25c2-3b1e-4410-31a5-f9de45f5a77b/4517331102007.jpg/300x300bb.jpg",
+      "id": "apple:al:6810983447",
+      "latinSource": null,
+      "releaseDate": "2026-10-05",
+      "title": "blue in - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
       "artistDisplay": "PompadollS",
       "artistIds": [
         "apple:ar:1725916783"
@@ -20170,6 +20326,19 @@
       "title": "コンテンポラリーダンス - Single",
       "titleLatin": null,
       "type": "single"
+    },
+    {
+      "artistDisplay": "aiko",
+      "artistIds": [
+        "apple:ar:635154255"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/bb/d2/ccbbd243-dd6f-4913-cb2d-ff86f7377e70/28897.jpg/300x300bb.jpg",
+      "id": "apple:al:6813318544",
+      "latinSource": null,
+      "releaseDate": "2026-10-02",
+      "title": "最後に熱い日々を狂わしき想いで",
+      "titleLatin": null,
+      "type": "album"
     },
     {
       "artistDisplay": "pe'zmoku",
@@ -22522,6 +22691,12 @@
       "nameLatin": "Miki Sato"
     },
     {
+      "id": "apple:ar:1529421002",
+      "latinSource": "provider",
+      "name": "エルスウェア紀行",
+      "nameLatin": "Elsewhere-KIKOU"
+    },
+    {
       "id": "apple:ar:1529999013",
       "latinSource": null,
       "name": "ano",
@@ -22636,6 +22811,12 @@
       "nameLatin": null
     },
     {
+      "id": "apple:ar:1571060301",
+      "latinSource": null,
+      "name": "13.3g",
+      "nameLatin": null
+    },
+    {
       "id": "apple:ar:1573712971",
       "latinSource": "provider",
       "name": "スーパーちょろゴンず",
@@ -22682,6 +22863,12 @@
       "latinSource": null,
       "name": "little by little",
       "nameLatin": null
+    },
+    {
+      "id": "apple:ar:160531526",
+      "latinSource": "provider",
+      "name": "サクラメリーメン",
+      "nameLatin": "SAKURA MERRY MEN"
     },
     {
       "id": "apple:ar:160606126",
@@ -22735,6 +22922,12 @@
       "id": "apple:ar:1637867267",
       "latinSource": null,
       "name": "shela",
+      "nameLatin": null
+    },
+    {
+      "id": "apple:ar:164283721",
+      "latinSource": null,
+      "name": "MISIA",
       "nameLatin": null
     },
     {
@@ -26350,7 +26543,7 @@
       "nameLatin": null
     }
   ],
-  "catalogVersion": "2026-11-23.b34be84a",
+  "catalogVersion": "2026-11-30.0639bdee",
   "franchises": [
     {
       "id": "anime:fr:100_man_no_inochi_no_ue_ni_ore_wa_tatteiru",
@@ -26621,8 +26814,11 @@
       "name": "Ao no Hako",
       "search": [
         "aonohako",
+        "aonohakoseason2",
         "bluebox",
-        "あおのはこ"
+        "blueboxseason2",
+        "あおのはこ",
+        "あおのはこseason2"
       ]
     },
     {
@@ -27784,6 +27980,7 @@
         "fatestaynightsunlimitedbladeworks2015",
         "fatestaynightsunlimitedbladeworks2ndseason",
         "fatestaynightsunlimitedbladeworkstv",
+        "fatestrangefake",
         "fatezero",
         "fatezero2ndseason",
         "fatezero2ndしーずん",
@@ -28223,6 +28420,17 @@
       "name": "Guilty Crown",
       "search": [
         "guilchcrown"
+      ]
+    },
+    {
+      "id": "anime:fr:gundam",
+      "name": "Mobile Suit Gundam",
+      "search": [
+        "gtekketsu",
+        "kidosenshigundamtekketsunorphans",
+        "mobilesuitgundam",
+        "mobilesuitgundamironblodedorphans",
+        "機動戦士がんだむ鉄血のおるふぇんず"
       ]
     },
     {
@@ -28913,6 +29121,17 @@
         "呪術廻戦0",
         "呪術廻戦死滅回游前編",
         "呪術廻戦第2期"
+      ]
+    },
+    {
+      "id": "anime:fr:junjou_romantica",
+      "name": "Junjou Romantica",
+      "search": [
+        "junjoromanchica",
+        "sekaichihatsukoi2",
+        "sekaichihatsukoitheworldsgreatestfirstlove",
+        "sekaichihatsukoitheworldsgreatestfirstloveseason2",
+        "世界一初恋2"
       ]
     },
     {
@@ -30883,6 +31102,13 @@
       ]
     },
     {
+      "id": "anime:fr:rozen_maiden",
+      "name": "Rozen Maiden",
+      "search": [
+        "rozenmaiden"
+      ]
+    },
+    {
       "id": "anime:fr:rurouni_kenshin",
       "name": "Rurouni Kenshin",
       "search": [
@@ -31713,6 +31939,16 @@
       ]
     },
     {
+      "id": "anime:fr:tensei_kizoku_kantei_skill_de_nariagaru",
+      "name": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "search": [
+        "asareincarnatedaristocrachillusemyappraisalskilltoriseintheworld",
+        "kanteiskill",
+        "tenseikizokukanteiskilldenariagaru",
+        "転生貴族鑑定すきるで成り上がる"
+      ]
+    },
+    {
       "id": "anime:fr:tensei_shitara_ken_deshita",
       "name": "Tensei Shitara Ken Deshita",
       "search": [
@@ -32489,7 +32725,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-23T21:22:08Z",
+  "generatedAt": "2026-11-30T22:32:12Z",
   "provider": "apple",
   "schemaVersion": 1,
   "snapshots": [
@@ -32532,6 +32768,10 @@
     {
       "fetchedAt": "2026-11-23T21:22:08Z",
       "id": "2026-11-23T212208Z"
+    },
+    {
+      "fetchedAt": "2026-11-30T22:32:12Z",
+      "id": "2026-11-30T223212Z"
     }
   ],
   "storefront": "jp",
@@ -36314,6 +36554,61 @@
       "storeUrl": "https://music.apple.com/jp/album/question/1082993317?i=1082993319",
       "title": "QUESTION",
       "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1085053380",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:gundam"
+        ],
+        "themes": [
+          {
+            "anime": "Mobile Suit Gundam: Iron-Blooded Orphans",
+            "cover": {
+              "large": "anime/large-cover/4gcguWgTSTVfQa7u01rIFLhhE4ZJptr4qeG8okoA.jpg",
+              "small": "anime/small-cover/AdhqXkB5OKOL16TqLT0l0RTwUS5vA5Nap76g2oPk.avif"
+            },
+            "sequence": 2,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "durationMs": 322927,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1085053383",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/46/6d/47466d44-2d11-f664-4d45-699f1a3d28f0/mzaf_13212223324124921829.plus.aac.p.m4a"
+      },
+      "releaseDate": "2016-02-24",
+      "search": {
+        "artist": [
+          "true"
+        ],
+        "title": [
+          "steltekketsunokizuna",
+          "stel鉄血の絆"
+        ]
+      },
+      "songKey": "steel鉄血の絆|apple:ar:1139014441",
+      "storeUrl": "https://music.apple.com/jp/album/steel-%E9%89%84%E8%A1%80%E3%81%AE%E7%B5%86/1085053380?i=1085053383",
+      "title": "STEEL -鉄血の絆-",
+      "titleLatin": "STEEL -Tekketsu no Kizuna"
     },
     {
       "albumId": "apple:al:1095921205",
@@ -54001,6 +54296,118 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:1498012200",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:junjou_romantica"
+        ],
+        "themes": [
+          {
+            "anime": "Sekaiichi Hatsukoi 2",
+            "cover": {
+              "large": "anime/large-cover/pGuxzouitlyMn7oNO097xVCjD0NzABfvJoa2MigP.png",
+              "small": "anime/small-cover/kK0YmUVcmWkpqaCz8YY4QocY3m2F5frh3IOfNolY.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "喜多修平",
+      "artistIds": [
+        "apple:ar:339140423"
+      ],
+      "durationMs": 237507,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1498012367",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/7f/46/337f46a6-5292-f8af-6bf7-18e95a58d94f/mzaf_10902693122671173790.plus.aac.p.m4a"
+      },
+      "releaseDate": "2011-10-26",
+      "search": {
+        "artist": [
+          "shuheikita",
+          "喜多修平"
+        ],
+        "title": [
+          "sekainohatenikimigaitemo",
+          "世界の果てに君がいても"
+        ]
+      },
+      "songKey": "世界の果てに君がいても|apple:ar:339140423",
+      "storeUrl": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB%E5%90%9B%E3%81%8C%E3%81%84%E3%81%A6%E3%82%82/1498012200?i=1498012367",
+      "title": "世界の果てに君がいても",
+      "titleLatin": "Sekai no Hate ni Kimi ga Itemo"
+    },
+    {
+      "albumId": "apple:al:1498012264",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:junjou_romantica"
+        ],
+        "themes": [
+          {
+            "anime": "Sekaiichi Hatsukoi 2",
+            "cover": {
+              "large": "anime/large-cover/pGuxzouitlyMn7oNO097xVCjD0NzABfvJoa2MigP.png",
+              "small": "anime/small-cover/kK0YmUVcmWkpqaCz8YY4QocY3m2F5frh3IOfNolY.avif"
+            },
+            "sequence": null,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "サクラメリーメン",
+      "artistIds": [
+        "apple:ar:160531526"
+      ],
+      "durationMs": 256107,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1498012477",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0c/c8/df/0cc8dfeb-998b-7bb9-d5a0-369a1ccc1f71/mzaf_3164391823324669197.plus.aac.p.m4a"
+      },
+      "releaseDate": "2011-11-09",
+      "search": {
+        "artist": [
+          "sakuramerrymen",
+          "さくらめりーめん"
+        ],
+        "title": [
+          "aikotoba",
+          "あいことば"
+        ]
+      },
+      "songKey": "あいことば|apple:ar:160531526",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%88%E3%83%90/1498012264?i=1498012477",
+      "title": "アイコトバ",
+      "titleLatin": "Aikotoba"
+    },
+    {
       "albumId": "apple:al:1498021951",
       "anime": {
         "franchiseIds": [
@@ -59518,6 +59925,61 @@
       "storeUrl": "https://music.apple.com/jp/album/%E6%99%82%E9%96%93%E3%82%88%E6%AD%A2%E3%81%BE%E3%82%8C-feat-seamo/1535994273?i=1535994431",
       "title": "時間よ止まれ (feat. SEAMO)",
       "titleLatin": "Jikan yo Tomare"
+    },
+    {
+      "albumId": "apple:al:1536016101",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:gundam"
+        ],
+        "themes": [
+          {
+            "anime": "Mobile Suit Gundam: Iron-Blooded Orphans",
+            "cover": {
+              "large": "anime/large-cover/4gcguWgTSTVfQa7u01rIFLhhE4ZJptr4qeG8okoA.jpg",
+              "small": "anime/small-cover/AdhqXkB5OKOL16TqLT0l0RTwUS5vA5Nap76g2oPk.avif"
+            },
+            "sequence": 1,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "MISIA",
+      "artistIds": [
+        "apple:ar:164283721"
+      ],
+      "durationMs": 306213,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1536016102",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/bb/24/2cbb24b2-b50b-1042-1cc7-65b25356db3c/mzaf_11559288737955674189.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-11-25",
+      "search": {
+        "artist": [
+          "mishia"
+        ],
+        "title": [
+          "orphansnonamida",
+          "おるふぇんずの涙"
+        ]
+      },
+      "songKey": "おるふぇんずの涙|apple:ar:164283721",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AB%E3%83%95%E3%82%A7%E3%83%B3%E3%82%BA%E3%81%AE%E6%B6%99/1536016101?i=1536016102",
+      "title": "オルフェンズの涙",
+      "titleLatin": "Orphans no Namida"
     },
     {
       "albumId": "apple:al:1536017192",
@@ -65948,6 +66410,60 @@
       "songKey": "steppinout|apple:ar:624956375",
       "storeUrl": "https://music.apple.com/jp/album/steppin-out/1536460245?i=1536460254",
       "title": "Steppin' out",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1536460739",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:gundam"
+        ],
+        "themes": [
+          {
+            "anime": "Mobile Suit Gundam: Iron-Blooded Orphans",
+            "cover": {
+              "large": "anime/large-cover/4gcguWgTSTVfQa7u01rIFLhhE4ZJptr4qeG8okoA.jpg",
+              "small": "anime/small-cover/AdhqXkB5OKOL16TqLT0l0RTwUS5vA5Nap76g2oPk.avif"
+            },
+            "sequence": 2,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "medio",
+          "titulo": "medio"
+        }
+      },
+      "artistDisplay": "BLUE ENCOUNT",
+      "artistIds": [
+        "apple:ar:298383252"
+      ],
+      "durationMs": 221133,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1536460740",
+      "latinSource": null,
+      "popularity": 0.6667,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/eb/86/adeb860d-e481-4a60-6918-c9cb0c6c7187/mzaf_9825622950268697705.plus.aac.p.m4a"
+      },
+      "releaseDate": "2016-03-09",
+      "search": {
+        "artist": [
+          "bluencont"
+        ],
+        "title": [
+          "survivor"
+        ]
+      },
+      "songKey": "survivor|apple:ar:298383252",
+      "storeUrl": "https://music.apple.com/jp/album/survivor/1536460739?i=1536460740",
+      "title": "Survivor",
       "titleLatin": null
     },
     {
@@ -73465,6 +73981,60 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:1537455213",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:gundam"
+        ],
+        "themes": [
+          {
+            "anime": "Mobile Suit Gundam: Iron-Blooded Orphans",
+            "cover": {
+              "large": "anime/large-cover/4gcguWgTSTVfQa7u01rIFLhhE4ZJptr4qeG8okoA.jpg",
+              "small": "anime/small-cover/AdhqXkB5OKOL16TqLT0l0RTwUS5vA5Nap76g2oPk.avif"
+            },
+            "sequence": 1,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "medio",
+          "titulo": "medio"
+        }
+      },
+      "artistDisplay": "MAN WITH A MISSION",
+      "artistIds": [
+        "apple:ar:424817976"
+      ],
+      "durationMs": 247000,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1537455214",
+      "latinSource": null,
+      "popularity": 0.6667,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/ea/e6/7beae607-21b3-5361-c887-32476915831f/mzaf_1753185588529556831.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-10-14",
+      "search": {
+        "artist": [
+          "manwithamisshion"
+        ],
+        "title": [
+          "raiseyorflag"
+        ]
+      },
+      "songKey": "raiseyourflag|apple:ar:424817976",
+      "storeUrl": "https://music.apple.com/jp/album/raise-your-flag/1537455213?i=1537455214",
+      "title": "Raise your flag",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1537460855",
       "anime": {
         "franchiseIds": [
@@ -77194,6 +77764,62 @@
       "storeUrl": "https://music.apple.com/jp/album/%E3%83%91%E3%83%91%E3%83%91/1537909426?i=1537909441",
       "title": "パパパ",
       "titleLatin": "Papapa"
+    },
+    {
+      "albumId": "apple:al:1537910548",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:fate"
+        ],
+        "themes": [
+          {
+            "anime": "Fate/strange Fake",
+            "cover": {
+              "large": "anime/large-cover/i7gidroOokt2g6WSQPCB1KuqYyuhR4lklXXbAOEo.png",
+              "small": "anime/small-cover/WM4KKs4zNcADXoVfeoOpKD1aIPGhBMUyBkzHPnmS.avif"
+            },
+            "sequence": 1,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "SawanoHiroyuki[nZk]",
+      "artistIds": [
+        "apple:ar:912316913"
+      ],
+      "durationMs": 230187,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1537910549",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/92/d8/d892d8ac-5cf8-3d99-ac3b-1e16f07356e6/mzaf_14533882401470847369.plus.aac.p.m4a"
+      },
+      "releaseDate": "2020-03-08",
+      "search": {
+        "artist": [
+          "sawanohiroyukinzk",
+          "yosh"
+        ],
+        "title": [
+          "belong",
+          "belongfeachosh"
+        ]
+      },
+      "songKey": "belong|apple:ar:912316913",
+      "storeUrl": "https://music.apple.com/jp/album/belong-feat-yosh/1537910548?i=1537910549",
+      "title": "BELONG (feat. Yosh)",
+      "titleLatin": null
     },
     {
       "albumId": "apple:al:1537923438",
@@ -87242,6 +87868,61 @@
       "storeUrl": "https://music.apple.com/jp/album/get-up-shout/1588677745?i=1588677746",
       "title": "Get up! Shout!",
       "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1588712851",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:rozen_maiden"
+        ],
+        "themes": [
+          {
+            "anime": "Rozen Maiden",
+            "cover": {
+              "large": "anime/large-cover/Lpu84RahoEcI3khQBxtlaZVPnGNLou8mlzRYrnRP.png",
+              "small": "anime/small-cover/3jc4SU0I08fm5JdzaluE58p0IrsRhbtvfNBEvILP.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "medio",
+          "titulo": "medio"
+        }
+      },
+      "artistDisplay": "ALI PROJECT",
+      "artistIds": [
+        "apple:ar:75163978"
+      ],
+      "durationMs": 267253,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1588712852",
+      "latinSource": "provider",
+      "popularity": 0.6667,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/45/b4/7145b44e-de25-2f4f-3b87-e123d5ea0eec/mzaf_11669524689597368668.plus.aac.p.m4a"
+      },
+      "releaseDate": "2004-10-22",
+      "search": {
+        "artist": [
+          "aliproject"
+        ],
+        "title": [
+          "kinjiraretasobi",
+          "禁じられた遊び"
+        ]
+      },
+      "songKey": "禁じられた遊び|apple:ar:75163978",
+      "storeUrl": "https://music.apple.com/jp/album/%E7%A6%81%E3%81%98%E3%82%89%E3%82%8C%E3%81%9F%E9%81%8A%E3%81%B3/1588712851?i=1588712852",
+      "title": "禁じられた遊び",
+      "titleLatin": "Kinjirareta Asobi"
     },
     {
       "albumId": "apple:al:1588713883",
@@ -100989,6 +101670,61 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:1737146849",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:tensei_kizoku_kantei_skill_de_nariagaru"
+        ],
+        "themes": [
+          {
+            "anime": "Tensei Kizoku, Kantei Skill de Nariagaru",
+            "cover": {
+              "large": "anime/large-cover/hSM2M6Ub9OUgjIFyHwQAgcek7jvpT81zYgzi8q5h.jpg",
+              "small": "anime/small-cover/H6ZueAWax7dXThjFW5J7HwFNZUReEoLd3fLbQ2ty.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "durationMs": 187901,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1737146850",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/e6/d1/17e6d11b-6386-7c51-9d22-43f013ea8937/mzaf_13646894624913722604.plus.aac.p.m4a"
+      },
+      "releaseDate": "2024-04-08",
+      "search": {
+        "artist": [
+          "true"
+        ],
+        "title": [
+          "bluedays",
+          "ぶるーでいず"
+        ]
+      },
+      "songKey": "ぶるーでいず|apple:ar:1139014441",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA/1737146849?i=1737146850",
+      "title": "ブルーデイズ",
+      "titleLatin": "Blue Days"
+    },
+    {
       "albumId": "apple:al:1737148295",
       "anime": {
         "franchiseIds": [
@@ -106296,7 +107032,7 @@
           }
         ],
         "tiers": {
-          "musica": "facil",
+          "musica": "medio",
           "titulo": "medio"
         }
       },
@@ -106312,7 +107048,7 @@
       "explicit": false,
       "id": "apple:tr:1768218701",
       "latinSource": null,
-      "popularity": 1.0,
+      "popularity": 0.6667,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -116656,6 +117392,63 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:1858500506",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:fate"
+        ],
+        "themes": [
+          {
+            "anime": "Fate/strange Fake",
+            "cover": {
+              "large": "anime/large-cover/i7gidroOokt2g6WSQPCB1KuqYyuhR4lklXXbAOEo.png",
+              "small": "anime/small-cover/WM4KKs4zNcADXoVfeoOpKD1aIPGhBMUyBkzHPnmS.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "medio",
+          "titulo": "medio"
+        }
+      },
+      "artistDisplay": "SawanoHiroyuki[nZk]",
+      "artistIds": [
+        "apple:ar:912316913"
+      ],
+      "durationMs": 170994,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1858500507",
+      "latinSource": null,
+      "popularity": 0.6667,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/22/5d/b0225d90-c009-0fd4-c4f1-080d17877ff6/mzaf_18368694807167727659.plus.aac.p.m4a"
+      },
+      "releaseDate": "2026-01-04",
+      "search": {
+        "artist": [
+          "jeankenjohny",
+          "sawanohiroyukinzk",
+          "takuma"
+        ],
+        "title": [
+          "provant",
+          "provantfeatjeankenjohnytakuma"
+        ]
+      },
+      "songKey": "provant|apple:ar:912316913",
+      "storeUrl": "https://music.apple.com/jp/album/provant-feat-jean-ken-johnny-takuma/1858500506?i=1858500507",
+      "title": "PROVANT (feat. Jean-Ken Johnny & TAKUMA)",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1860538546",
       "anime": {
         "franchiseIds": [
@@ -116978,6 +117771,61 @@
       "storeUrl": "https://music.apple.com/jp/album/kill-the-noise/1863580179?i=1863580182",
       "title": "Kill the Noise",
       "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1863631436",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:fate"
+        ],
+        "themes": [
+          {
+            "anime": "Fate/strange Fake",
+            "cover": {
+              "large": "anime/large-cover/i7gidroOokt2g6WSQPCB1KuqYyuhR4lklXXbAOEo.png",
+              "small": "anime/small-cover/WM4KKs4zNcADXoVfeoOpKD1aIPGhBMUyBkzHPnmS.avif"
+            },
+            "sequence": null,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "13.3g",
+      "artistIds": [
+        "apple:ar:1571060301"
+      ],
+      "durationMs": 206279,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1863631438",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/b5/41/ccb541b4-796e-8803-953f-0ffc9b58a4f3/mzaf_11466603804998101557.plus.aac.p.m4a"
+      },
+      "releaseDate": "2026-01-11",
+      "search": {
+        "artist": [
+          "133g"
+        ],
+        "title": [
+          "senzaitekinai",
+          "潜在的なあい"
+        ]
+      },
+      "songKey": "潜在的なあい|apple:ar:1571060301",
+      "storeUrl": "https://music.apple.com/jp/album/%E6%BD%9C%E5%9C%A8%E7%9A%84%E3%81%AA%E3%82%A2%E3%82%A4/1863631436?i=1863631438",
+      "title": "潜在的なアイ",
+      "titleLatin": "Senzaiteki na Ai"
     },
     {
       "albumId": "apple:al:1863631186",
@@ -129638,6 +130486,61 @@
       "titleLatin": "Genki no Shower"
     },
     {
+      "albumId": "apple:al:6810983447",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:ao_no_hako"
+        ],
+        "themes": [
+          {
+            "anime": "Ao no Hako Season 2",
+            "cover": {
+              "large": "anime/large-cover/OPRDtWM1IMmssVihDhfVjLzepmb5GcwskpLWYKcE.jpg",
+              "small": "anime/small-cover/H056nb4RXFszywTJtPNYWCVA6Oxlc4PyMJhQnEFj.avif"
+            },
+            "sequence": null,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "エルスウェア紀行",
+      "artistIds": [
+        "apple:ar:1529421002"
+      ],
+      "durationMs": 233400,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:6810983457",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/1b/2a/9c1b2a7f-536d-dae9-90a2-d677ea30cf87/mzaf_11507363045362583101.plus.aac.p.m4a"
+      },
+      "releaseDate": "2026-10-05",
+      "search": {
+        "artist": [
+          "elsewherekiko",
+          "えるすうぇあ紀行"
+        ],
+        "title": [
+          "bluein"
+        ]
+      },
+      "songKey": "bluein|apple:ar:1529421002",
+      "storeUrl": "https://music.apple.com/jp/album/blue-in/6810983447?i=6810983457",
+      "title": "blue in",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:6811918340",
       "anime": {
         "franchiseIds": [
@@ -129691,6 +130594,61 @@
       "storeUrl": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%9D%E3%83%A9%E3%83%AA%E3%83%BC%E3%83%80%E3%83%B3%E3%82%B9/6811918340?i=6811918500",
       "title": "コンテンポラリーダンス",
       "titleLatin": "Contemporary Dance"
+    },
+    {
+      "albumId": "apple:al:6813318544",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:ao_no_hako"
+        ],
+        "themes": [
+          {
+            "anime": "Ao no Hako Season 2",
+            "cover": {
+              "large": "anime/large-cover/OPRDtWM1IMmssVihDhfVjLzepmb5GcwskpLWYKcE.jpg",
+              "small": "anime/small-cover/H056nb4RXFszywTJtPNYWCVA6Oxlc4PyMJhQnEFj.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "aiko",
+      "artistIds": [
+        "apple:ar:635154255"
+      ],
+      "durationMs": 240867,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:6813320397",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/4b/de/c24bde06-939d-d707-e477-a93fd315f2f3/mzaf_8399683614149580354.plus.aac.p.m4a"
+      },
+      "releaseDate": "2026-10-02",
+      "search": {
+        "artist": [
+          "aiko"
+        ],
+        "title": [
+          "anatanohananoiro",
+          "あなたの花の色"
+        ]
+      },
+      "songKey": "あなたの花の色|apple:ar:635154255",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%8A%B1%E3%81%AE%E8%89%B2/6813318544?i=6813320397",
+      "title": "あなたの花の色",
+      "titleLatin": "Anata no Hana no Iro"
     },
     {
       "albumId": "apple:al:6825000534",

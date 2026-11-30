@@ -3437,6 +3437,884 @@
           }
         }
       ]
+    },
+    "2026-12-22": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "tem",
+      "family": "tema",
+      "mal": true,
+      "number": 76,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr37",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "themes": [
+              "ED",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "a",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr30",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "themes": [
+              "ED2",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "b",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP2"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "a",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr39",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr41",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED1"
+            ]
+          }
+        }
+      ]
+    },
+    "2026-12-23": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "tem",
+      "family": "estudio",
+      "mal": true,
+      "number": 77,
+      "param": "Estúdio Aurora",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr01"
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "b",
+          "b": "fixture:tr:tr42"
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "b",
+          "b": "fixture:tr:tr17"
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr21"
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr25"
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr27"
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "a",
+          "b": "fixture:tr:tr05"
+        },
+        {
+          "a": "fixture:tr:tr30",
+          "answer": "a",
+          "b": "fixture:tr:tr06"
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "a",
+          "b": "fixture:tr:tr33"
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "a",
+          "b": "fixture:tr:tr40"
+        }
+      ]
+    },
+    "2026-12-24": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "tem",
+      "family": "fonte",
+      "mal": true,
+      "number": 78,
+      "param": "original",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr16"
+        },
+        {
+          "a": "fixture:tr:tr30",
+          "answer": "a",
+          "b": "fixture:tr:tr06"
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr22"
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr10"
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "a",
+          "b": "fixture:tr:tr05"
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr40"
+        },
+        {
+          "a": "fixture:tr:tr39",
+          "answer": "a",
+          "b": "fixture:tr:tr42"
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr25"
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "b",
+          "b": "fixture:tr:tr29"
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "b",
+          "b": "fixture:tr:tr35"
+        }
+      ]
+    },
+    "2026-12-25": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "nao",
+      "family": "rotulo",
+      "mal": true,
+      "number": 79,
+      "param": "Action",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr23"
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "b",
+          "b": "fixture:tr:tr20"
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr16"
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr01"
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr29"
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "b",
+          "b": "fixture:tr:tr05"
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr22"
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr41"
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "a",
+          "b": "fixture:tr:tr30"
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "b",
+          "b": "fixture:tr:tr36"
+        }
+      ]
+    },
+    "2026-12-26": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "amq",
+      "mal": true,
+      "number": 80,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "rates": [
+              26.3,
+              85.7
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "rates": [
+              77.1,
+              50.8
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "rates": [
+              71.3,
+              43.3
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "rates": [
+              81.2,
+              68.4
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "rates": [
+              33.7,
+              48.6
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "rates": [
+              94.2,
+              79.8
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "rates": [
+              55.0,
+              44.9
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "rates": [
+              31.9,
+              59.9
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "rates": [
+              74.6,
+              40.2
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "rates": [
+              18.0,
+              88.9
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "a",
+          "b": "fixture:tr:tr30",
+          "info": {
+            "rates": [
+              27.6,
+              12.6
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "b",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "rates": [
+              46.5,
+              85.7
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "b",
+          "b": "fixture:tr:tr08",
+          "info": {
+            "rates": [
+              24.8,
+              37.4
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr19",
+          "answer": "b",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "rates": [
+              10.5,
+              52.7
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "a",
+          "b": "fixture:tr:tr41",
+          "info": {
+            "rates": [
+              83.5,
+              57.3
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "b",
+          "b": "fixture:tr:tr34",
+          "info": {
+            "rates": [
+              21.1,
+              63.8
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "a",
+          "b": "fixture:tr:tr26",
+          "info": {
+            "rates": [
+              61.4,
+              15.3
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "a",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "rates": [
+              88.9,
+              38.8
+            ]
+          }
+        }
+      ]
+    },
+    "2026-12-27": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "nota",
+      "mal": true,
+      "number": 81,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 0.65
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 0.94
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 0.91
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 0.66
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 2.03
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 0.62
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 0.52
+          }
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "b",
+          "b": "fixture:tr:tr25",
+          "info": {
+            "diff": 0.53
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr30",
+          "info": {
+            "diff": 1.73
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "b",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "diff": 0.94
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "a",
+          "b": "fixture:tr:tr32",
+          "info": {
+            "diff": 1.29
+          }
+        },
+        {
+          "a": "fixture:tr:tr19",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 0.95
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 1.86
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "a",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "diff": 1.04
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 0.52
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 0.13
+          }
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "a",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "diff": 1.45
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 0.13
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "diff": 0.14
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr27",
+          "info": {
+            "diff": 1.19
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 1.29
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 0.66
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "diff": 0.7
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr41",
+          "info": {
+            "diff": 0.13
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 1.1
+          }
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 0.38
+          }
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 0.62
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 0.71
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "diff": 0.42
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 0.53
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "a",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "diff": 0.13
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr32",
+          "info": {
+            "diff": 0.91
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "diff": 0.94
+          }
+        }
+      ]
+    },
+    "2026-12-28": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "tem",
+      "family": "rotulo",
+      "mal": true,
+      "number": 82,
+      "param": "Romance",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr38"
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr36"
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr22"
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr10"
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "a",
+          "b": "fixture:tr:tr33"
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr20"
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "a",
+          "b": "fixture:tr:tr40"
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr32"
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr34"
+        }
+      ]
     }
   },
   "epoch": "2026-10-08",
