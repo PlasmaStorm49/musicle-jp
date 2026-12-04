@@ -4513,6 +4513,524 @@
           }
         ]
       }
+    },
+    "2026-12-22": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "musica": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1717562362"
+          },
+          {
+            "answer": "apple:tr:1546275929"
+          },
+          {
+            "answer": "apple:tr:1536458525"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1537252592"
+          },
+          {
+            "answer": "apple:tr:1046777385"
+          },
+          {
+            "answer": "apple:tr:1588285619"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1804663886"
+          },
+          {
+            "answer": "apple:tr:1603372204"
+          },
+          {
+            "answer": "apple:tr:1891344097"
+          }
+        ]
+      },
+      "number": 62,
+      "titulo": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1807905529"
+          },
+          {
+            "answer": "apple:tr:1750661490"
+          },
+          {
+            "answer": "apple:tr:1535798069"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1538283758"
+          },
+          {
+            "answer": "apple:tr:726712355"
+          },
+          {
+            "answer": "apple:tr:1471459432"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1746905767"
+          },
+          {
+            "answer": "apple:tr:1370352653"
+          },
+          {
+            "answer": "apple:tr:1156806070"
+          }
+        ]
+      }
+    },
+    "2026-12-23": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "musica": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1550231281"
+          },
+          {
+            "answer": "apple:tr:1258056161"
+          },
+          {
+            "answer": "apple:tr:1184259700"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1827167899"
+          },
+          {
+            "answer": "apple:tr:864764609"
+          },
+          {
+            "answer": "apple:tr:994115995"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1817319544"
+          },
+          {
+            "answer": "apple:tr:1227376617"
+          },
+          {
+            "answer": "apple:tr:398118228"
+          }
+        ]
+      },
+      "number": 63,
+      "titulo": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1515420342"
+          },
+          {
+            "answer": "apple:tr:209167813"
+          },
+          {
+            "answer": "apple:tr:1498012367"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:969897525"
+          },
+          {
+            "answer": "apple:tr:1317172061"
+          },
+          {
+            "answer": "apple:tr:1743348859"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:969906388"
+          },
+          {
+            "answer": "apple:tr:1770716765"
+          },
+          {
+            "answer": "apple:tr:1803189702"
+          }
+        ]
+      }
+    },
+    "2026-12-24": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "musica": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1490510611"
+          },
+          {
+            "answer": "apple:tr:472927981"
+          },
+          {
+            "answer": "apple:tr:1830459213"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1597085837"
+          },
+          {
+            "answer": "apple:tr:1684164654"
+          },
+          {
+            "answer": "apple:tr:1588362375"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:339700127"
+          },
+          {
+            "answer": "apple:tr:1804592120"
+          },
+          {
+            "answer": "apple:tr:532487206"
+          }
+        ]
+      },
+      "number": 64,
+      "titulo": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1804669135"
+          },
+          {
+            "answer": "apple:tr:1537511284"
+          },
+          {
+            "answer": "apple:tr:1281822212"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1536260306"
+          },
+          {
+            "answer": "apple:tr:1573359701"
+          },
+          {
+            "answer": "apple:tr:637426727"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1581055332"
+          },
+          {
+            "answer": "apple:tr:1804640676"
+          },
+          {
+            "answer": "apple:tr:1753887555"
+          }
+        ]
+      }
+    },
+    "2026-12-25": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "musica": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1589013519"
+          },
+          {
+            "answer": "apple:tr:1537055928"
+          },
+          {
+            "answer": "apple:tr:1804678685"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1537251780"
+          },
+          {
+            "answer": "apple:tr:1535549035"
+          },
+          {
+            "answer": "apple:tr:975454106"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1536310072"
+          },
+          {
+            "answer": "apple:tr:1537263406"
+          },
+          {
+            "answer": "apple:tr:1504630292"
+          }
+        ]
+      },
+      "number": 65,
+      "titulo": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1754349258"
+          },
+          {
+            "answer": "apple:tr:1455935321"
+          },
+          {
+            "answer": "apple:tr:1536227450"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1708333825"
+          },
+          {
+            "answer": "apple:tr:1539086417"
+          },
+          {
+            "answer": "apple:tr:1537240985"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:157186588"
+          },
+          {
+            "answer": "apple:tr:1535820679"
+          },
+          {
+            "answer": "apple:tr:1456591674"
+          }
+        ]
+      }
+    },
+    "2026-12-26": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "musica": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1530931847"
+          },
+          {
+            "answer": "apple:tr:1536914007"
+          },
+          {
+            "answer": "apple:tr:1440747562"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1544694170"
+          },
+          {
+            "answer": "apple:tr:272936759"
+          },
+          {
+            "answer": "apple:tr:1546689773"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:592659581"
+          },
+          {
+            "answer": "apple:tr:569432050"
+          },
+          {
+            "answer": "apple:tr:1168949581"
+          }
+        ]
+      },
+      "number": 66,
+      "titulo": {
+        "dificil": [
+          {
+            "answer": "apple:tr:743662415"
+          },
+          {
+            "answer": "apple:tr:1801630233"
+          },
+          {
+            "answer": "apple:tr:350341889"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1804661721"
+          },
+          {
+            "answer": "apple:tr:1538285596"
+          },
+          {
+            "answer": "apple:tr:1536116908"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1535176912"
+          },
+          {
+            "answer": "apple:tr:1253321988"
+          },
+          {
+            "answer": "apple:tr:1747671995"
+          }
+        ]
+      }
+    },
+    "2026-12-27": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "musica": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1538285914"
+          },
+          {
+            "answer": "apple:tr:345466179"
+          },
+          {
+            "answer": "apple:tr:1538261999"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1738642776"
+          },
+          {
+            "answer": "apple:tr:937664437"
+          },
+          {
+            "answer": "apple:tr:627861882"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:172045490"
+          },
+          {
+            "answer": "apple:tr:1264477089"
+          },
+          {
+            "answer": "apple:tr:1537248341"
+          }
+        ]
+      },
+      "number": 67,
+      "titulo": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1804665585"
+          },
+          {
+            "answer": "apple:tr:1735516502"
+          },
+          {
+            "answer": "apple:tr:425095880"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1748950153"
+          },
+          {
+            "answer": "apple:tr:1837658529"
+          },
+          {
+            "answer": "apple:tr:1052989933"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1586756084"
+          },
+          {
+            "answer": "apple:tr:1727121251"
+          },
+          {
+            "answer": "apple:tr:1537814045"
+          }
+        ]
+      }
+    },
+    "2026-12-28": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "musica": {
+        "dificil": [
+          {
+            "answer": "apple:tr:1535521860"
+          },
+          {
+            "answer": "apple:tr:1613513391"
+          },
+          {
+            "answer": "apple:tr:1289533282"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1440719374"
+          },
+          {
+            "answer": "apple:tr:1535535212"
+          },
+          {
+            "answer": "apple:tr:1538274927"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1822747728"
+          },
+          {
+            "answer": "apple:tr:1536369628"
+          },
+          {
+            "answer": "apple:tr:1612435091"
+          }
+        ]
+      },
+      "number": 68,
+      "titulo": {
+        "dificil": [
+          {
+            "answer": "apple:tr:376796059"
+          },
+          {
+            "answer": "apple:tr:991748469"
+          },
+          {
+            "answer": "apple:tr:921455950"
+          }
+        ],
+        "facil": [
+          {
+            "answer": "apple:tr:1678949889"
+          },
+          {
+            "answer": "apple:tr:666788984"
+          },
+          {
+            "answer": "apple:tr:1536489974"
+          }
+        ],
+        "medio": [
+          {
+            "answer": "apple:tr:1754354000"
+          },
+          {
+            "answer": "apple:tr:523070642"
+          },
+          {
+            "answer": "apple:tr:1801640464"
+          }
+        ]
+      }
     }
   },
   "epoch": "2026-10-22",

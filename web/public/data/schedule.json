@@ -3255,6 +3255,314 @@
           "answer": "apple:tr:6824399888"
         }
       ]
+    },
+    "2026-12-15": {
+      "album": [
+        {
+          "answer": "apple:tr:1408505264",
+          "options": [
+            "apple:al:1496731153",
+            "apple:al:1408505088",
+            "apple:al:1490256978",
+            "apple:al:1538265733"
+          ]
+        },
+        {
+          "answer": "apple:tr:1518845612",
+          "options": [
+            "apple:al:1402042886",
+            "apple:al:1445145788",
+            "apple:al:1538265733",
+            "apple:al:1518843994"
+          ]
+        },
+        {
+          "answer": "apple:tr:6823102262",
+          "options": [
+            "apple:al:1892738151",
+            "apple:al:6803148720",
+            "apple:al:6782749976",
+            "apple:al:6823102256"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-11-30.8aa51883",
+      "number": 67,
+      "song": [
+        {
+          "answer": "apple:tr:1720021609"
+        },
+        {
+          "answer": "apple:tr:6785734870"
+        },
+        {
+          "answer": "apple:tr:1024006762"
+        }
+      ]
+    },
+    "2026-12-16": {
+      "album": [
+        {
+          "answer": "apple:tr:6837295978",
+          "options": [
+            "apple:al:1867354077",
+            "apple:al:6837295976",
+            "apple:al:1808852878",
+            "apple:al:1892738151"
+          ]
+        },
+        {
+          "answer": "apple:tr:1892738152",
+          "options": [
+            "apple:al:6799944399",
+            "apple:al:6785734869",
+            "apple:al:1892738151",
+            "apple:al:1808852878"
+          ]
+        },
+        {
+          "answer": "apple:tr:604748203",
+          "options": [
+            "apple:al:1402042886",
+            "apple:al:1024006746",
+            "apple:al:1538265733",
+            "apple:al:604748196"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-11-30.8aa51883",
+      "number": 68,
+      "song": [
+        {
+          "answer": "apple:tr:6793888335"
+        },
+        {
+          "answer": "apple:tr:1479397583"
+        },
+        {
+          "answer": "apple:tr:1471459432"
+        }
+      ]
+    },
+    "2026-12-17": {
+      "album": [
+        {
+          "answer": "apple:tr:6792947886",
+          "options": [
+            "apple:al:6823156003",
+            "apple:al:1894988524",
+            "apple:al:6792947885",
+            "apple:al:6835788955"
+          ]
+        },
+        {
+          "answer": "apple:tr:1733130377",
+          "options": [
+            "apple:al:1648108987",
+            "apple:al:1794066812",
+            "apple:al:1733129984",
+            "apple:al:6803798492"
+          ]
+        },
+        {
+          "answer": "apple:tr:585972803",
+          "options": [
+            "apple:al:1440746376",
+            "apple:al:1771366340",
+            "apple:al:1795905599",
+            "apple:al:585972750"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-11-30.8aa51883",
+      "number": 69,
+      "song": [
+        {
+          "answer": "apple:tr:6799944400"
+        },
+        {
+          "answer": "apple:tr:6819551082"
+        },
+        {
+          "answer": "apple:tr:1860453512"
+        }
+      ]
+    },
+    "2026-12-18": {
+      "album": [
+        {
+          "answer": "apple:tr:1440763351",
+          "options": [
+            "apple:al:1440746376",
+            "apple:al:1445145788",
+            "apple:al:585972750",
+            "apple:al:1440763349"
+          ]
+        },
+        {
+          "answer": "apple:tr:1451577753",
+          "options": [
+            "apple:al:604748196",
+            "apple:al:1451577721",
+            "apple:al:1803063207",
+            "apple:al:1024006746"
+          ]
+        },
+        {
+          "answer": "apple:tr:6798303686",
+          "options": [
+            "apple:al:1611482396",
+            "apple:al:6798303682",
+            "apple:al:1537460610",
+            "apple:al:1456062834"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-11-30.8aa51883",
+      "number": 70,
+      "song": [
+        {
+          "answer": "apple:tr:6792630529"
+        },
+        {
+          "answer": "apple:tr:1706829387"
+        },
+        {
+          "answer": "apple:tr:1611482698"
+        }
+      ]
+    },
+    "2026-12-19": {
+      "album": [
+        {
+          "answer": "apple:tr:1838917139",
+          "options": [
+            "apple:al:604748196",
+            "apple:al:6835788955",
+            "apple:al:1838917127",
+            "apple:al:1894988524"
+          ]
+        },
+        {
+          "answer": "apple:tr:6782749979",
+          "options": [
+            "apple:al:6785734869",
+            "apple:al:1892738151",
+            "apple:al:6799944399",
+            "apple:al:6782749976"
+          ]
+        },
+        {
+          "answer": "apple:tr:1273709797",
+          "options": [
+            "apple:al:1534620182",
+            "apple:al:1542182291",
+            "apple:al:1273709789",
+            "apple:al:1537460610"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-11-30.8aa51883",
+      "number": 71,
+      "song": [
+        {
+          "answer": "apple:tr:1456063581"
+        },
+        {
+          "answer": "apple:tr:6808172970"
+        },
+        {
+          "answer": "apple:tr:1842368534"
+        }
+      ]
+    },
+    "2026-12-20": {
+      "album": [
+        {
+          "answer": "apple:tr:1446781787",
+          "options": [
+            "apple:al:1456062834",
+            "apple:al:1394013451",
+            "apple:al:1468137281",
+            "apple:al:1446781785"
+          ]
+        },
+        {
+          "answer": "apple:tr:1846753946",
+          "options": [
+            "apple:al:1846753945",
+            "apple:al:6817260750",
+            "apple:al:6785734869",
+            "apple:al:1892738151"
+          ]
+        },
+        {
+          "answer": "apple:tr:1884257489",
+          "options": [
+            "apple:al:6817668875",
+            "apple:al:1790599503",
+            "apple:al:6824719544",
+            "apple:al:1884257488"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-11-30.8aa51883",
+      "number": 72,
+      "song": [
+        {
+          "answer": "apple:tr:6820428730"
+        },
+        {
+          "answer": "apple:tr:1841344390"
+        },
+        {
+          "answer": "apple:tr:1374993073"
+        }
+      ]
+    },
+    "2026-12-21": {
+      "album": [
+        {
+          "answer": "apple:tr:1638978115",
+          "options": [
+            "apple:al:1564752132",
+            "apple:al:1706831732",
+            "apple:al:1538265733",
+            "apple:al:1638977725"
+          ]
+        },
+        {
+          "answer": "apple:tr:1869537742",
+          "options": [
+            "apple:al:1869537741",
+            "apple:al:1821849174",
+            "apple:al:6785734869",
+            "apple:al:1808852878"
+          ]
+        },
+        {
+          "answer": "apple:tr:1468137516",
+          "options": [
+            "apple:al:1534620182",
+            "apple:al:1748185853",
+            "apple:al:1468137281",
+            "apple:al:1496731153"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-11-30.8aa51883",
+      "number": 73,
+      "song": [
+        {
+          "answer": "apple:tr:1867354081"
+        },
+        {
+          "answer": "apple:tr:1837658529"
+        },
+        {
+          "answer": "apple:tr:1748185862"
+        }
+      ]
     }
   },
   "epoch": "2026-10-10",

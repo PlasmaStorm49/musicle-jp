@@ -2047,6 +2047,1606 @@
         ]
       },
       "number": 32
+    },
+    "2026-12-04": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1537903557",
+          "apple:tr:1804674434",
+          "apple:tr:408281717",
+          "apple:tr:1419933732",
+          "apple:tr:575818946",
+          "apple:tr:1537910549",
+          "apple:tr:208115143",
+          "apple:tr:1536746073",
+          "apple:tr:1501652726"
+        ],
+        "played": [
+          "apple:tr:208115143",
+          "apple:tr:1501652726",
+          "apple:tr:1537903557",
+          "apple:tr:575818946",
+          "apple:tr:1537910549"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1537780574",
+          "apple:tr:1539323019",
+          "apple:tr:1631262560",
+          "apple:tr:864764609",
+          "apple:tr:1443165153",
+          "apple:tr:1299650985",
+          "apple:tr:1537331607",
+          "apple:tr:576675807",
+          "apple:tr:1537452458"
+        ],
+        "played": [
+          "apple:tr:1443165153",
+          "apple:tr:1537331607",
+          "apple:tr:864764609",
+          "apple:tr:1539323019",
+          "apple:tr:576675807"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1474784361",
+          "apple:tr:1535731807",
+          "apple:tr:1546582968",
+          "apple:tr:1537255842",
+          "apple:tr:1660005144",
+          "apple:tr:1785122582",
+          "apple:tr:1536270702",
+          "apple:tr:1537386678",
+          "apple:tr:1822213525"
+        ],
+        "played": [
+          "apple:tr:1546582968",
+          "apple:tr:1535731807",
+          "apple:tr:1537386678",
+          "apple:tr:1474784361",
+          "apple:tr:1537255842"
+        ]
+      },
+      "number": 33
+    },
+    "2026-12-05": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1536154817",
+          "apple:tr:1549545979",
+          "apple:tr:1538259691",
+          "apple:tr:1404868308",
+          "apple:tr:1536371833",
+          "apple:tr:1554829828",
+          "apple:tr:1534588175",
+          "apple:tr:1793114148",
+          "apple:tr:1494467138"
+        ],
+        "played": [
+          "apple:tr:1549545979",
+          "apple:tr:1554829828",
+          "apple:tr:1536154817",
+          "apple:tr:1404868308",
+          "apple:tr:1494467138"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:6769320805",
+          "apple:tr:996892107",
+          "apple:tr:1538134397",
+          "apple:tr:1047177065",
+          "apple:tr:1588018317",
+          "apple:tr:1536268997",
+          "apple:tr:1804638919",
+          "apple:tr:1255781939",
+          "apple:tr:1517995045"
+        ],
+        "played": [
+          "apple:tr:6769320805",
+          "apple:tr:1536268997",
+          "apple:tr:1517995045",
+          "apple:tr:1538134397",
+          "apple:tr:1255781939"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:934667023",
+          "apple:tr:1473420993",
+          "apple:tr:1535731807",
+          "apple:tr:592659581",
+          "apple:tr:1688986835",
+          "apple:tr:1537253859",
+          "apple:tr:1028416927",
+          "apple:tr:1536274140",
+          "apple:tr:820806741"
+        ],
+        "played": [
+          "apple:tr:1473420993",
+          "apple:tr:1688986835",
+          "apple:tr:1536274140",
+          "apple:tr:592659581",
+          "apple:tr:1028416927"
+        ]
+      },
+      "number": 34
+    },
+    "2026-12-06": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1204216484",
+          "apple:tr:1536458525",
+          "apple:tr:208196653",
+          "apple:tr:1441281837",
+          "apple:tr:827603891",
+          "apple:tr:270869484",
+          "apple:tr:1804665748",
+          "apple:tr:1634197979",
+          "apple:tr:6813320397"
+        ],
+        "played": [
+          "apple:tr:6813320397",
+          "apple:tr:208196653",
+          "apple:tr:1536458525",
+          "apple:tr:1204216484",
+          "apple:tr:1634197979"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1534682707",
+          "apple:tr:1837312387",
+          "apple:tr:1616853923",
+          "apple:tr:1329850526",
+          "apple:tr:1533684239",
+          "apple:tr:1263776648",
+          "apple:tr:6762765878",
+          "apple:tr:1537251780",
+          "apple:tr:1537524740"
+        ],
+        "played": [
+          "apple:tr:1616853923",
+          "apple:tr:1534682707",
+          "apple:tr:1533684239",
+          "apple:tr:1329850526",
+          "apple:tr:1537524740"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1112838203",
+          "apple:tr:1562090605",
+          "apple:tr:1349570850",
+          "apple:tr:1485215965",
+          "apple:tr:563790593",
+          "apple:tr:1638701929",
+          "apple:tr:368865465",
+          "apple:tr:1536902635",
+          "apple:tr:1537900898"
+        ],
+        "played": [
+          "apple:tr:563790593",
+          "apple:tr:1112838203",
+          "apple:tr:1537900898",
+          "apple:tr:368865465",
+          "apple:tr:1485215965"
+        ]
+      },
+      "number": 35
+    },
+    "2026-12-07": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:6786531455",
+          "apple:tr:1373074462",
+          "apple:tr:477643678",
+          "apple:tr:1475478408",
+          "apple:tr:1747320329",
+          "apple:tr:1538895267",
+          "apple:tr:1613475860",
+          "apple:tr:1822704442",
+          "apple:tr:1535986827"
+        ],
+        "played": [
+          "apple:tr:1613475860",
+          "apple:tr:1475478408",
+          "apple:tr:1535986827",
+          "apple:tr:6786531455",
+          "apple:tr:1822704442"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:960534405",
+          "apple:tr:1537909393",
+          "apple:tr:263227838",
+          "apple:tr:340327759",
+          "apple:tr:1624424636",
+          "apple:tr:1537239924",
+          "apple:tr:1544083979",
+          "apple:tr:1535627791",
+          "apple:tr:736586184"
+        ],
+        "played": [
+          "apple:tr:1537239924",
+          "apple:tr:736586184",
+          "apple:tr:340327759",
+          "apple:tr:263227838",
+          "apple:tr:1535627791"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1831200054",
+          "apple:tr:1546689891",
+          "apple:tr:685299246",
+          "apple:tr:1536115312",
+          "apple:tr:1804589784",
+          "apple:tr:1536270876",
+          "apple:tr:378270009",
+          "apple:tr:1522410357",
+          "apple:tr:1465714080"
+        ],
+        "played": [
+          "apple:tr:1831200054",
+          "apple:tr:685299246",
+          "apple:tr:1804589784",
+          "apple:tr:1536270876",
+          "apple:tr:1546689891"
+        ]
+      },
+      "number": 36
+    },
+    "2026-12-08": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1373074462",
+          "apple:tr:1804676662",
+          "apple:tr:1838405429",
+          "apple:tr:1752800466",
+          "apple:tr:1804665575",
+          "apple:tr:687715592",
+          "apple:tr:1836469553",
+          "apple:tr:1700222423",
+          "apple:tr:1731959374"
+        ],
+        "played": [
+          "apple:tr:1804665575",
+          "apple:tr:687715592",
+          "apple:tr:1700222423",
+          "apple:tr:1836469553",
+          "apple:tr:1731959374"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1837312387",
+          "apple:tr:1536110639",
+          "apple:tr:1537230152",
+          "apple:tr:732671787",
+          "apple:tr:1588018317",
+          "apple:tr:940347454",
+          "apple:tr:1692289314",
+          "apple:tr:1052989933",
+          "apple:tr:1140022699"
+        ],
+        "played": [
+          "apple:tr:1837312387",
+          "apple:tr:1588018317",
+          "apple:tr:940347454",
+          "apple:tr:1536110639",
+          "apple:tr:1537230152"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1586756084",
+          "apple:tr:1536129191",
+          "apple:tr:1444397105",
+          "apple:tr:1363865514",
+          "apple:tr:1777983027",
+          "apple:tr:1634718776",
+          "apple:tr:1536209106",
+          "apple:tr:1660219924",
+          "apple:tr:1536099860"
+        ],
+        "played": [
+          "apple:tr:1634718776",
+          "apple:tr:1536129191",
+          "apple:tr:1777983027",
+          "apple:tr:1586756084",
+          "apple:tr:1660219924"
+        ]
+      },
+      "number": 37
+    },
+    "2026-12-09": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1588677746",
+          "apple:tr:1478107532",
+          "apple:tr:1886349450",
+          "apple:tr:1537438634",
+          "apple:tr:1537789405",
+          "apple:tr:401832347",
+          "apple:tr:1065724231",
+          "apple:tr:1807477184",
+          "apple:tr:1445990075"
+        ],
+        "played": [
+          "apple:tr:401832347",
+          "apple:tr:1588677746",
+          "apple:tr:1537438634",
+          "apple:tr:1065724231",
+          "apple:tr:1537789405"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1536128400",
+          "apple:tr:1538136703",
+          "apple:tr:1420545183",
+          "apple:tr:1024336457",
+          "apple:tr:1549097463",
+          "apple:tr:1644656901",
+          "apple:tr:1537249240",
+          "apple:tr:1112836624",
+          "apple:tr:1536310072"
+        ],
+        "played": [
+          "apple:tr:1538136703",
+          "apple:tr:1112836624",
+          "apple:tr:1536310072",
+          "apple:tr:1024336457",
+          "apple:tr:1549097463"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1547553444",
+          "apple:tr:1774428719",
+          "apple:tr:385705924",
+          "apple:tr:1121899694",
+          "apple:tr:1441380200",
+          "apple:tr:398118228",
+          "apple:tr:1652643092",
+          "apple:tr:1747241403",
+          "apple:tr:1537251504"
+        ],
+        "played": [
+          "apple:tr:1747241403",
+          "apple:tr:398118228",
+          "apple:tr:1121899694",
+          "apple:tr:1774428719",
+          "apple:tr:385705924"
+        ]
+      },
+      "number": 38
+    },
+    "2026-12-10": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1397312916",
+          "apple:tr:1535518784",
+          "apple:tr:1891049137",
+          "apple:tr:1536264188",
+          "apple:tr:1358252514",
+          "apple:tr:1536016102",
+          "apple:tr:1771586444",
+          "apple:tr:325522751",
+          "apple:tr:1537258726"
+        ],
+        "played": [
+          "apple:tr:1535518784",
+          "apple:tr:1358252514",
+          "apple:tr:1536016102",
+          "apple:tr:1771586444",
+          "apple:tr:1537258726"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1107861535",
+          "apple:tr:736586184",
+          "apple:tr:1645233448",
+          "apple:tr:1614941068",
+          "apple:tr:838213290",
+          "apple:tr:396835086",
+          "apple:tr:1501836651",
+          "apple:tr:1192132909",
+          "apple:tr:1537785962"
+        ],
+        "played": [
+          "apple:tr:1537785962",
+          "apple:tr:838213290",
+          "apple:tr:1501836651",
+          "apple:tr:1192132909",
+          "apple:tr:1614941068"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1562090605",
+          "apple:tr:1497262873",
+          "apple:tr:1339054160",
+          "apple:tr:1537251751",
+          "apple:tr:1068441208",
+          "apple:tr:735117930",
+          "apple:tr:1749483504",
+          "apple:tr:396379609",
+          "apple:tr:1633409606"
+        ],
+        "played": [
+          "apple:tr:1749483504",
+          "apple:tr:1537251751",
+          "apple:tr:1633409606",
+          "apple:tr:396379609",
+          "apple:tr:1562090605"
+        ]
+      },
+      "number": 39
+    },
+    "2026-12-11": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1891254432",
+          "apple:tr:1691117493",
+          "apple:tr:1068902519",
+          "apple:tr:1804659800",
+          "apple:tr:1768190210",
+          "apple:tr:1659774293",
+          "apple:tr:1535518784",
+          "apple:tr:1742896218",
+          "apple:tr:1144865530"
+        ],
+        "played": [
+          "apple:tr:1804659800",
+          "apple:tr:1659774293",
+          "apple:tr:1768190210",
+          "apple:tr:1068902519",
+          "apple:tr:1691117493"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1536371821",
+          "apple:tr:899032145",
+          "apple:tr:1475094109",
+          "apple:tr:1538283596",
+          "apple:tr:1329850526",
+          "apple:tr:1537265082",
+          "apple:tr:1443322529",
+          "apple:tr:1329621039",
+          "apple:tr:1538173455"
+        ],
+        "played": [
+          "apple:tr:1538173455",
+          "apple:tr:1443322529",
+          "apple:tr:1329621039",
+          "apple:tr:1537265082",
+          "apple:tr:899032145"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1751661600",
+          "apple:tr:1487537650",
+          "apple:tr:1072279988",
+          "apple:tr:1674982966",
+          "apple:tr:1678038439",
+          "apple:tr:1822747728",
+          "apple:tr:1586073407",
+          "apple:tr:1537417115",
+          "apple:tr:1738873152"
+        ],
+        "played": [
+          "apple:tr:1674982966",
+          "apple:tr:1586073407",
+          "apple:tr:1751661600",
+          "apple:tr:1537417115",
+          "apple:tr:1822747728"
+        ]
+      },
+      "number": 40
+    },
+    "2026-12-12": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1017602925",
+          "apple:tr:209165070",
+          "apple:tr:1726312196",
+          "apple:tr:355827598",
+          "apple:tr:1536108893",
+          "apple:tr:1496310156",
+          "apple:tr:1804642303",
+          "apple:tr:1537448398",
+          "apple:tr:638086930"
+        ],
+        "played": [
+          "apple:tr:638086930",
+          "apple:tr:355827598",
+          "apple:tr:1726312196",
+          "apple:tr:1804642303",
+          "apple:tr:1017602925"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1538284600",
+          "apple:tr:1536366366",
+          "apple:tr:1801627765",
+          "apple:tr:1624424636",
+          "apple:tr:1536307628",
+          "apple:tr:1588713888",
+          "apple:tr:1313188576",
+          "apple:tr:1563683060",
+          "apple:tr:1273026035"
+        ],
+        "played": [
+          "apple:tr:1273026035",
+          "apple:tr:1536307628",
+          "apple:tr:1538284600",
+          "apple:tr:1624424636",
+          "apple:tr:1313188576"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1549794632",
+          "apple:tr:434208004",
+          "apple:tr:1651183709",
+          "apple:tr:934667023",
+          "apple:tr:1538261999",
+          "apple:tr:1483587895",
+          "apple:tr:743662411",
+          "apple:tr:1313188577",
+          "apple:tr:1537435433"
+        ],
+        "played": [
+          "apple:tr:434208004",
+          "apple:tr:934667023",
+          "apple:tr:1483587895",
+          "apple:tr:1651183709",
+          "apple:tr:1313188577"
+        ]
+      },
+      "number": 41
+    },
+    "2026-12-13": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1719242663",
+          "apple:tr:1804665748",
+          "apple:tr:1768190210",
+          "apple:tr:540652915",
+          "apple:tr:1752426996",
+          "apple:tr:1258056168",
+          "apple:tr:318782649",
+          "apple:tr:1537522925",
+          "apple:tr:1541001548"
+        ],
+        "played": [
+          "apple:tr:1537522925",
+          "apple:tr:318782649",
+          "apple:tr:1258056168",
+          "apple:tr:1804665748",
+          "apple:tr:1541001548"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:301551883",
+          "apple:tr:1098508581",
+          "apple:tr:845152930",
+          "apple:tr:820806740",
+          "apple:tr:1535496920",
+          "apple:tr:1535550465",
+          "apple:tr:1538136295",
+          "apple:tr:1536116908",
+          "apple:tr:890355478"
+        ],
+        "played": [
+          "apple:tr:1536116908",
+          "apple:tr:1535496920",
+          "apple:tr:1535550465",
+          "apple:tr:301551883",
+          "apple:tr:890355478"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1133404547",
+          "apple:tr:1600645668",
+          "apple:tr:6769312886",
+          "apple:tr:1588362375",
+          "apple:tr:592659467",
+          "apple:tr:743662411",
+          "apple:tr:1536126353",
+          "apple:tr:1537900898",
+          "apple:tr:1705665722"
+        ],
+        "played": [
+          "apple:tr:1588362375",
+          "apple:tr:1705665722",
+          "apple:tr:1600645668",
+          "apple:tr:592659467",
+          "apple:tr:1536126353"
+        ]
+      },
+      "number": 42
+    },
+    "2026-12-14": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1804663214",
+          "apple:tr:6788976378",
+          "apple:tr:1536914007",
+          "apple:tr:6763455198",
+          "apple:tr:921452864",
+          "apple:tr:1137878647",
+          "apple:tr:1537393470",
+          "apple:tr:6782786764",
+          "apple:tr:1804665585"
+        ],
+        "played": [
+          "apple:tr:1137878647",
+          "apple:tr:1536914007",
+          "apple:tr:921452864",
+          "apple:tr:6782786764",
+          "apple:tr:1537393470"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1525498908",
+          "apple:tr:1544694170",
+          "apple:tr:1593817522",
+          "apple:tr:1837658529",
+          "apple:tr:1045437112",
+          "apple:tr:1537751877",
+          "apple:tr:1538258224",
+          "apple:tr:1718526128",
+          "apple:tr:1748751675"
+        ],
+        "played": [
+          "apple:tr:1525498908",
+          "apple:tr:1537751877",
+          "apple:tr:1538258224",
+          "apple:tr:1718526128",
+          "apple:tr:1593817522"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:416507462",
+          "apple:tr:1747711165",
+          "apple:tr:366263130",
+          "apple:tr:1531754388",
+          "apple:tr:1538161583",
+          "apple:tr:1650726665",
+          "apple:tr:1535550260",
+          "apple:tr:1537518937",
+          "apple:tr:1397294599"
+        ],
+        "played": [
+          "apple:tr:1535550260",
+          "apple:tr:1537518937",
+          "apple:tr:416507462",
+          "apple:tr:1397294599",
+          "apple:tr:1747711165"
+        ]
+      },
+      "number": 43
+    },
+    "2026-12-15": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1537525522",
+          "apple:tr:1737146850",
+          "apple:tr:1498012367",
+          "apple:tr:1804665583",
+          "apple:tr:1436568467",
+          "apple:tr:1536306422",
+          "apple:tr:921455919",
+          "apple:tr:1465699392",
+          "apple:tr:1054841372"
+        ],
+        "played": [
+          "apple:tr:1465699392",
+          "apple:tr:1536306422",
+          "apple:tr:921455919",
+          "apple:tr:1804665583",
+          "apple:tr:1737146850"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1536103707",
+          "apple:tr:1527283761",
+          "apple:tr:1536482652",
+          "apple:tr:1650726430",
+          "apple:tr:1550230067",
+          "apple:tr:1536273244",
+          "apple:tr:1804636351",
+          "apple:tr:1536382006",
+          "apple:tr:1762808062"
+        ],
+        "played": [
+          "apple:tr:1536382006",
+          "apple:tr:1536482652",
+          "apple:tr:1536103707",
+          "apple:tr:1550230067",
+          "apple:tr:1650726430"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:540974219",
+          "apple:tr:1747710463",
+          "apple:tr:1801634900",
+          "apple:tr:1659368339",
+          "apple:tr:1536963900",
+          "apple:tr:1537791346",
+          "apple:tr:1588672225",
+          "apple:tr:1051165120",
+          "apple:tr:1342943461"
+        ],
+        "played": [
+          "apple:tr:1659368339",
+          "apple:tr:1537791346",
+          "apple:tr:1588672225",
+          "apple:tr:1801634900",
+          "apple:tr:1536963900"
+        ]
+      },
+      "number": 44
+    },
+    "2026-12-16": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1537398847",
+          "apple:tr:1605735698",
+          "apple:tr:546269908",
+          "apple:tr:1804669135",
+          "apple:tr:1754349258",
+          "apple:tr:1537789410",
+          "apple:tr:1537735878",
+          "apple:tr:1804674434",
+          "apple:tr:1688520966"
+        ],
+        "played": [
+          "apple:tr:1754349258",
+          "apple:tr:1804669135",
+          "apple:tr:1605735698",
+          "apple:tr:1688520966",
+          "apple:tr:1537398847"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1456261118",
+          "apple:tr:1745664227",
+          "apple:tr:1538276166",
+          "apple:tr:1537252579",
+          "apple:tr:1707001466",
+          "apple:tr:732671787",
+          "apple:tr:1317172061",
+          "apple:tr:1537785430",
+          "apple:tr:1536455325"
+        ],
+        "played": [
+          "apple:tr:1317172061",
+          "apple:tr:1538276166",
+          "apple:tr:1707001466",
+          "apple:tr:1537252579",
+          "apple:tr:732671787"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1536103554",
+          "apple:tr:271715920",
+          "apple:tr:1537397539",
+          "apple:tr:1539133583",
+          "apple:tr:1770716765",
+          "apple:tr:1751871814",
+          "apple:tr:1069213103",
+          "apple:tr:1719242915",
+          "apple:tr:1440503652"
+        ],
+        "played": [
+          "apple:tr:1537397539",
+          "apple:tr:1770716765",
+          "apple:tr:1069213103",
+          "apple:tr:1539133583",
+          "apple:tr:1536103554"
+        ]
+      },
+      "number": 45
+    },
+    "2026-12-17": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1538285914",
+          "apple:tr:1790745803",
+          "apple:tr:921455919",
+          "apple:tr:1410662473",
+          "apple:tr:1546060061",
+          "apple:tr:345466179",
+          "apple:tr:1548677745",
+          "apple:tr:1490405001",
+          "apple:tr:1451154433"
+        ],
+        "played": [
+          "apple:tr:1790745803",
+          "apple:tr:1538285914",
+          "apple:tr:345466179",
+          "apple:tr:1546060061",
+          "apple:tr:1451154433"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1538161054",
+          "apple:tr:1536129579",
+          "apple:tr:1647132944",
+          "apple:tr:1644816114",
+          "apple:tr:960534405",
+          "apple:tr:1537237394",
+          "apple:tr:1822722663",
+          "apple:tr:1538171490",
+          "apple:tr:1501836651"
+        ],
+        "played": [
+          "apple:tr:1537237394",
+          "apple:tr:1536129579",
+          "apple:tr:1538171490",
+          "apple:tr:1822722663",
+          "apple:tr:1644816114"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1590994600",
+          "apple:tr:1804594308",
+          "apple:tr:1536226794",
+          "apple:tr:1537269177",
+          "apple:tr:1047177245",
+          "apple:tr:1470387479",
+          "apple:tr:1487526752",
+          "apple:tr:1440725000",
+          "apple:tr:1537789955"
+        ],
+        "played": [
+          "apple:tr:1440725000",
+          "apple:tr:1537269177",
+          "apple:tr:1537789955",
+          "apple:tr:1590994600",
+          "apple:tr:1487526752"
+        ]
+      },
+      "number": 46
+    },
+    "2026-12-18": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1822955588",
+          "apple:tr:472927981",
+          "apple:tr:1692341508",
+          "apple:tr:1537734490",
+          "apple:tr:1535798069",
+          "apple:tr:1475094549",
+          "apple:tr:1830459213",
+          "apple:tr:6770849503",
+          "apple:tr:823459571"
+        ],
+        "played": [
+          "apple:tr:1537734490",
+          "apple:tr:1822955588",
+          "apple:tr:1692341508",
+          "apple:tr:1475094549",
+          "apple:tr:6770849503"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1536256935",
+          "apple:tr:1299650985",
+          "apple:tr:1472333776",
+          "apple:tr:1538101566",
+          "apple:tr:1036050336",
+          "apple:tr:1536273244",
+          "apple:tr:1475094109",
+          "apple:tr:1692289314",
+          "apple:tr:1536963815"
+        ],
+        "played": [
+          "apple:tr:1538101566",
+          "apple:tr:1536256935",
+          "apple:tr:1692289314",
+          "apple:tr:1299650985",
+          "apple:tr:1536273244"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:743662411",
+          "apple:tr:1747243422",
+          "apple:tr:1464517655",
+          "apple:tr:1520176888",
+          "apple:tr:1561702740",
+          "apple:tr:1165273120",
+          "apple:tr:1747710804",
+          "apple:tr:1536460254",
+          "apple:tr:303085798"
+        ],
+        "played": [
+          "apple:tr:1561702740",
+          "apple:tr:1747243422",
+          "apple:tr:743662411",
+          "apple:tr:303085798",
+          "apple:tr:1536460254"
+        ]
+      },
+      "number": 47
+    },
+    "2026-12-19": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1160194714",
+          "apple:tr:325522763",
+          "apple:tr:1204216484",
+          "apple:tr:1535613405",
+          "apple:tr:1423078131",
+          "apple:tr:1538286825",
+          "apple:tr:1807906405",
+          "apple:tr:1536264080",
+          "apple:tr:270869488"
+        ],
+        "played": [
+          "apple:tr:1535613405",
+          "apple:tr:1536264080",
+          "apple:tr:1807906405",
+          "apple:tr:270869488",
+          "apple:tr:1423078131"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1588017689",
+          "apple:tr:367317178",
+          "apple:tr:1658961985",
+          "apple:tr:1804659825",
+          "apple:tr:1536460988",
+          "apple:tr:1027316508",
+          "apple:tr:1140022697",
+          "apple:tr:1743348859",
+          "apple:tr:1537419724"
+        ],
+        "played": [
+          "apple:tr:1658961985",
+          "apple:tr:1804659825",
+          "apple:tr:1140022697",
+          "apple:tr:367317178",
+          "apple:tr:1537419724"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1537438886",
+          "apple:tr:1234850523",
+          "apple:tr:1888448160",
+          "apple:tr:1769179797",
+          "apple:tr:1804624113",
+          "apple:tr:1881924298",
+          "apple:tr:977927510",
+          "apple:tr:1525481208",
+          "apple:tr:317574176"
+        ],
+        "played": [
+          "apple:tr:1881924298",
+          "apple:tr:317574176",
+          "apple:tr:1525481208",
+          "apple:tr:1537438886",
+          "apple:tr:1234850523"
+        ]
+      },
+      "number": 48
+    },
+    "2026-12-20": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1804659322",
+          "apple:tr:1891003959",
+          "apple:tr:1536101730",
+          "apple:tr:1720713042",
+          "apple:tr:1886349450",
+          "apple:tr:1804664165",
+          "apple:tr:1645233449",
+          "apple:tr:1536109207",
+          "apple:tr:1804674434"
+        ],
+        "played": [
+          "apple:tr:1536109207",
+          "apple:tr:1645233449",
+          "apple:tr:1886349450",
+          "apple:tr:1804664165",
+          "apple:tr:1891003959"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1588285619",
+          "apple:tr:1471459432",
+          "apple:tr:74963378",
+          "apple:tr:1804662307",
+          "apple:tr:435413360",
+          "apple:tr:1363865504",
+          "apple:tr:1826489294",
+          "apple:tr:1743376807",
+          "apple:tr:1537444998"
+        ],
+        "played": [
+          "apple:tr:1537444998",
+          "apple:tr:1743376807",
+          "apple:tr:1471459432",
+          "apple:tr:1363865504",
+          "apple:tr:435413360"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1678038439",
+          "apple:tr:451930972",
+          "apple:tr:1074598478",
+          "apple:tr:1547752621",
+          "apple:tr:1384766614",
+          "apple:tr:1681539634",
+          "apple:tr:339700145",
+          "apple:tr:1198912660",
+          "apple:tr:1772868311"
+        ],
+        "played": [
+          "apple:tr:1547752621",
+          "apple:tr:1074598478",
+          "apple:tr:339700145",
+          "apple:tr:1384766614",
+          "apple:tr:1772868311"
+        ]
+      },
+      "number": 49
+    },
+    "2026-12-21": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1840081736",
+          "apple:tr:1419933732",
+          "apple:tr:1560174592",
+          "apple:tr:6762746207",
+          "apple:tr:1537264540",
+          "apple:tr:1548677745",
+          "apple:tr:405910641",
+          "apple:tr:1387424555",
+          "apple:tr:872423820"
+        ],
+        "played": [
+          "apple:tr:872423820",
+          "apple:tr:1840081736",
+          "apple:tr:1537264540",
+          "apple:tr:1387424555",
+          "apple:tr:6762746207"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1804636351",
+          "apple:tr:1536455325",
+          "apple:tr:985494299",
+          "apple:tr:1860538548",
+          "apple:tr:131944614",
+          "apple:tr:1140022697",
+          "apple:tr:1649702260",
+          "apple:tr:1536508110",
+          "apple:tr:1535768529"
+        ],
+        "played": [
+          "apple:tr:1860538548",
+          "apple:tr:1535768529",
+          "apple:tr:1536508110",
+          "apple:tr:1536455325",
+          "apple:tr:131944614"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1234850523",
+          "apple:tr:382156719",
+          "apple:tr:543496280",
+          "apple:tr:209167662",
+          "apple:tr:74633743",
+          "apple:tr:451930972",
+          "apple:tr:722733980",
+          "apple:tr:1562090605",
+          "apple:tr:1535550260"
+        ],
+        "played": [
+          "apple:tr:451930972",
+          "apple:tr:382156719",
+          "apple:tr:209167662",
+          "apple:tr:543496280",
+          "apple:tr:74633743"
+        ]
+      },
+      "number": 50
+    },
+    "2026-12-22": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:942870732",
+          "apple:tr:1536393657",
+          "apple:tr:1538286825",
+          "apple:tr:937666307",
+          "apple:tr:74978909",
+          "apple:tr:1148470735",
+          "apple:tr:1560102662",
+          "apple:tr:6763241154",
+          "apple:tr:1714772412"
+        ],
+        "played": [
+          "apple:tr:74978909",
+          "apple:tr:1536393657",
+          "apple:tr:937666307",
+          "apple:tr:1148470735",
+          "apple:tr:1714772412"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:491251782",
+          "apple:tr:1527283761",
+          "apple:tr:1538101566",
+          "apple:tr:1281822198",
+          "apple:tr:864764609",
+          "apple:tr:546266905",
+          "apple:tr:1711647905",
+          "apple:tr:1482354021",
+          "apple:tr:1766032830"
+        ],
+        "played": [
+          "apple:tr:491251782",
+          "apple:tr:1482354021",
+          "apple:tr:1766032830",
+          "apple:tr:1281822198",
+          "apple:tr:546266905"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1538137550",
+          "apple:tr:417756483",
+          "apple:tr:1822747728",
+          "apple:tr:1721471879",
+          "apple:tr:1608120436",
+          "apple:tr:1658216983",
+          "apple:tr:1848046462",
+          "apple:tr:1080909980",
+          "apple:tr:1536118742"
+        ],
+        "played": [
+          "apple:tr:417756483",
+          "apple:tr:1848046462",
+          "apple:tr:1608120436",
+          "apple:tr:1536118742",
+          "apple:tr:1538137550"
+        ]
+      },
+      "number": 51
+    },
+    "2026-12-23": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:6811918500",
+          "apple:tr:1537420032",
+          "apple:tr:1804659499",
+          "apple:tr:1746904286",
+          "apple:tr:1537905270",
+          "apple:tr:317681422",
+          "apple:tr:1471086992",
+          "apple:tr:337922696",
+          "apple:tr:1486723575"
+        ],
+        "played": [
+          "apple:tr:1537905270",
+          "apple:tr:1804659499",
+          "apple:tr:6811918500",
+          "apple:tr:1471086992",
+          "apple:tr:1486723575"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1537331608",
+          "apple:tr:1801627765",
+          "apple:tr:1538279412",
+          "apple:tr:1649702260",
+          "apple:tr:799341902",
+          "apple:tr:1297260555",
+          "apple:tr:401112109",
+          "apple:tr:1440010537",
+          "apple:tr:258925768"
+        ],
+        "played": [
+          "apple:tr:1538279412",
+          "apple:tr:258925768",
+          "apple:tr:1537331608",
+          "apple:tr:799341902",
+          "apple:tr:1297260555"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1746905767",
+          "apple:tr:1747240730",
+          "apple:tr:1448974955",
+          "apple:tr:1499916714",
+          "apple:tr:1581055332",
+          "apple:tr:1856773763",
+          "apple:tr:1610683348",
+          "apple:tr:6810160607",
+          "apple:tr:573130123"
+        ],
+        "played": [
+          "apple:tr:6810160607",
+          "apple:tr:1746905767",
+          "apple:tr:1499916714",
+          "apple:tr:1581055332",
+          "apple:tr:1747240730"
+        ]
+      },
+      "number": 52
+    },
+    "2026-12-24": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1358216076",
+          "apple:tr:1537239930",
+          "apple:tr:1667186842",
+          "apple:tr:1531660995",
+          "apple:tr:1456261123",
+          "apple:tr:1483941722",
+          "apple:tr:1550231281",
+          "apple:tr:317672499",
+          "apple:tr:1536154817"
+        ],
+        "played": [
+          "apple:tr:1456261123",
+          "apple:tr:1537239930",
+          "apple:tr:1358216076",
+          "apple:tr:1531660995",
+          "apple:tr:1667186842"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1848248144",
+          "apple:tr:1189895464",
+          "apple:tr:1549545978",
+          "apple:tr:1456259726",
+          "apple:tr:1537330665",
+          "apple:tr:1098508581",
+          "apple:tr:960534405",
+          "apple:tr:1599259865",
+          "apple:tr:666788984"
+        ],
+        "played": [
+          "apple:tr:666788984",
+          "apple:tr:1599259865",
+          "apple:tr:1537330665",
+          "apple:tr:1848248144",
+          "apple:tr:1189895464"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1652628498",
+          "apple:tr:1536276183",
+          "apple:tr:1658686229",
+          "apple:tr:591716552",
+          "apple:tr:1747246107",
+          "apple:tr:1726116705",
+          "apple:tr:1659368339",
+          "apple:tr:897450664",
+          "apple:tr:1803190108"
+        ],
+        "played": [
+          "apple:tr:591716552",
+          "apple:tr:1803190108",
+          "apple:tr:1747246107",
+          "apple:tr:1652628498",
+          "apple:tr:1726116705"
+        ]
+      },
+      "number": 53
+    },
+    "2026-12-25": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:872423820",
+          "apple:tr:1586246286",
+          "apple:tr:1801630233",
+          "apple:tr:583838610",
+          "apple:tr:1537898927",
+          "apple:tr:1537735878",
+          "apple:tr:325522751",
+          "apple:tr:1751658055",
+          "apple:tr:208114219"
+        ],
+        "played": [
+          "apple:tr:583838610",
+          "apple:tr:1537898927",
+          "apple:tr:1751658055",
+          "apple:tr:208114219",
+          "apple:tr:1586246286"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:864764609",
+          "apple:tr:1228962621",
+          "apple:tr:828274444",
+          "apple:tr:1536368164",
+          "apple:tr:1546061848",
+          "apple:tr:985494299",
+          "apple:tr:1536128400",
+          "apple:tr:1128654728",
+          "apple:tr:1313188575"
+        ],
+        "played": [
+          "apple:tr:985494299",
+          "apple:tr:1128654728",
+          "apple:tr:1228962621",
+          "apple:tr:1536368164",
+          "apple:tr:1546061848"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1579283189",
+          "apple:tr:1804644842",
+          "apple:tr:1537521417",
+          "apple:tr:1536379052",
+          "apple:tr:1608854055",
+          "apple:tr:1840068563",
+          "apple:tr:1559852558",
+          "apple:tr:1804660361",
+          "apple:tr:74633743"
+        ],
+        "played": [
+          "apple:tr:1536379052",
+          "apple:tr:1559852558",
+          "apple:tr:1804660361",
+          "apple:tr:1608854055",
+          "apple:tr:1579283189"
+        ]
+      },
+      "number": 54
+    },
+    "2026-12-26": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1536357563",
+          "apple:tr:1787564099",
+          "apple:tr:1054841372",
+          "apple:tr:1537397268",
+          "apple:tr:1441281837",
+          "apple:tr:1537789410",
+          "apple:tr:1560174592",
+          "apple:tr:1535817678",
+          "apple:tr:1804665746"
+        ],
+        "played": [
+          "apple:tr:1787564099",
+          "apple:tr:1560174592",
+          "apple:tr:1054841372",
+          "apple:tr:1535817678",
+          "apple:tr:1536357563"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1613475395",
+          "apple:tr:450986829",
+          "apple:tr:1648272180",
+          "apple:tr:1706781383",
+          "apple:tr:74963378",
+          "apple:tr:1558995370",
+          "apple:tr:1538129812",
+          "apple:tr:1562858841",
+          "apple:tr:1537757136"
+        ],
+        "played": [
+          "apple:tr:1613475395",
+          "apple:tr:450986829",
+          "apple:tr:1706781383",
+          "apple:tr:1538129812",
+          "apple:tr:1558995370"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1683300097",
+          "apple:tr:1747710463",
+          "apple:tr:1537255842",
+          "apple:tr:730903332",
+          "apple:tr:1753887555",
+          "apple:tr:1487539150",
+          "apple:tr:1824084891",
+          "apple:tr:604775968",
+          "apple:tr:1586784520"
+        ],
+        "played": [
+          "apple:tr:604775968",
+          "apple:tr:1683300097",
+          "apple:tr:730903332",
+          "apple:tr:1487539150",
+          "apple:tr:1753887555"
+        ]
+      },
+      "number": 55
+    },
+    "2026-12-27": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1358216053",
+          "apple:tr:958512483",
+          "apple:tr:1367041194",
+          "apple:tr:1455935321",
+          "apple:tr:1801630233",
+          "apple:tr:383584239",
+          "apple:tr:1737148296",
+          "apple:tr:1560104538",
+          "apple:tr:1536114110"
+        ],
+        "played": [
+          "apple:tr:1455935321",
+          "apple:tr:1358216053",
+          "apple:tr:383584239",
+          "apple:tr:1737148296",
+          "apple:tr:1560104538"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1817319544",
+          "apple:tr:1435021559",
+          "apple:tr:1536017193",
+          "apple:tr:1708177336",
+          "apple:tr:1743348859",
+          "apple:tr:6769320805",
+          "apple:tr:1456225872",
+          "apple:tr:1804678386",
+          "apple:tr:1536128400"
+        ],
+        "played": [
+          "apple:tr:1708177336",
+          "apple:tr:1536017193",
+          "apple:tr:1817319544",
+          "apple:tr:1743348859",
+          "apple:tr:1536128400"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:1548419526",
+          "apple:tr:1563848523",
+          "apple:tr:378277094",
+          "apple:tr:1562090605",
+          "apple:tr:1688972192",
+          "apple:tr:1410720783",
+          "apple:tr:1537250947",
+          "apple:tr:1443083013",
+          "apple:tr:1804663821"
+        ],
+        "played": [
+          "apple:tr:1548419526",
+          "apple:tr:1563848523",
+          "apple:tr:1443083013",
+          "apple:tr:1537250947",
+          "apple:tr:378277094"
+        ]
+      },
+      "number": 56
+    },
+    "2026-12-28": {
+      "catalogVersion": "2026-11-30.0639bdee",
+      "dificil": {
+        "options": [
+          "apple:tr:1862657135",
+          "apple:tr:1058782353",
+          "apple:tr:1362513035",
+          "apple:tr:1839387171",
+          "apple:tr:1258056161",
+          "apple:tr:1739304738",
+          "apple:tr:1726312196",
+          "apple:tr:1807905529",
+          "apple:tr:325522763"
+        ],
+        "played": [
+          "apple:tr:1807905529",
+          "apple:tr:1258056161",
+          "apple:tr:325522763",
+          "apple:tr:1839387171",
+          "apple:tr:1362513035"
+        ]
+      },
+      "facil": {
+        "options": [
+          "apple:tr:1536363345",
+          "apple:tr:994115995",
+          "apple:tr:1838919243",
+          "apple:tr:1451937929",
+          "apple:tr:1538285595",
+          "apple:tr:1579284334",
+          "apple:tr:1537237379",
+          "apple:tr:1436176364",
+          "apple:tr:1827167899"
+        ],
+        "played": [
+          "apple:tr:1537237379",
+          "apple:tr:1536363345",
+          "apple:tr:994115995",
+          "apple:tr:1436176364",
+          "apple:tr:1838919243"
+        ]
+      },
+      "medio": {
+        "options": [
+          "apple:tr:960609142",
+          "apple:tr:1264669693",
+          "apple:tr:1753840462",
+          "apple:tr:592659581",
+          "apple:tr:1804664949",
+          "apple:tr:1298566998",
+          "apple:tr:1363865514",
+          "apple:tr:1726116705",
+          "apple:tr:1538160824"
+        ],
+        "played": [
+          "apple:tr:1538160824",
+          "apple:tr:1363865514",
+          "apple:tr:1298566998",
+          "apple:tr:1804664949",
+          "apple:tr:1264669693"
+        ]
+      },
+      "number": 57
     }
   },
   "epoch": "2026-11-02",
