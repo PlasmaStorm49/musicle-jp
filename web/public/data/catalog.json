@@ -12,14 +12,14 @@
       "similar": [
         "apple:al:1273709789",
         "apple:al:1518843994",
+        "apple:al:1428766398",
         "apple:al:604748196",
         "apple:al:913802950",
         "apple:al:1451567957",
         "apple:al:1468137281",
         "apple:al:1496731153",
         "apple:al:1542182291",
-        "apple:al:1538265733",
-        "apple:al:1534620182"
+        "apple:al:1538265733"
       ],
       "title": "ラブとピースは君の中",
       "titleLatin": "Rabu to piisu wa kimi no naka",
@@ -36,6 +36,7 @@
       "releaseDate": "2017-07-25",
       "similar": [
         "apple:al:1471459431",
+        "apple:al:1428766398",
         "apple:al:1537460610",
         "apple:al:1024006746",
         "apple:al:1468137281",
@@ -43,8 +44,7 @@
         "apple:al:1518843994",
         "apple:al:1456062834",
         "apple:al:1748185853",
-        "apple:al:1496731153",
-        "apple:al:1534620182"
+        "apple:al:1496731153"
       ],
       "title": "君はロックを聴かない - EP",
       "titleLatin": "Kimi wa rokku wo kikanai",
@@ -65,11 +65,11 @@
         "apple:al:1024006746",
         "apple:al:1468137281",
         "apple:al:1542182291",
+        "apple:al:1428766398",
         "apple:al:1518843994",
         "apple:al:1456062834",
         "apple:al:1611482396",
-        "apple:al:1496731153",
-        "apple:al:1534620182"
+        "apple:al:1496731153"
       ],
       "title": "青春のエキサイトメント",
       "titleLatin": "Seishun no ekisaitomento",
@@ -87,14 +87,14 @@
       "similar": [
         "apple:al:279691838",
         "apple:al:1485857244",
+        "apple:al:1445118452",
         "apple:al:1838917127",
         "apple:al:604748196",
         "apple:al:1451567083",
         "apple:al:913802950",
         "apple:al:1710724726",
         "apple:al:273169161",
-        "apple:al:1867687784",
-        "apple:al:1890060754"
+        "apple:al:1867687784"
       ],
       "title": "Mr.Children 2005 - 2010 <macro>",
       "titleLatin": null,
@@ -112,14 +112,14 @@
       "similar": [
         "apple:al:279691838",
         "apple:al:1485857244",
+        "apple:al:1445118452",
         "apple:al:1838917127",
         "apple:al:604748196",
         "apple:al:1451567083",
         "apple:al:913802950",
         "apple:al:1710724726",
         "apple:al:273169161",
-        "apple:al:1890060754",
-        "apple:al:1867687784"
+        "apple:al:1890060754"
       ],
       "title": "SUPERMARKET FANTASY",
       "titleLatin": null,
@@ -186,9 +186,9 @@
       "releaseDate": "2018-08-01",
       "similar": [
         "apple:al:1446781785",
+        "apple:al:1456062834",
         "apple:al:1394013451",
         "apple:al:1706831732",
-        "apple:al:1456062834",
         "apple:al:1518843994",
         "apple:al:1534620182",
         "apple:al:1490256978",
@@ -199,6 +199,31 @@
       "title": "青と夏 - EP",
       "titleLatin": "Ao to natsu",
       "type": "ep"
+    },
+    {
+      "artistDisplay": "宇多田ヒカル",
+      "artistIds": [
+        "apple:ar:18756224"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/c7/f7/33c7f769-589b-9c48-fe2f-e2d0a4781ec4/16UMGIM59612.rgb.jpg/300x300bb.jpg",
+      "id": "apple:al:1428766398",
+      "latinSource": null,
+      "releaseDate": "2016-04-15",
+      "similar": [
+        "apple:al:1261937427",
+        "apple:al:1537460610",
+        "apple:al:1024006746",
+        "apple:al:1518843994",
+        "apple:al:1445145788",
+        "apple:al:1451567625",
+        "apple:al:1585848047",
+        "apple:al:1748185853",
+        "apple:al:1528119626",
+        "apple:al:1496731153"
+      ],
+      "title": "Fantôme",
+      "titleLatin": null,
+      "type": "album"
     },
     {
       "artistDisplay": "あいみょん",
@@ -213,13 +238,13 @@
         "apple:al:1471459431",
         "apple:al:1537460610",
         "apple:al:1528119626",
+        "apple:al:1428766398",
         "apple:al:1468137281",
         "apple:al:1496731153",
         "apple:al:1534620182",
         "apple:al:1479397582",
         "apple:al:1518843994",
-        "apple:al:1706831732",
-        "apple:al:1456062834"
+        "apple:al:1706831732"
       ],
       "title": "今夜このまま - EP",
       "titleLatin": "Kon'ya kono mama",
@@ -239,12 +264,12 @@
         "apple:al:1440758960",
         "apple:al:949250891",
         "apple:al:273169161",
-        "apple:al:1842368524",
         "apple:al:1528119626",
+        "apple:al:1842368524",
         "apple:al:1273709789",
         "apple:al:1639449124",
-        "apple:al:1627629613",
-        "apple:al:1537460610"
+        "apple:al:1808822132",
+        "apple:al:1627629613"
       ],
       "title": "インディゴ地平線",
       "titleLatin": "Indigo chiheisen",
@@ -267,9 +292,9 @@
         "apple:al:1273709789",
         "apple:al:1528119626",
         "apple:al:1842368524",
+        "apple:al:1808822132",
         "apple:al:1537460610",
-        "apple:al:1611482396",
-        "apple:al:1639449124"
+        "apple:al:1611482396"
       ],
       "title": "Utada Hikaru Single Collection Vol.1 (2014 Remastered)",
       "titleLatin": null,
@@ -283,7 +308,7 @@
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/67/00/77670013-e2ed-437a-dc30-e9cb74056cbe/00600406427052.rgb.jpg/300x300bb.jpg",
       "id": "apple:al:1440763349",
       "latinSource": null,
-      "releaseDate": "1999-03-10",
+      "releaseDate": "1999-01-01",
       "similar": [
         "apple:al:949250891",
         "apple:al:273169161",
@@ -291,8 +316,8 @@
         "apple:al:1440746376",
         "apple:al:1706831732",
         "apple:al:1564752132",
-        "apple:al:1803063207",
-        "apple:al:1445145788",
+        "apple:al:1860538546",
+        "apple:al:6792947885",
         "apple:al:6819551081",
         "apple:al:1451577721"
       ],
@@ -317,13 +342,38 @@
         "apple:al:1874221478",
         "apple:al:1261937427",
         "apple:al:1890060754",
-        "apple:al:1860453443",
         "apple:al:1375007287",
-        "apple:al:1808822132"
+        "apple:al:1831207782",
+        "apple:al:1710724726"
       ],
       "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection",
       "titleLatin": null,
       "type": "album"
+    },
+    {
+      "artistDisplay": "BIGBANG",
+      "artistIds": [
+        "apple:ar:318754656"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a5/92/e9/a592e9a6-333c-b96b-a14b-55c683580a2b/00044002457172.rgb.jpg/300x300bb.jpg",
+      "id": "apple:al:1445118452",
+      "latinSource": "cutlet",
+      "releaseDate": "2009-01-01",
+      "similar": [
+        "apple:al:1485857244",
+        "apple:al:1375007287",
+        "apple:al:279691838",
+        "apple:al:1838917127",
+        "apple:al:1451577721",
+        "apple:al:604748196",
+        "apple:al:913802950",
+        "apple:al:949250891",
+        "apple:al:1748185853",
+        "apple:al:1537460610"
+      ],
+      "title": "声をきかせて - Single",
+      "titleLatin": "Koe wo kikasete",
+      "type": "single"
     },
     {
       "artistDisplay": "Mrs. GREEN APPLE",
@@ -341,8 +391,8 @@
         "apple:al:1518843994",
         "apple:al:1534620182",
         "apple:al:1490256978",
-        "apple:al:1538265733",
         "apple:al:1456062834",
+        "apple:al:1538265733",
         "apple:al:1496731153",
         "apple:al:1468137281"
       ],
@@ -361,8 +411,8 @@
       "releaseDate": "2018-07-18",
       "similar": [
         "apple:al:1408505088",
-        "apple:al:1394013451",
         "apple:al:1456062834",
+        "apple:al:1394013451",
         "apple:al:1706831732",
         "apple:al:1518843994",
         "apple:al:1534620182",
@@ -390,11 +440,11 @@
         "apple:al:1518843994",
         "apple:al:1024006746",
         "apple:al:1273709789",
+        "apple:al:1428766398",
         "apple:al:1408505088",
         "apple:al:1706831732",
         "apple:al:1838917127",
-        "apple:al:1534620182",
-        "apple:al:1490256978"
+        "apple:al:1534620182"
       ],
       "title": "ヒロイン - EP",
       "titleLatin": "Hiroin",
@@ -416,10 +466,10 @@
         "apple:al:1518843994",
         "apple:al:1024006746",
         "apple:al:1273709789",
+        "apple:al:1445118452",
         "apple:al:1485857244",
         "apple:al:1375007287",
-        "apple:al:279691838",
-        "apple:al:6792947885"
+        "apple:al:1428766398"
       ],
       "title": "わたがし - EP",
       "titleLatin": "Watagashi",
@@ -441,10 +491,10 @@
         "apple:al:1518843994",
         "apple:al:1024006746",
         "apple:al:1273709789",
+        "apple:al:1445118452",
         "apple:al:1485857244",
         "apple:al:1375007287",
-        "apple:al:279691838",
-        "apple:al:1445145788"
+        "apple:al:1428766398"
       ],
       "title": "blues",
       "titleLatin": null,
@@ -465,11 +515,11 @@
         "apple:al:1518843994",
         "apple:al:1024006746",
         "apple:al:1273709789",
+        "apple:al:1428766398",
         "apple:al:1408505088",
         "apple:al:1706831732",
         "apple:al:1838917127",
-        "apple:al:1534620182",
-        "apple:al:1490256978"
+        "apple:al:1534620182"
       ],
       "title": "クリスマスソング - EP",
       "titleLatin": "Kurisumasu songu",
@@ -485,16 +535,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2016-11-16",
       "similar": [
-        "apple:al:1446781785",
         "apple:al:1408505088",
+        "apple:al:1446781785",
         "apple:al:1394013451",
         "apple:al:1518843994",
         "apple:al:1538265733",
+        "apple:al:1428766398",
         "apple:al:1706829225",
         "apple:al:913802950",
         "apple:al:1564752132",
-        "apple:al:604748196",
-        "apple:al:1534620182"
+        "apple:al:604748196"
       ],
       "title": "ハッピーエンド - EP",
       "titleLatin": "Happii endo",
@@ -513,13 +563,13 @@
         "apple:al:913802950",
         "apple:al:604748196",
         "apple:al:1024006746",
-        "apple:al:1446781785",
         "apple:al:1408505088",
+        "apple:al:1446781785",
         "apple:al:1518843994",
         "apple:al:1838917127",
         "apple:al:1538265733",
-        "apple:al:1375007287",
-        "apple:al:279691838"
+        "apple:al:1445118452",
+        "apple:al:1375007287"
       ],
       "title": "ラブストーリー",
       "titleLatin": "Rabu sutoorii",
@@ -538,13 +588,13 @@
         "apple:al:913802950",
         "apple:al:604748196",
         "apple:al:1838917127",
+        "apple:al:1445118452",
         "apple:al:1518843994",
         "apple:al:1024006746",
         "apple:al:1485857244",
         "apple:al:1375007287",
-        "apple:al:279691838",
-        "apple:al:1739088465",
-        "apple:al:1846753945"
+        "apple:al:1428766398",
+        "apple:al:279691838"
       ],
       "title": "スーパースター",
       "titleLatin": "Suupaasutaa",
@@ -560,16 +610,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2011-06-22",
       "similar": [
-        "apple:al:913802950",
         "apple:al:604748196",
+        "apple:al:913802950",
         "apple:al:1838917127",
+        "apple:al:1445118452",
         "apple:al:1518843994",
         "apple:al:1024006746",
         "apple:al:1485857244",
         "apple:al:1375007287",
-        "apple:al:279691838",
-        "apple:al:1445145788",
-        "apple:al:1803063207"
+        "apple:al:1428766398",
+        "apple:al:279691838"
       ],
       "title": "アンコール",
       "titleLatin": "Ankooru",
@@ -585,9 +635,9 @@
       "latinSource": null,
       "releaseDate": "2019-02-19",
       "similar": [
+        "apple:al:1408505088",
         "apple:al:1446781785",
         "apple:al:1706829225",
-        "apple:al:1408505088",
         "apple:al:1394013451",
         "apple:al:1564752132",
         "apple:al:1534620182",
@@ -613,11 +663,11 @@
         "apple:al:1402042886",
         "apple:al:1706831732",
         "apple:al:1564752132",
-        "apple:al:1445145788",
-        "apple:al:1579439167",
+        "apple:al:1606368929",
         "apple:al:1534620182",
         "apple:al:1490256978",
         "apple:al:1538265733",
+        "apple:al:1579439167",
         "apple:al:1496731153",
         "apple:al:1468137281"
       ],
@@ -710,11 +760,11 @@
       "latinSource": null,
       "releaseDate": "2007-02-21",
       "similar": [
+        "apple:al:1445118452",
         "apple:al:1375007287",
         "apple:al:279691838",
         "apple:al:1838917127",
         "apple:al:1451567083",
-        "apple:al:1840081735",
         "apple:al:1748185853",
         "apple:al:1438144187",
         "apple:al:949250891",
@@ -789,12 +839,12 @@
         "apple:al:1445145788",
         "apple:al:1538265733",
         "apple:al:1394013451",
+        "apple:al:1428766398",
         "apple:al:1451567625",
         "apple:al:604748196",
         "apple:al:1706831732",
         "apple:al:1564752132",
-        "apple:al:1534620182",
-        "apple:al:1490256978"
+        "apple:al:1534620182"
       ],
       "title": "人間開花",
       "titleLatin": "Ningen kaika",
@@ -811,12 +861,12 @@
       "releaseDate": "2020-09-01",
       "similar": [
         "apple:al:1639449124",
-        "apple:al:1537460610",
         "apple:al:1627629613",
+        "apple:al:1537460610",
         "apple:al:1611482396",
         "apple:al:1468137281",
-        "apple:al:1438144187",
         "apple:al:1496731153",
+        "apple:al:1438144187",
         "apple:al:1534620182",
         "apple:al:1479397582",
         "apple:al:1706831732"
@@ -836,8 +886,8 @@
       "releaseDate": "2020-10-25",
       "similar": [
         "apple:al:1490256978",
-        "apple:al:1538265733",
         "apple:al:1623304208",
+        "apple:al:1538265733",
         "apple:al:1479397582",
         "apple:al:1496731153",
         "apple:al:1566811794",
@@ -865,11 +915,11 @@
         "apple:al:1471459431",
         "apple:al:1468137281",
         "apple:al:1496731153",
+        "apple:al:1428766398",
         "apple:al:1534620182",
         "apple:al:1479397582",
         "apple:al:1518843994",
-        "apple:al:1706831732",
-        "apple:al:1456062834"
+        "apple:al:1706831732"
       ],
       "title": "Lemon - Single",
       "titleLatin": null,
@@ -894,7 +944,7 @@
         "apple:al:1273709789",
         "apple:al:1518843994",
         "apple:al:1706831732",
-        "apple:al:1456062834"
+        "apple:al:1428766398"
       ],
       "title": "STRAY SHEEP",
       "titleLatin": null,
@@ -935,16 +985,16 @@
       "latinSource": null,
       "releaseDate": "2013-06-26",
       "similar": [
-        "apple:al:913802950",
         "apple:al:604748196",
+        "apple:al:913802950",
         "apple:al:1024006746",
         "apple:al:1445145788",
         "apple:al:1402042886",
         "apple:al:1518843994",
         "apple:al:1838917127",
         "apple:al:1538265733",
-        "apple:al:1375007287",
-        "apple:al:279691838"
+        "apple:al:1445118452",
+        "apple:al:1375007287"
       ],
       "title": "TOKYO  - LOVE -",
       "titleLatin": null,
@@ -986,15 +1036,15 @@
       "releaseDate": "2021-05-21",
       "similar": [
         "apple:al:1706831732",
-        "apple:al:1681600496",
         "apple:al:1459216693",
-        "apple:al:1579439167",
+        "apple:al:1691229798",
+        "apple:al:1648411350",
         "apple:al:1534620182",
         "apple:al:1490256978",
         "apple:al:1496731153",
         "apple:al:1468137281",
-        "apple:al:1803063207",
-        "apple:al:6819551081"
+        "apple:al:1860538546",
+        "apple:al:6792947885"
       ],
       "title": "きらり - Single",
       "titleLatin": "Kirari",
@@ -1036,15 +1086,15 @@
       "releaseDate": "2021-08-13",
       "similar": [
         "apple:al:1648108987",
+        "apple:al:1681600496",
         "apple:al:1714599649",
-        "apple:al:1648865573",
         "apple:al:1564752132",
         "apple:al:1534620182",
         "apple:al:1490256978",
         "apple:al:1496731153",
         "apple:al:1468137281",
-        "apple:al:1821849174",
-        "apple:al:6793888333"
+        "apple:al:1794066812",
+        "apple:al:6837295976"
       ],
       "title": "水平線 - Single",
       "titleLatin": "Suiheisen",
@@ -1140,11 +1190,11 @@
         "apple:al:949250891",
         "apple:al:273169161",
         "apple:al:1273709789",
+        "apple:al:1808822132",
         "apple:al:1528119626",
         "apple:al:1842368524",
         "apple:al:1537460610",
-        "apple:al:1611482396",
-        "apple:al:1639449124"
+        "apple:al:1611482396"
       ],
       "title": "TOKYO - SAKURA -",
       "titleLatin": null,
@@ -1161,15 +1211,15 @@
       "releaseDate": "2022-05-24",
       "similar": [
         "apple:al:1534620182",
-        "apple:al:1736730528",
         "apple:al:1496731153",
         "apple:al:1771366340",
         "apple:al:1566811794",
         "apple:al:1528119626",
+        "apple:al:1736730528",
         "apple:al:1611482396",
         "apple:al:1585848047",
         "apple:al:1648108987",
-        "apple:al:1860538546"
+        "apple:al:1795905599"
       ],
       "title": "ダンスホール - Single",
       "titleLatin": "Dansu hooru",
@@ -1194,7 +1244,7 @@
         "apple:al:1585848047",
         "apple:al:1736730528",
         "apple:al:1648108987",
-        "apple:al:1842368524"
+        "apple:al:1840081735"
       ],
       "title": "Unity - EP",
       "titleLatin": null,
@@ -1244,7 +1294,7 @@
         "apple:al:1585848047",
         "apple:al:1736730528",
         "apple:al:1648108987",
-        "apple:al:1842368524"
+        "apple:al:1840081735"
       ],
       "title": "ベルベットの詩 - Single",
       "titleLatin": "Berubetto no uta",
@@ -1261,15 +1311,15 @@
       "releaseDate": "2022-10-12",
       "similar": [
         "apple:al:1579439167",
+        "apple:al:1648865573",
         "apple:al:1733129984",
         "apple:al:1714599649",
-        "apple:al:1681600496",
         "apple:al:1736730528",
         "apple:al:1534620182",
         "apple:al:1496731153",
         "apple:al:1528119626",
         "apple:al:1585848047",
-        "apple:al:6793888333"
+        "apple:al:6785734869"
       ],
       "title": "Subtitle - Single",
       "titleLatin": null,
@@ -1292,9 +1342,9 @@
         "apple:al:1771366340",
         "apple:al:1564752132",
         "apple:al:1528119626",
-        "apple:al:1648108987",
         "apple:al:1585848047",
-        "apple:al:1884257488"
+        "apple:al:1648108987",
+        "apple:al:6818000110"
       ],
       "title": "アイラブユー - Single",
       "titleLatin": "Ai rabu yuu",
@@ -1310,16 +1360,16 @@
       "latinSource": null,
       "releaseDate": "2022-10-18",
       "similar": [
-        "apple:al:1579439167",
         "apple:al:1648108987",
+        "apple:al:1579439167",
         "apple:al:1733129984",
-        "apple:al:1714599649",
+        "apple:al:1706829225",
         "apple:al:1736730528",
         "apple:al:1534620182",
         "apple:al:1496731153",
         "apple:al:1528119626",
         "apple:al:1585848047",
-        "apple:al:6785734869"
+        "apple:al:1892738151"
       ],
       "title": "Soranji - Single",
       "titleLatin": null,
@@ -1337,14 +1387,14 @@
       "similar": [
         "apple:al:949250891",
         "apple:al:273169161",
-        "apple:al:585972750",
         "apple:al:1440746376",
+        "apple:al:585972750",
         "apple:al:6774039193",
-        "apple:al:1879524863",
-        "apple:al:1795905599",
         "apple:al:6789046108",
+        "apple:al:1542182291",
         "apple:al:6810920370",
-        "apple:al:1542182291"
+        "apple:al:1496731153",
+        "apple:al:1534620182"
       ],
       "title": "TOKYO - FIRST LOVE -",
       "titleLatin": null,
@@ -1360,15 +1410,15 @@
       "latinSource": "cutlet",
       "releaseDate": "2023-04-25",
       "similar": [
+        "apple:al:1733129984",
+        "apple:al:1803063207",
         "apple:al:1714599649",
         "apple:al:1794066812",
-        "apple:al:1803063207",
-        "apple:al:1564752132",
-        "apple:al:1648108987",
         "apple:al:1579439167",
-        "apple:al:1837658528",
-        "apple:al:1736730528",
+        "apple:al:1648108987",
         "apple:al:1807959955",
+        "apple:al:1736730528",
+        "apple:al:1837658528",
         "apple:al:1846753945"
       ],
       "title": "ケセラセラ - Single",
@@ -1385,16 +1435,16 @@
       "latinSource": null,
       "releaseDate": "2023-06-14",
       "similar": [
-        "apple:al:1648411350",
-        "apple:al:1564752132",
-        "apple:al:1803063207",
         "apple:al:1736730528",
         "apple:al:1807959955",
-        "apple:al:1714599649",
-        "apple:al:1794066812",
+        "apple:al:1648411350",
+        "apple:al:1564752132",
         "apple:al:1795905599",
-        "apple:al:1648108987",
-        "apple:al:1837658528"
+        "apple:al:1714599649",
+        "apple:al:1803063207",
+        "apple:al:1840081735",
+        "apple:al:1794066812",
+        "apple:al:1648108987"
       ],
       "title": "ANTENNA",
       "titleLatin": null,
@@ -1418,8 +1468,8 @@
         "apple:al:1490256978",
         "apple:al:1496731153",
         "apple:al:1468137281",
-        "apple:al:6817260750",
-        "apple:al:6823102256"
+        "apple:al:6838556083",
+        "apple:al:1894837142"
       ],
       "title": "しわあわせ - Single",
       "titleLatin": "Shiwaawase",
@@ -1439,7 +1489,7 @@
         "apple:al:1445145788",
         "apple:al:1459216693",
         "apple:al:1402042886",
-        "apple:al:1579439167",
+        "apple:al:1648411350",
         "apple:al:1534620182",
         "apple:al:1490256978",
         "apple:al:1538265733",
@@ -1460,16 +1510,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2023-10-13",
       "similar": [
-        "apple:al:1860453443",
-        "apple:al:1808822132",
+        "apple:al:1854334752",
         "apple:al:1831207782",
         "apple:al:1821087726",
         "apple:al:1585848047",
-        "apple:al:1840081735",
+        "apple:al:1860453443",
         "apple:al:1842368524",
+        "apple:al:1840081735",
         "apple:al:1771366340",
         "apple:al:1795905599",
-        "apple:al:1736730528"
+        "apple:al:1793026346"
       ],
       "title": "花 - Single",
       "titleLatin": "Hana",
@@ -1486,15 +1536,15 @@
       "releaseDate": "2021-04-11",
       "similar": [
         "apple:al:1681600496",
-        "apple:al:1648108987",
-        "apple:al:1579439167",
         "apple:al:1564752132",
+        "apple:al:1579439167",
+        "apple:al:1648108987",
         "apple:al:1534620182",
         "apple:al:1490256978",
         "apple:al:1496731153",
         "apple:al:1468137281",
         "apple:al:6820428726",
-        "apple:al:6822658970"
+        "apple:al:6826982161"
       ],
       "title": "replica",
       "titleLatin": null,
@@ -1515,11 +1565,11 @@
         "apple:al:913802950",
         "apple:al:1024006746",
         "apple:al:1273709789",
+        "apple:al:1428766398",
         "apple:al:1838917127",
         "apple:al:1606368929",
         "apple:al:1706831732",
-        "apple:al:1534620182",
-        "apple:al:1490256978"
+        "apple:al:1534620182"
       ],
       "title": "TOKYO - WINTER MAGIC",
       "titleLatin": null,
@@ -1535,16 +1585,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2024-03-15",
       "similar": [
-        "apple:al:1794066812",
+        "apple:al:1790599503",
         "apple:al:6793888333",
         "apple:al:6822658970",
-        "apple:al:1648108987",
         "apple:al:6820428726",
-        "apple:al:1681600496",
+        "apple:al:6826982161",
         "apple:al:6837295976",
-        "apple:al:6799944399",
-        "apple:al:6819551081",
-        "apple:al:6803798492"
+        "apple:al:1794066812",
+        "apple:al:1894988524",
+        "apple:al:1860538546",
+        "apple:al:6799944399"
       ],
       "title": "満ちてゆく - Single",
       "titleLatin": "Michite yuku",
@@ -1560,16 +1610,16 @@
       "latinSource": null,
       "releaseDate": "2024-03-25",
       "similar": [
-        "apple:al:6817668875",
-        "apple:al:6818000110",
-        "apple:al:1891943324",
-        "apple:al:1648411350",
-        "apple:al:6823148837",
+        "apple:al:1691229798",
+        "apple:al:6824719544",
+        "apple:al:6835788955",
+        "apple:al:6823156003",
         "apple:al:1807959955",
+        "apple:al:6803798492",
         "apple:al:1884257488",
-        "apple:al:1860538546",
-        "apple:al:1894988524",
-        "apple:al:6835788955"
+        "apple:al:1648411350",
+        "apple:al:6819551081",
+        "apple:al:6817668875"
       ],
       "title": "SUPER REAL ME - EP",
       "titleLatin": null,
@@ -1585,16 +1635,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2024-04-12",
       "similar": [
-        "apple:al:1846753945",
         "apple:al:6803148720",
-        "apple:al:1894837142",
-        "apple:al:6817260750",
-        "apple:al:1808852878",
+        "apple:al:1846753945",
+        "apple:al:6838556083",
         "apple:al:1837658528",
+        "apple:al:1894837142",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "ライラック - Single",
       "titleLatin": "Rairakku",
@@ -1618,8 +1668,8 @@
         "apple:al:1534620182",
         "apple:al:1479397582",
         "apple:al:1706831732",
-        "apple:al:1840081735",
-        "apple:al:1438144187"
+        "apple:al:1438144187",
+        "apple:al:1821087726"
       ],
       "title": "Best of Fujii Kaze 2020-2024",
       "titleLatin": null,
@@ -1637,14 +1687,14 @@
       "similar": [
         "apple:al:6817316270",
         "apple:al:6826973471",
-        "apple:al:1795905599",
-        "apple:al:1879524863",
         "apple:al:1826924327",
         "apple:al:6774039193",
         "apple:al:6789046108",
         "apple:al:6810920370",
         "apple:al:1639449124",
-        "apple:al:1860538546"
+        "apple:al:1795905599",
+        "apple:al:1879524863",
+        "apple:al:1842368524"
       ],
       "title": "風神 - Single",
       "titleLatin": "Fuujin",
@@ -1660,20 +1710,45 @@
       "latinSource": "cutlet",
       "releaseDate": "2025-01-20",
       "similar": [
-        "apple:al:1884257488",
+        "apple:al:6793888333",
+        "apple:al:1733129984",
+        "apple:al:6822658970",
+        "apple:al:6820428726",
+        "apple:al:6826982161",
+        "apple:al:6837295976",
+        "apple:al:1794066812",
         "apple:al:1894988524",
-        "apple:al:6835788955",
-        "apple:al:6824719544",
-        "apple:al:1736730528",
-        "apple:al:6817668875",
-        "apple:al:6818000110",
-        "apple:al:6823156003",
-        "apple:al:6823148837",
-        "apple:al:1807959955"
+        "apple:al:6799944399",
+        "apple:al:1860538546"
       ],
       "title": "ダーリン - EP",
       "titleLatin": "Daarin",
       "type": "ep"
+    },
+    {
+      "artistDisplay": "ILLIT",
+      "artistIds": [
+        "apple:ar:1734551937"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/be/38/2bbe3800-08d2-c340-af71-b828da918ba6/25UMGIM01018.rgb.jpg/300x300bb.jpg",
+      "id": "apple:al:1793026346",
+      "latinSource": null,
+      "releaseDate": "2025-02-14",
+      "similar": [
+        "apple:al:6823148837",
+        "apple:al:1879524863",
+        "apple:al:1795905599",
+        "apple:al:6818000110",
+        "apple:al:6817668875",
+        "apple:al:1891943324",
+        "apple:al:6810920370",
+        "apple:al:6789046108",
+        "apple:al:6774039193",
+        "apple:al:6826973471"
+      ],
+      "title": "Almond Chocolate - Single",
+      "titleLatin": null,
+      "type": "single"
     },
     {
       "artistDisplay": "=LOVE",
@@ -1685,16 +1760,16 @@
       "latinSource": "manual",
       "releaseDate": "2025-02-10",
       "similar": [
-        "apple:al:6822658970",
+        "apple:al:6837295976",
+        "apple:al:1803063207",
+        "apple:al:6799944399",
+        "apple:al:1681600496",
+        "apple:al:6793888333",
         "apple:al:1733129984",
         "apple:al:6820428726",
-        "apple:al:6793888333",
-        "apple:al:1681600496",
-        "apple:al:6837295976",
-        "apple:al:6799944399",
-        "apple:al:6819551081",
-        "apple:al:6803798492",
-        "apple:al:6815505067"
+        "apple:al:6826982161",
+        "apple:al:6834199101",
+        "apple:al:1892738151"
       ],
       "title": "とくべチュ、して - Single",
       "titleLatin": "Tokubechu, shite",
@@ -1710,16 +1785,16 @@
       "latinSource": "provider",
       "releaseDate": "2025-02-20",
       "similar": [
-        "apple:al:6826973471",
         "apple:al:1879524863",
-        "apple:al:6774039193",
-        "apple:al:1771366340",
-        "apple:al:6817316270",
-        "apple:al:6789046108",
         "apple:al:6810920370",
-        "apple:al:1826924327",
-        "apple:al:1860538546",
-        "apple:al:1807959955"
+        "apple:al:1793026346",
+        "apple:al:6789046108",
+        "apple:al:6823148837",
+        "apple:al:6774039193",
+        "apple:al:6826973471",
+        "apple:al:6818000110",
+        "apple:al:6817668875",
+        "apple:al:1771366340"
       ],
       "title": "怪獣 - Single",
       "titleLatin": "Kaijuu",
@@ -1735,16 +1810,16 @@
       "latinSource": null,
       "releaseDate": "2025-04-02",
       "similar": [
-        "apple:al:6819551081",
-        "apple:al:1823814178",
-        "apple:al:6803798492",
-        "apple:al:6815505067",
-        "apple:al:6820428726",
+        "apple:al:6837295976",
+        "apple:al:1681600496",
         "apple:al:1794066812",
-        "apple:al:1733129984",
-        "apple:al:6824719544",
         "apple:al:6793888333",
-        "apple:al:6835788955"
+        "apple:al:1733129984",
+        "apple:al:6799944399",
+        "apple:al:6820428726",
+        "apple:al:6826982161",
+        "apple:al:1894988524",
+        "apple:al:1860538546"
       ],
       "title": "ROSE - Single",
       "titleLatin": null,
@@ -1760,16 +1835,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2025-04-25",
       "similar": [
-        "apple:al:6823148837",
-        "apple:al:1860538546",
-        "apple:al:6818000110",
-        "apple:al:6817668875",
+        "apple:al:6815505067",
+        "apple:al:6803798492",
+        "apple:al:1884257488",
+        "apple:al:6819551081",
+        "apple:al:6824719544",
+        "apple:al:1691229798",
         "apple:al:1736730528",
-        "apple:al:6810920370",
-        "apple:al:1891943324",
-        "apple:al:6789046108",
-        "apple:al:6774039193",
-        "apple:al:1879524863"
+        "apple:al:1860538546",
+        "apple:al:6835788955",
+        "apple:al:6820428726"
       ],
       "title": "夢中 - Single",
       "titleLatin": "Muchuu",
@@ -1785,16 +1860,16 @@
       "latinSource": null,
       "releaseDate": "2025-04-23",
       "similar": [
-        "apple:al:1831207782",
-        "apple:al:1821087726",
         "apple:al:1860453443",
-        "apple:al:1874221478",
+        "apple:al:1842368524",
+        "apple:al:1821087726",
+        "apple:al:1831207782",
         "apple:al:1840081735",
-        "apple:al:1890060754",
-        "apple:al:1710724726",
-        "apple:al:6777027008",
-        "apple:al:6793456209",
-        "apple:al:6778272101"
+        "apple:al:1874221478",
+        "apple:al:6817316270",
+        "apple:al:1771366340",
+        "apple:al:6826973471",
+        "apple:al:1710724726"
       ],
       "title": "ROSE - Single",
       "titleLatin": null,
@@ -1810,16 +1885,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2025-04-28",
       "similar": [
+        "apple:al:1867354077",
+        "apple:al:6824399887",
         "apple:al:1837658528",
-        "apple:al:1869537741",
         "apple:al:1892738151",
-        "apple:al:6808172946",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399",
-        "apple:al:6803148720",
+        "apple:al:6834199101",
         "apple:al:1821849174",
-        "apple:al:1894837142"
+        "apple:al:6803148720",
+        "apple:al:6792630528",
+        "apple:al:6785734869",
+        "apple:al:6838556083"
       ],
       "title": "ブルーアンバー - Single",
       "titleLatin": "Buruu anbaa",
@@ -1836,15 +1911,15 @@
       "releaseDate": "2025-07-02",
       "similar": [
         "apple:al:1831207782",
-        "apple:al:1808822132",
         "apple:al:1860453443",
-        "apple:al:1840081735",
         "apple:al:1874221478",
         "apple:al:1890060754",
+        "apple:al:1808822132",
         "apple:al:1710724726",
         "apple:al:1842368524",
         "apple:al:6793456209",
-        "apple:al:6778272101"
+        "apple:al:6778272101",
+        "apple:al:6776482572"
       ],
       "title": "革命道中 - On The Way - Single",
       "titleLatin": "Kakumei douchuu - On The Way",
@@ -1860,16 +1935,16 @@
       "latinSource": null,
       "releaseDate": "2025-07-14",
       "similar": [
-        "apple:al:6837295976",
-        "apple:al:6799944399",
-        "apple:al:6792630528",
-        "apple:al:6793888333",
-        "apple:al:1733129984",
-        "apple:al:1867354077",
-        "apple:al:6820428726",
+        "apple:al:6834199101",
+        "apple:al:6808172946",
         "apple:al:1892738151",
+        "apple:al:6792630528",
+        "apple:al:6785734869",
+        "apple:al:6799944399",
+        "apple:al:1808852878",
+        "apple:al:6824399887",
         "apple:al:1837658528",
-        "apple:al:1808852878"
+        "apple:al:6793888333"
       ],
       "title": "Blue Jeans - Single",
       "titleLatin": null,
@@ -1885,14 +1960,14 @@
       "latinSource": null,
       "releaseDate": "2024-04-12",
       "similar": [
+        "apple:al:1894988524",
+        "apple:al:6792947885",
+        "apple:al:6826982161",
         "apple:al:6820428726",
-        "apple:al:6822658970",
-        "apple:al:1794066812",
+        "apple:al:1860538546",
         "apple:al:1733129984",
         "apple:al:6793888333",
         "apple:al:6819551081",
-        "apple:al:1648108987",
-        "apple:al:6803798492",
         "apple:al:6815505067",
         "apple:al:6837295976"
       ],
@@ -1910,16 +1985,16 @@
       "latinSource": null,
       "releaseDate": "2025-07-19",
       "similar": [
+        "apple:al:1840081735",
         "apple:al:6817316270",
         "apple:al:1771366340",
         "apple:al:6826973471",
-        "apple:al:1795905599",
-        "apple:al:1879524863",
-        "apple:al:6774039193",
         "apple:al:1842368524",
         "apple:al:6789046108",
         "apple:al:6810920370",
-        "apple:al:1860538546"
+        "apple:al:1795905599",
+        "apple:al:1808822132",
+        "apple:al:1879524863"
       ],
       "title": "Carrying Happiness - Single",
       "titleLatin": null,
@@ -1936,15 +2011,15 @@
       "releaseDate": "2025-08-11",
       "similar": [
         "apple:al:1821087726",
-        "apple:al:1808822132",
-        "apple:al:1860453443",
         "apple:al:1874221478",
-        "apple:al:1840081735",
+        "apple:al:1860453443",
         "apple:al:1890060754",
         "apple:al:1710724726",
+        "apple:al:1808822132",
         "apple:al:6777027008",
         "apple:al:6793456209",
-        "apple:al:6778272101"
+        "apple:al:6778272101",
+        "apple:al:6776482572"
       ],
       "title": "夏の影 - Single",
       "titleLatin": "Natsu no kage",
@@ -1960,16 +2035,16 @@
       "latinSource": null,
       "releaseDate": "2025-09-15",
       "similar": [
+        "apple:al:6824399887",
         "apple:al:1808852878",
-        "apple:al:1892738151",
-        "apple:al:1869537741",
-        "apple:al:6808172946",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399",
-        "apple:al:1821849174",
+        "apple:al:6788211807",
         "apple:al:6803148720",
-        "apple:al:1894837142"
+        "apple:al:1892738151",
+        "apple:al:6838556083",
+        "apple:al:6834199101",
+        "apple:al:1894837142",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "IRIS OUT - Single",
       "titleLatin": null,
@@ -1986,15 +2061,15 @@
       "releaseDate": "2010-06-09",
       "similar": [
         "apple:al:1451567083",
+        "apple:al:1445118452",
         "apple:al:1375007287",
         "apple:al:279691838",
         "apple:al:604748196",
-        "apple:al:913802950",
         "apple:al:1024006746",
+        "apple:al:913802950",
         "apple:al:1485857244",
-        "apple:al:1894988524",
-        "apple:al:1790599503",
-        "apple:al:6835788955"
+        "apple:al:1841344389",
+        "apple:al:1518843994"
       ],
       "title": "Nicheシンドローム",
       "titleLatin": "Niche shindoroomu",
@@ -2011,16 +2086,16 @@
       "latinSource": null,
       "releaseDate": "2025-09-22",
       "similar": [
-        "apple:al:1821087726",
-        "apple:al:1831207782",
-        "apple:al:1808822132",
-        "apple:al:1860453443",
-        "apple:al:1874221478",
+        "apple:al:1826924327",
+        "apple:al:6817316270",
+        "apple:al:1771366340",
+        "apple:al:6826973471",
         "apple:al:1842368524",
-        "apple:al:1890060754",
-        "apple:al:1710724726",
-        "apple:al:6793456209",
-        "apple:al:6778272101"
+        "apple:al:6789046108",
+        "apple:al:6810920370",
+        "apple:al:1808822132",
+        "apple:al:1795905599",
+        "apple:al:1879524863"
       ],
       "title": "JANE DOE - Single",
       "titleLatin": null,
@@ -2037,15 +2112,15 @@
       "releaseDate": "2025-09-28",
       "similar": [
         "apple:al:6835788955",
-        "apple:al:1894988524",
-        "apple:al:6792947885",
+        "apple:al:1736730528",
         "apple:al:6824719544",
         "apple:al:6823156003",
+        "apple:al:1807959955",
         "apple:al:6817668875",
+        "apple:al:6803798492",
         "apple:al:6818000110",
-        "apple:al:6819551081",
-        "apple:al:6823148837",
-        "apple:al:1807959955"
+        "apple:al:1884257488",
+        "apple:al:6819551081"
       ],
       "title": "GOOD DAY - Single",
       "titleLatin": null,
@@ -2061,16 +2136,16 @@
       "latinSource": null,
       "releaseDate": "2025-04-25",
       "similar": [
-        "apple:al:1826924327",
-        "apple:al:6817316270",
+        "apple:al:1808822132",
         "apple:al:1840081735",
+        "apple:al:1826924327",
+        "apple:al:1860453443",
+        "apple:al:6817316270",
         "apple:al:1771366340",
         "apple:al:6826973471",
-        "apple:al:1795905599",
         "apple:al:1821087726",
-        "apple:al:1879524863",
-        "apple:al:1808822132",
-        "apple:al:1860453443"
+        "apple:al:6789046108",
+        "apple:al:6810920370"
       ],
       "title": "BE:ST",
       "titleLatin": null,
@@ -2086,19 +2161,44 @@
       "latinSource": "cutlet",
       "releaseDate": "2025-10-27",
       "similar": [
-        "apple:al:1739088465",
         "apple:al:6803148720",
+        "apple:al:6838556083",
+        "apple:al:1739088465",
         "apple:al:1894837142",
-        "apple:al:6817260750",
-        "apple:al:1808852878",
         "apple:al:1837658528",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "好きすぎて滅! - Single",
       "titleLatin": "Suki sugite metsu!",
+      "type": "single"
+    },
+    {
+      "artistDisplay": "HANA",
+      "artistIds": [
+        "apple:ar:1792783458"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/01/e7/b901e721-2b9d-adf2-cec6-387848bb22a0/4547366792928.jpg/300x300bb.jpg",
+      "id": "apple:al:1854334752",
+      "latinSource": null,
+      "releaseDate": "2025-12-05",
+      "similar": [
+        "apple:al:6777027008",
+        "apple:al:6793456209",
+        "apple:al:6778272101",
+        "apple:al:6776482572",
+        "apple:al:6785411719",
+        "apple:al:1710724726",
+        "apple:al:1890060754",
+        "apple:al:1874221478",
+        "apple:al:1831207782",
+        "apple:al:1821087726"
+      ],
+      "title": "NON STOP - Single",
+      "titleLatin": null,
       "type": "single"
     },
     {
@@ -2111,14 +2211,14 @@
       "latinSource": "cutlet",
       "releaseDate": "2025-12-27",
       "similar": [
-        "apple:al:1874221478",
-        "apple:al:1808822132",
-        "apple:al:1831207782",
         "apple:al:1821087726",
+        "apple:al:1831207782",
+        "apple:al:1808822132",
+        "apple:al:1874221478",
+        "apple:al:1842368524",
         "apple:al:1890060754",
-        "apple:al:1840081735",
         "apple:al:1710724726",
-        "apple:al:6777027008",
+        "apple:al:1840081735",
         "apple:al:6793456209",
         "apple:al:6778272101"
       ],
@@ -2136,16 +2236,16 @@
       "latinSource": null,
       "releaseDate": "2026-01-09",
       "similar": [
+        "apple:al:6792947885",
+        "apple:al:1894988524",
+        "apple:al:6819551081",
+        "apple:al:1823814178",
         "apple:al:1807959955",
-        "apple:al:6823148837",
-        "apple:al:6810920370",
-        "apple:al:6789046108",
-        "apple:al:6818000110",
-        "apple:al:6817668875",
-        "apple:al:1736730528",
-        "apple:al:6774039193",
-        "apple:al:1891943324",
-        "apple:al:1879524863"
+        "apple:al:6815505067",
+        "apple:al:6820428726",
+        "apple:al:6824719544",
+        "apple:al:1733129984",
+        "apple:al:6793888333"
       ],
       "title": "AIZO - Single",
       "titleLatin": null,
@@ -2161,16 +2261,16 @@
       "latinSource": null,
       "releaseDate": "2026-01-12",
       "similar": [
-        "apple:al:6785734869",
         "apple:al:1892738151",
-        "apple:al:6792630528",
-        "apple:al:1837658528",
-        "apple:al:6799944399",
         "apple:al:1808852878",
-        "apple:al:1869537741",
+        "apple:al:6834199101",
         "apple:al:1821849174",
-        "apple:al:6793888333",
-        "apple:al:1733129984"
+        "apple:al:6824399887",
+        "apple:al:1837658528",
+        "apple:al:6792630528",
+        "apple:al:6785734869",
+        "apple:al:6799944399",
+        "apple:al:6803148720"
       ],
       "title": "lulu. - Single",
       "titleLatin": null,
@@ -2193,9 +2293,9 @@
         "apple:al:6776482572",
         "apple:al:6785411719",
         "apple:al:1874221478",
-        "apple:al:1860453443",
         "apple:al:1831207782",
-        "apple:al:1821087726"
+        "apple:al:1821087726",
+        "apple:al:1860453443"
       ],
       "title": "Cold Night - Single",
       "titleLatin": null,
@@ -2211,16 +2311,16 @@
       "latinSource": "manual",
       "releaseDate": "2026-02-18",
       "similar": [
-        "apple:al:1808852878",
         "apple:al:1837658528",
-        "apple:al:1892738151",
-        "apple:al:6808172946",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399",
+        "apple:al:6788211807",
         "apple:al:6803148720",
+        "apple:al:1808852878",
+        "apple:al:6838556083",
         "apple:al:1894837142",
-        "apple:al:1821849174"
+        "apple:al:1892738151",
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "爆裂愛してる / 好きすぎて滅! - EP",
       "titleLatin": "Bakuretsu aishiteru / Suki sugite metsu!",
@@ -2236,16 +2336,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-02-17",
       "similar": [
-        "apple:al:1860453443",
-        "apple:al:1808822132",
         "apple:al:1831207782",
         "apple:al:1821087726",
         "apple:al:1890060754",
-        "apple:al:1840081735",
+        "apple:al:1867687784",
+        "apple:al:1860453443",
         "apple:al:6777027008",
         "apple:al:6793456209",
         "apple:al:6778272101",
-        "apple:al:6776482572"
+        "apple:al:6776482572",
+        "apple:al:6785411719"
       ],
       "title": "劇薬中毒 - Single",
       "titleLatin": "Gekiyaku chuudoku",
@@ -2261,16 +2361,16 @@
       "latinSource": null,
       "releaseDate": "2026-03-04",
       "similar": [
+        "apple:al:1793026346",
         "apple:al:1795905599",
-        "apple:al:6774039193",
-        "apple:al:6826973471",
-        "apple:al:1771366340",
-        "apple:al:6789046108",
+        "apple:al:6823148837",
         "apple:al:6810920370",
-        "apple:al:6817316270",
-        "apple:al:1826924327",
-        "apple:al:1860538546",
-        "apple:al:1807959955"
+        "apple:al:6789046108",
+        "apple:al:6818000110",
+        "apple:al:6817668875",
+        "apple:al:6774039193",
+        "apple:al:1891943324",
+        "apple:al:6826973471"
       ],
       "title": "Five - Single",
       "titleLatin": null,
@@ -2286,16 +2386,16 @@
       "latinSource": null,
       "releaseDate": "2026-03-27",
       "similar": [
-        "apple:al:1790599503",
-        "apple:al:1894988524",
-        "apple:al:6835788955",
-        "apple:al:1736730528",
-        "apple:al:6817668875",
-        "apple:al:6818000110",
-        "apple:al:6824719544",
-        "apple:al:6823148837",
+        "apple:al:6803798492",
         "apple:al:1807959955",
-        "apple:al:1860538546"
+        "apple:al:6815505067",
+        "apple:al:6819551081",
+        "apple:al:1860538546",
+        "apple:al:6824719544",
+        "apple:al:1736730528",
+        "apple:al:1841344389",
+        "apple:al:6835788955",
+        "apple:al:6820428726"
       ],
       "title": "Bad Girl - Single",
       "titleLatin": null,
@@ -2313,14 +2413,14 @@
       "similar": [
         "apple:al:1867687784",
         "apple:al:1874221478",
-        "apple:al:1860453443",
         "apple:al:6777027008",
         "apple:al:6793456209",
         "apple:al:1831207782",
         "apple:al:1821087726",
         "apple:al:6778272101",
         "apple:al:6776482572",
-        "apple:al:6785411719"
+        "apple:al:6785411719",
+        "apple:al:1860453443"
       ],
       "title": "飛ぶ時 / 飛ぼうよ - Single",
       "titleLatin": "Tobu ji/tobou yo",
@@ -2336,16 +2436,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-04-13",
       "similar": [
-        "apple:al:1736730528",
         "apple:al:6817668875",
         "apple:al:6818000110",
-        "apple:al:1884257488",
         "apple:al:6823148837",
-        "apple:al:1807959955",
-        "apple:al:1860538546",
-        "apple:al:1894988524",
+        "apple:al:1793026346",
+        "apple:al:1879524863",
+        "apple:al:1795905599",
         "apple:al:6835788955",
-        "apple:al:6810920370"
+        "apple:al:6810920370",
+        "apple:al:6789046108",
+        "apple:al:6824719544"
       ],
       "title": "風と町 - Single",
       "titleLatin": "Kaze to machi",
@@ -2361,16 +2461,16 @@
       "latinSource": null,
       "releaseDate": "2026-04-22",
       "similar": [
-        "apple:al:6808172946",
-        "apple:al:1837658528",
-        "apple:al:1808852878",
-        "apple:al:6785734869",
-        "apple:al:1869537741",
-        "apple:al:6792630528",
-        "apple:al:6799944399",
+        "apple:al:1867354077",
+        "apple:al:6834199101",
         "apple:al:1821849174",
-        "apple:al:6793888333",
-        "apple:al:1733129984"
+        "apple:al:1808852878",
+        "apple:al:6792630528",
+        "apple:al:6824399887",
+        "apple:al:6785734869",
+        "apple:al:1837658528",
+        "apple:al:6799944399",
+        "apple:al:6803148720"
       ],
       "title": "BPM (feat. KREVA) - Single",
       "titleLatin": null,
@@ -2386,16 +2486,16 @@
       "latinSource": null,
       "releaseDate": "2026-04-30",
       "similar": [
-        "apple:al:6803148720",
-        "apple:al:6788211807",
-        "apple:al:1846753945",
         "apple:al:6817260750",
-        "apple:al:1808852878",
+        "apple:al:1846753945",
+        "apple:al:6803148720",
+        "apple:al:1739088465",
         "apple:al:1837658528",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "MAMIHLAPINATAPAI - EP",
       "titleLatin": null,
@@ -2411,16 +2511,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-09-07",
       "similar": [
-        "apple:al:6835788955",
-        "apple:al:1841344389",
         "apple:al:6792947885",
-        "apple:al:6824719544",
-        "apple:al:6823156003",
-        "apple:al:6817668875",
-        "apple:al:6818000110",
+        "apple:al:1823814178",
+        "apple:al:1860538546",
+        "apple:al:6826982161",
         "apple:al:6819551081",
-        "apple:al:6823148837",
-        "apple:al:1807959955"
+        "apple:al:6820428726",
+        "apple:al:1733129984",
+        "apple:al:6793888333",
+        "apple:al:6815505067",
+        "apple:al:6824719544"
       ],
       "title": "アイドルパワー - Single",
       "titleLatin": "Aidoru pawaa",
@@ -2463,14 +2563,14 @@
       "similar": [
         "apple:al:1374992793",
         "apple:al:1485857244",
+        "apple:al:1445118452",
         "apple:al:1838917127",
         "apple:al:604748196",
         "apple:al:1451567083",
         "apple:al:913802950",
         "apple:al:6785411719",
         "apple:al:6778272101",
-        "apple:al:6793456209",
-        "apple:al:6777027008"
+        "apple:al:6793456209"
       ],
       "title": "Superfly",
       "titleLatin": null,
@@ -2487,15 +2587,15 @@
       "releaseDate": "1994-10-28",
       "similar": [
         "apple:al:1440746376",
-        "apple:al:1440758960",
-        "apple:al:1771366340",
-        "apple:al:1496731153",
-        "apple:al:1566811794",
-        "apple:al:6817316270",
-        "apple:al:1468137281",
-        "apple:al:1542182291",
-        "apple:al:1795905599",
-        "apple:al:1879524863"
+        "apple:al:1440763349",
+        "apple:al:1681600496",
+        "apple:al:1803063207",
+        "apple:al:913802950",
+        "apple:al:1733129984",
+        "apple:al:6837295976",
+        "apple:al:1394013451",
+        "apple:al:1794066812",
+        "apple:al:6820428726"
       ],
       "title": "Merry Christmas",
       "titleLatin": null,
@@ -2512,15 +2612,15 @@
       "releaseDate": "2013-03-13",
       "similar": [
         "apple:al:1451567083",
-        "apple:al:913802950",
         "apple:al:1024006746",
+        "apple:al:913802950",
         "apple:al:1518843994",
         "apple:al:1838917127",
         "apple:al:1402042886",
         "apple:al:1445145788",
         "apple:al:1538265733",
-        "apple:al:1375007287",
-        "apple:al:279691838"
+        "apple:al:1445118452",
+        "apple:al:1375007287"
       ],
       "title": "sakanaction",
       "titleLatin": null,
@@ -2536,16 +2636,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-06-15",
       "similar": [
-        "apple:al:1879524863",
-        "apple:al:1795905599",
         "apple:al:6826973471",
         "apple:al:6789046108",
         "apple:al:6810920370",
         "apple:al:1771366340",
         "apple:al:6817316270",
-        "apple:al:1860538546",
+        "apple:al:1795905599",
         "apple:al:1826924327",
-        "apple:al:1807959955"
+        "apple:al:1879524863",
+        "apple:al:1793026346",
+        "apple:al:6823148837"
       ],
       "title": "烏 - Raven - Single",
       "titleLatin": "Karasu - Raven",
@@ -2566,12 +2666,12 @@
         "apple:al:6778272101",
         "apple:al:6793456209",
         "apple:al:6777027008",
-        "apple:al:1867687784",
+        "apple:al:1854334752",
         "apple:al:1890060754",
         "apple:al:1874221478",
-        "apple:al:1860453443",
         "apple:al:1831207782",
-        "apple:al:1821087726"
+        "apple:al:1821087726",
+        "apple:al:1860453443"
       ],
       "title": "777 (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk) - Single",
       "titleLatin": null,
@@ -2588,15 +2688,15 @@
       "releaseDate": "2026-06-29",
       "similar": [
         "apple:al:6793456209",
+        "apple:al:1854334752",
         "apple:al:6778272101",
         "apple:al:6776482572",
         "apple:al:6785411719",
-        "apple:al:1867687784",
         "apple:al:1890060754",
         "apple:al:1874221478",
-        "apple:al:1860453443",
         "apple:al:1831207782",
-        "apple:al:1821087726"
+        "apple:al:1821087726",
+        "apple:al:1860453443"
       ],
       "title": "Missing - Single",
       "titleLatin": null,
@@ -2616,12 +2716,12 @@
         "apple:al:6785411719",
         "apple:al:6793456209",
         "apple:al:6777027008",
-        "apple:al:1867687784",
+        "apple:al:1854334752",
         "apple:al:1890060754",
         "apple:al:1874221478",
-        "apple:al:1860453443",
         "apple:al:1831207782",
-        "apple:al:1821087726"
+        "apple:al:1821087726",
+        "apple:al:1860453443"
       ],
       "title": "GOLDEN HOUR : Part.5 - EP",
       "titleLatin": null,
@@ -2641,13 +2741,13 @@
         "apple:al:6817260750",
         "apple:al:6823102256",
         "apple:al:6803148720",
-        "apple:al:6788211807",
-        "apple:al:1808852878",
+        "apple:al:1739088465",
         "apple:al:1837658528",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel) - Single",
       "titleLatin": "Yes! Tokyo (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
@@ -2667,12 +2767,12 @@
         "apple:al:6778272101",
         "apple:al:6793456209",
         "apple:al:6777027008",
-        "apple:al:1867687784",
+        "apple:al:1854334752",
         "apple:al:1890060754",
         "apple:al:1874221478",
-        "apple:al:1860453443",
         "apple:al:1831207782",
-        "apple:al:1821087726"
+        "apple:al:1821087726",
+        "apple:al:1860453443"
       ],
       "title": "グッタイム - Single",
       "titleLatin": "Guttaimu",
@@ -2688,16 +2788,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-07-12",
       "similar": [
-        "apple:al:1867354077",
         "apple:al:6792630528",
-        "apple:al:1892738151",
         "apple:al:6799944399",
-        "apple:al:1837658528",
-        "apple:al:1808852878",
+        "apple:al:6808172946",
         "apple:al:1821849174",
-        "apple:al:1869537741",
+        "apple:al:6834199101",
+        "apple:al:1892738151",
         "apple:al:6793888333",
-        "apple:al:1733129984"
+        "apple:al:1733129984",
+        "apple:al:1808852878",
+        "apple:al:6820428726"
       ],
       "title": "マイオンリー - Single",
       "titleLatin": "Mai onrii",
@@ -2713,16 +2813,16 @@
       "latinSource": null,
       "releaseDate": "2026-07-13",
       "similar": [
-        "apple:al:1846753945",
         "apple:al:6803148720",
-        "apple:al:1894837142",
-        "apple:al:6817260750",
-        "apple:al:1808852878",
+        "apple:al:1869537741",
         "apple:al:1837658528",
+        "apple:al:6838556083",
+        "apple:al:1894837142",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "Brand New - Single",
       "titleLatin": null,
@@ -2740,14 +2840,14 @@
       "similar": [
         "apple:al:6810920370",
         "apple:al:6774039193",
-        "apple:al:1879524863",
         "apple:al:1795905599",
         "apple:al:6826973471",
-        "apple:al:1860538546",
+        "apple:al:1879524863",
         "apple:al:1771366340",
-        "apple:al:1807959955",
         "apple:al:6817316270",
-        "apple:al:6823148837"
+        "apple:al:1793026346",
+        "apple:al:6823148837",
+        "apple:al:1826924327"
       ],
       "title": "You!Joy!Parade! - Single",
       "titleLatin": null,
@@ -2763,16 +2863,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-08-04",
       "similar": [
-        "apple:al:6799944399",
         "apple:al:6785734869",
-        "apple:al:1867354077",
+        "apple:al:6799944399",
+        "apple:al:6808172946",
         "apple:al:1821849174",
+        "apple:al:6834199101",
         "apple:al:1892738151",
-        "apple:al:1837658528",
-        "apple:al:1808852878",
         "apple:al:6793888333",
         "apple:al:1733129984",
-        "apple:al:1869537741"
+        "apple:al:1808852878",
+        "apple:al:6820428726"
       ],
       "title": "恋、はじめました。 - Single",
       "titleLatin": "Koi, hajimemashita.",
@@ -2789,16 +2889,16 @@
       "latinSource": null,
       "releaseDate": "2026-07-26",
       "similar": [
-        "apple:al:6824719544",
-        "apple:al:1841344389",
-        "apple:al:6835788955",
+        "apple:al:1860538546",
         "apple:al:1894988524",
-        "apple:al:6823156003",
+        "apple:al:1823814178",
         "apple:al:6819551081",
-        "apple:al:6817668875",
-        "apple:al:6818000110",
-        "apple:al:6823148837",
-        "apple:al:1807959955"
+        "apple:al:6826982161",
+        "apple:al:6820428726",
+        "apple:al:6815505067",
+        "apple:al:1733129984",
+        "apple:al:6793888333",
+        "apple:al:6824719544"
       ],
       "title": "I Got Your Back - Single",
       "titleLatin": null,
@@ -2815,15 +2915,15 @@
       "releaseDate": "2026-08-03",
       "similar": [
         "apple:al:6777027008",
+        "apple:al:1854334752",
         "apple:al:6778272101",
         "apple:al:6776482572",
         "apple:al:6785411719",
-        "apple:al:1867687784",
         "apple:al:1890060754",
         "apple:al:1874221478",
-        "apple:al:1860453443",
         "apple:al:1831207782",
-        "apple:al:1821087726"
+        "apple:al:1821087726",
+        "apple:al:1860453443"
       ],
       "title": "罪と罰と雨とキス (佐野勇斗&吉田仁人) - Single",
       "titleLatin": "Tsumi to batsu to ame to kisu (Sano Hayato & Yoshida Jinto)",
@@ -2839,16 +2939,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-08-07",
       "similar": [
+        "apple:al:1790599503",
         "apple:al:1733129984",
-        "apple:al:1794066812",
         "apple:al:6822658970",
         "apple:al:6820428726",
+        "apple:al:6826982161",
         "apple:al:6837295976",
-        "apple:al:1823814178",
+        "apple:al:1794066812",
+        "apple:al:1894988524",
         "apple:al:6799944399",
-        "apple:al:1892738151",
-        "apple:al:6819551081",
-        "apple:al:6803798492"
+        "apple:al:1860538546"
       ],
       "title": "見知らぬ糸 - Single",
       "titleLatin": "Mishiranu ito",
@@ -2869,11 +2969,11 @@
         "apple:al:1024006746",
         "apple:al:1468137281",
         "apple:al:1542182291",
+        "apple:al:1428766398",
         "apple:al:1518843994",
         "apple:al:1456062834",
         "apple:al:1611482396",
-        "apple:al:1496731153",
-        "apple:al:1534620182"
+        "apple:al:1496731153"
       ],
       "title": "AIMYON BEST ALBUM - 唇を追え! -",
       "titleLatin": "AIMYON BEST ALBUM - kuchibiru wo oe! -",
@@ -2889,16 +2989,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-09-16",
       "similar": [
+        "apple:al:6785734869",
         "apple:al:6792630528",
-        "apple:al:6837295976",
-        "apple:al:1821849174",
-        "apple:al:1867354077",
-        "apple:al:1892738151",
+        "apple:al:6808172946",
+        "apple:al:1803063207",
+        "apple:al:6834199101",
         "apple:al:6793888333",
         "apple:al:1733129984",
-        "apple:al:1837658528",
-        "apple:al:1808852878",
-        "apple:al:1869537741"
+        "apple:al:1892738151",
+        "apple:al:6820428726",
+        "apple:al:6826982161"
       ],
       "title": "運命さがし EP",
       "titleLatin": "Unmei sagashi EP",
@@ -2915,16 +3015,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-09-04",
       "similar": [
-        "apple:al:6788211807",
-        "apple:al:1894837142",
+        "apple:al:1739088465",
         "apple:al:1846753945",
-        "apple:al:6817260750",
-        "apple:al:1808852878",
+        "apple:al:6838556083",
+        "apple:al:1894837142",
         "apple:al:1837658528",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk) - Single",
       "titleLatin": "Arifureta sekai no hate ni (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
@@ -2940,16 +3040,16 @@
       "latinSource": null,
       "releaseDate": "2026-09-07",
       "similar": [
+        "apple:al:1884257488",
+        "apple:al:1807959955",
         "apple:al:6815505067",
         "apple:al:6819551081",
         "apple:al:6824719544",
-        "apple:al:6792947885",
+        "apple:al:1860538546",
+        "apple:al:1736730528",
         "apple:al:1841344389",
         "apple:al:6835788955",
-        "apple:al:6820428726",
-        "apple:al:1794066812",
-        "apple:al:1733129984",
-        "apple:al:6817668875"
+        "apple:al:6820428726"
       ],
       "title": "LOVE ENG!NE",
       "titleLatin": null,
@@ -2965,16 +3065,16 @@
       "latinSource": null,
       "releaseDate": "2026-09-30",
       "similar": [
-        "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:1837658528",
-        "apple:al:1808852878",
-        "apple:al:6792630528",
-        "apple:al:6799944399",
-        "apple:al:1869537741",
         "apple:al:1821849174",
-        "apple:al:6793888333",
-        "apple:al:1733129984"
+        "apple:al:6834199101",
+        "apple:al:6792630528",
+        "apple:al:6785734869",
+        "apple:al:1892738151",
+        "apple:al:6799944399",
+        "apple:al:1808852878",
+        "apple:al:6824399887",
+        "apple:al:1837658528",
+        "apple:al:6793888333"
       ],
       "title": "POPS",
       "titleLatin": null,
@@ -2992,14 +3092,14 @@
       "similar": [
         "apple:al:6789046108",
         "apple:al:6774039193",
-        "apple:al:1879524863",
         "apple:al:1795905599",
         "apple:al:6826973471",
-        "apple:al:1860538546",
+        "apple:al:1879524863",
         "apple:al:1771366340",
-        "apple:al:1807959955",
+        "apple:al:1793026346",
         "apple:al:6823148837",
-        "apple:al:6817316270"
+        "apple:al:6817316270",
+        "apple:al:1826924327"
       ],
       "title": "Touch - Single",
       "titleLatin": null,
@@ -3015,16 +3115,16 @@
       "latinSource": "manual",
       "releaseDate": "2026-10-02",
       "similar": [
+        "apple:al:1807959955",
         "apple:al:6803798492",
+        "apple:al:1884257488",
         "apple:al:6824719544",
         "apple:al:6819551081",
-        "apple:al:6792947885",
+        "apple:al:1736730528",
         "apple:al:1841344389",
         "apple:al:6835788955",
-        "apple:al:6817668875",
-        "apple:al:6818000110",
-        "apple:al:6820428726",
-        "apple:al:1794066812"
+        "apple:al:1860538546",
+        "apple:al:6817668875"
       ],
       "title": "夕星-ゆうづつ- - Single",
       "titleLatin": "Yuuzutsu",
@@ -3043,13 +3143,13 @@
         "apple:al:6782749976",
         "apple:al:6823102256",
         "apple:al:6803148720",
-        "apple:al:6788211807",
-        "apple:al:1808852878",
+        "apple:al:1739088465",
         "apple:al:1837658528",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "結び - Single",
       "titleLatin": "Musubi",
@@ -3068,13 +3168,13 @@
         "apple:al:1771366340",
         "apple:al:6826973471",
         "apple:al:1826924327",
-        "apple:al:1795905599",
-        "apple:al:1879524863",
-        "apple:al:6774039193",
+        "apple:al:1840081735",
         "apple:al:6789046108",
         "apple:al:6810920370",
+        "apple:al:1795905599",
         "apple:al:1842368524",
-        "apple:al:1860538546"
+        "apple:al:1879524863",
+        "apple:al:1793026346"
       ],
       "title": "雲を抜け風下へ私だけ - Single",
       "titleLatin": "Kumo wo nuke kazashimo e watashi dake",
@@ -3091,15 +3191,15 @@
       "releaseDate": "2026-10-14",
       "similar": [
         "apple:al:6818000110",
-        "apple:al:1736730528",
         "apple:al:1891943324",
         "apple:al:6823148837",
-        "apple:al:1807959955",
-        "apple:al:1860538546",
-        "apple:al:1884257488",
-        "apple:al:1894988524",
+        "apple:al:1793026346",
+        "apple:al:1879524863",
+        "apple:al:1795905599",
         "apple:al:6835788955",
-        "apple:al:6810920370"
+        "apple:al:6810920370",
+        "apple:al:6789046108",
+        "apple:al:6774039193"
       ],
       "title": "咲き誇れ - Single",
       "titleLatin": "Sakihokore",
@@ -3116,15 +3216,15 @@
       "releaseDate": "2026-10-19",
       "similar": [
         "apple:al:6817668875",
-        "apple:al:1736730528",
         "apple:al:1891943324",
         "apple:al:6823148837",
-        "apple:al:1807959955",
-        "apple:al:1860538546",
-        "apple:al:1884257488",
-        "apple:al:1894988524",
+        "apple:al:1793026346",
+        "apple:al:1879524863",
+        "apple:al:1795905599",
+        "apple:al:6810920370",
         "apple:al:6835788955",
-        "apple:al:6810920370"
+        "apple:al:6789046108",
+        "apple:al:6774039193"
       ],
       "title": "Looks Can Kill - Single",
       "titleLatin": null,
@@ -3140,16 +3240,16 @@
       "latinSource": null,
       "releaseDate": "2026-11-06",
       "similar": [
+        "apple:al:1884257488",
         "apple:al:6803798492",
-        "apple:al:1803063207",
+        "apple:al:1807959955",
+        "apple:al:1860538546",
         "apple:al:6815505067",
         "apple:al:6824719544",
         "apple:al:1823814178",
+        "apple:al:1736730528",
         "apple:al:6835788955",
-        "apple:al:6820428726",
-        "apple:al:1794066812",
-        "apple:al:1733129984",
-        "apple:al:6793888333"
+        "apple:al:6820428726"
       ],
       "title": "DEPENDS - Single",
       "titleLatin": null,
@@ -3166,15 +3266,15 @@
       "releaseDate": "2026-10-13",
       "similar": [
         "apple:al:6822658970",
-        "apple:al:1794066812",
+        "apple:al:6826982161",
         "apple:al:1733129984",
+        "apple:al:1790599503",
         "apple:al:6793888333",
-        "apple:al:1823814178",
+        "apple:al:1894988524",
+        "apple:al:1860538546",
         "apple:al:6837295976",
-        "apple:al:6819551081",
-        "apple:al:6799944399",
-        "apple:al:6803798492",
-        "apple:al:6815505067"
+        "apple:al:1794066812",
+        "apple:al:6819551081"
       ],
       "title": "NEON - Single",
       "titleLatin": null,
@@ -3191,15 +3291,15 @@
       "releaseDate": "2026-10-29",
       "similar": [
         "apple:al:6820428726",
-        "apple:al:1794066812",
+        "apple:al:6826982161",
         "apple:al:1733129984",
+        "apple:al:1790599503",
         "apple:al:6793888333",
-        "apple:al:1823814178",
+        "apple:al:1894988524",
         "apple:al:6837295976",
-        "apple:al:6799944399",
-        "apple:al:6819551081",
-        "apple:al:6803798492",
-        "apple:al:6815505067"
+        "apple:al:1794066812",
+        "apple:al:1860538546",
+        "apple:al:6819551081"
       ],
       "title": "Slidin - Single",
       "titleLatin": null,
@@ -3215,16 +3315,16 @@
       "latinSource": null,
       "releaseDate": "2026-10-26",
       "similar": [
-        "apple:al:6803148720",
         "apple:al:6817260750",
         "apple:al:6782749976",
-        "apple:al:6788211807",
-        "apple:al:1808852878",
+        "apple:al:6803148720",
+        "apple:al:1739088465",
         "apple:al:1837658528",
+        "apple:al:1808852878",
         "apple:al:1892738151",
-        "apple:al:6785734869",
-        "apple:al:6792630528",
-        "apple:al:6799944399"
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
       ],
       "title": "BREAK EVEN - EP",
       "titleLatin": null,
@@ -3240,16 +3340,16 @@
       "latinSource": null,
       "releaseDate": "2026-11-25",
       "similar": [
-        "apple:al:1807959955",
-        "apple:al:1860538546",
+        "apple:al:1793026346",
+        "apple:al:1879524863",
+        "apple:al:1795905599",
         "apple:al:6818000110",
         "apple:al:6817668875",
-        "apple:al:1736730528",
         "apple:al:1891943324",
         "apple:al:6810920370",
         "apple:al:6789046108",
         "apple:al:6774039193",
-        "apple:al:1879524863"
+        "apple:al:6826973471"
       ],
       "title": "Intentions - Single",
       "titleLatin": null,
@@ -3265,16 +3365,16 @@
       "latinSource": null,
       "releaseDate": "2026-10-28",
       "similar": [
+        "apple:al:1807959955",
         "apple:al:6803798492",
+        "apple:al:1884257488",
         "apple:al:6824719544",
-        "apple:al:6792947885",
         "apple:al:6819551081",
+        "apple:al:1736730528",
         "apple:al:1841344389",
         "apple:al:6835788955",
-        "apple:al:6817668875",
-        "apple:al:6818000110",
-        "apple:al:6820428726",
-        "apple:al:1794066812"
+        "apple:al:1860538546",
+        "apple:al:6817668875"
       ],
       "title": "娑婆堕罵 -Shabadaba- - Single",
       "titleLatin": null,
@@ -3290,16 +3390,16 @@
       "latinSource": "cutlet",
       "releaseDate": "2026-10-26",
       "similar": [
-        "apple:al:1808852878",
         "apple:al:1837658528",
-        "apple:al:1739088465",
+        "apple:al:1808852878",
+        "apple:al:6788211807",
         "apple:al:1892738151",
         "apple:al:6803148720",
-        "apple:al:6785734869",
+        "apple:al:6834199101",
+        "apple:al:6838556083",
+        "apple:al:1821849174",
         "apple:al:1894837142",
-        "apple:al:6792630528",
-        "apple:al:6817260750",
-        "apple:al:6799944399"
+        "apple:al:6792630528"
       ],
       "title": "ザッツ!超常 - Single",
       "titleLatin": "Zattsu! choujou",
@@ -3315,16 +3415,16 @@
       "latinSource": null,
       "releaseDate": "2026-10-30",
       "similar": [
-        "apple:al:6792947885",
+        "apple:al:1736730528",
         "apple:al:1841344389",
         "apple:al:6835788955",
         "apple:al:6823156003",
-        "apple:al:1894988524",
+        "apple:al:1807959955",
+        "apple:al:6803798492",
+        "apple:al:1884257488",
         "apple:al:6819551081",
-        "apple:al:6817668875",
-        "apple:al:6818000110",
-        "apple:al:6823148837",
-        "apple:al:1807959955"
+        "apple:al:1860538546",
+        "apple:al:6817668875"
       ],
       "title": "Unreleased Collection - Japan Exclusive",
       "titleLatin": null,
@@ -3340,20 +3440,70 @@
       "latinSource": null,
       "releaseDate": "2026-11-25",
       "similar": [
-        "apple:al:1795905599",
-        "apple:al:1879524863",
         "apple:al:1771366340",
         "apple:al:6774039193",
         "apple:al:6817316270",
         "apple:al:6789046108",
         "apple:al:6810920370",
         "apple:al:1826924327",
-        "apple:al:1860538546",
-        "apple:al:1807959955"
+        "apple:al:1795905599",
+        "apple:al:1879524863",
+        "apple:al:1793026346",
+        "apple:al:6823148837"
       ],
       "title": "kettle",
       "titleLatin": null,
       "type": "album"
+    },
+    {
+      "artistDisplay": "BE:FIRST",
+      "artistIds": [
+        "apple:ar:1579021180"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/ab/aa/72abaa2c-1ef2-5e2b-5c3c-ca9131553f22/ANTCD-A0000021359.jpg/300x300bb.jpg",
+      "id": "apple:al:6826982161",
+      "latinSource": null,
+      "releaseDate": "2026-11-30",
+      "similar": [
+        "apple:al:6820428726",
+        "apple:al:6822658970",
+        "apple:al:1733129984",
+        "apple:al:1823814178",
+        "apple:al:6793888333",
+        "apple:al:1894988524",
+        "apple:al:1860538546",
+        "apple:al:6837295976",
+        "apple:al:1794066812",
+        "apple:al:6819551081"
+      ],
+      "title": "Dance on Christmas - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
+      "artistDisplay": "Official髭男dism",
+      "artistIds": [
+        "apple:ar:960568308"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/67/47/eb674797-06be-54cd-76d4-1221575c54be/29859.jpg/300x300bb.jpg",
+      "id": "apple:al:6834199101",
+      "latinSource": "cutlet",
+      "releaseDate": "2026-12-01",
+      "similar": [
+        "apple:al:1821849174",
+        "apple:al:1892738151",
+        "apple:al:6808172946",
+        "apple:al:6792630528",
+        "apple:al:6785734869",
+        "apple:al:1808852878",
+        "apple:al:6799944399",
+        "apple:al:6824399887",
+        "apple:al:1837658528",
+        "apple:al:6793888333"
+      ],
+      "title": "エバーグリーン - Single",
+      "titleLatin": "Ebaaguriin",
+      "type": "single"
     },
     {
       "artistDisplay": "BIGBANG",
@@ -3366,15 +3516,15 @@
       "releaseDate": "2026-11-20",
       "similar": [
         "apple:al:1841344389",
-        "apple:al:1894988524",
-        "apple:al:6792947885",
+        "apple:al:1736730528",
         "apple:al:6824719544",
         "apple:al:6823156003",
+        "apple:al:1807959955",
         "apple:al:6817668875",
         "apple:al:6818000110",
-        "apple:al:6819551081",
-        "apple:al:6823148837",
-        "apple:al:1807959955"
+        "apple:al:6803798492",
+        "apple:al:1884257488",
+        "apple:al:6819551081"
       ],
       "title": "GiiiRIP - Single",
       "titleLatin": null,
@@ -3390,19 +3540,44 @@
       "latinSource": null,
       "releaseDate": "2026-11-28",
       "similar": [
-        "apple:al:1821849174",
+        "apple:al:1794066812",
+        "apple:al:1803063207",
         "apple:al:6799944399",
-        "apple:al:6792630528",
         "apple:al:6793888333",
+        "apple:al:1790599503",
         "apple:al:1733129984",
-        "apple:al:1867354077",
-        "apple:al:1892738151",
         "apple:al:6820428726",
-        "apple:al:1837658528",
-        "apple:al:1808852878"
+        "apple:al:6826982161",
+        "apple:al:6834199101",
+        "apple:al:1894988524"
       ],
       "title": "Closer - Single",
       "titleLatin": null,
+      "type": "single"
+    },
+    {
+      "artistDisplay": "Ayumu Imazu",
+      "artistIds": [
+        "apple:ar:1497146276"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/24/76/22247616-49b5-c49f-8c63-0a1b47250044/26UM1IM46614.rgb.jpg/300x300bb.jpg",
+      "id": "apple:al:6838556083",
+      "latinSource": "cutlet",
+      "releaseDate": "2026-12-04",
+      "similar": [
+        "apple:al:1846753945",
+        "apple:al:6803148720",
+        "apple:al:1894837142",
+        "apple:al:1739088465",
+        "apple:al:1837658528",
+        "apple:al:1808852878",
+        "apple:al:1892738151",
+        "apple:al:6834199101",
+        "apple:al:1821849174",
+        "apple:al:6792630528"
+      ],
+      "title": "告白 - Single",
+      "titleLatin": "Kokuhaku",
       "type": "single"
     },
     {
@@ -3418,13 +3593,13 @@
         "apple:al:1451567579",
         "apple:al:604748196",
         "apple:al:1024006746",
-        "apple:al:1445145788",
         "apple:al:1446781785",
+        "apple:al:1408505088",
         "apple:al:1518843994",
         "apple:al:1838917127",
         "apple:al:1538265733",
-        "apple:al:1375007287",
-        "apple:al:279691838"
+        "apple:al:1445118452",
+        "apple:al:1375007287"
       ],
       "title": "Mini Album Repackage",
       "titleLatin": null,
@@ -3444,12 +3619,12 @@
         "apple:al:273169161",
         "apple:al:1440746376",
         "apple:al:1748185853",
+        "apple:al:1445118452",
+        "apple:al:1860453443",
         "apple:al:1485857244",
         "apple:al:1438144187",
         "apple:al:1585848047",
-        "apple:al:1537460610",
-        "apple:al:1471459431",
-        "apple:al:1821087726"
+        "apple:al:1537460610"
       ],
       "title": "TSUNAMI - Single",
       "titleLatin": null,
@@ -3716,8 +3891,8 @@
       "nameLatin": "Aina The End"
     }
   ],
-  "catalogVersion": "2026-11-30.8aa51883",
-  "generatedAt": "2026-11-30T22:31:57Z",
+  "catalogVersion": "2026-12-07.de301c24",
+  "generatedAt": "2026-12-07T22:50:38Z",
   "provider": "apple",
   "schemaVersion": 2,
   "snapshots": [
@@ -3776,6 +3951,13 @@
       "fetchedAt": "2026-11-30T22:31:57Z",
       "id": "2026-11-30",
       "size": 100
+    },
+    {
+      "chart": "most-played/songs",
+      "date": "2026-12-07",
+      "fetchedAt": "2026-12-07T22:50:38Z",
+      "id": "2026-12-07",
+      "size": 100
     }
   ],
   "storefront": "jp",
@@ -3787,12 +3969,12 @@
         "apple:ar:960568308"
       ],
       "chart": {
-        "appearances": 2,
+        "appearances": 3,
         "bestRank": 73,
         "firstSeen": "2026-11-23",
         "inLatest": true,
-        "lastRank": 82,
-        "lastSeen": "2026-11-30"
+        "lastRank": 93,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 209427,
       "eligible": {
@@ -3803,7 +3985,7 @@
       "id": "apple:tr:1024006762",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2568,
+      "popularity": 0.2355,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -3849,7 +4031,7 @@
       "id": "apple:tr:1261937430",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.0973,
+      "popularity": 0.0892,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -3879,12 +4061,12 @@
         "apple:ar:1165017710"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 79,
         "firstSeen": "2026-10-10",
         "inLatest": true,
         "lastRank": 96,
-        "lastSeen": "2026-11-30"
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 246307,
       "eligible": {
@@ -3895,7 +4077,7 @@
       "id": "apple:tr:1273709797",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1376,
+      "popularity": 0.1261,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -3943,7 +4125,7 @@
       "id": "apple:tr:1273710101",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.1854,
+      "popularity": 0.17,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -3990,7 +4172,7 @@
       "id": "apple:tr:1374993073",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.0595,
+      "popularity": 0.0545,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4033,7 +4215,7 @@
       "id": "apple:tr:1375007474",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.06,
+      "popularity": 0.055,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4060,12 +4242,12 @@
         "apple:ar:960568308"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 35,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 38,
-        "lastSeen": "2026-11-30"
+        "lastRank": 40,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 324633,
       "eligible": {
@@ -4076,7 +4258,7 @@
       "id": "apple:tr:1394013614",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.63,
+      "popularity": 0.61,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4123,7 +4305,7 @@
       "id": "apple:tr:1402042897",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.5058,
+      "popularity": 0.4638,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4154,12 +4336,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 38,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 48,
-        "lastSeen": "2026-11-30"
+        "lastRank": 50,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 270507,
       "eligible": {
@@ -4170,7 +4352,7 @@
       "id": "apple:tr:1408505264",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.53,
+      "popularity": 0.51,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4198,12 +4380,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 24,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 30,
-        "lastSeen": "2026-11-30"
+        "lastRank": 27,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 307067,
       "eligible": {
@@ -4214,7 +4396,7 @@
       "id": "apple:tr:1408505419",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.71,
+      "popularity": 0.74,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4236,18 +4418,64 @@
       "titleLatin": "Tenbyou no uta (feat. Inoue Sonoko)"
     },
     {
+      "albumId": "apple:al:1428766398",
+      "artistDisplay": "宇多田ヒカル",
+      "artistIds": [
+        "apple:ar:18756224"
+      ],
+      "chart": {
+        "appearances": 1,
+        "bestRank": 97,
+        "firstSeen": "2026-12-07",
+        "inLatest": true,
+        "lastRank": 97,
+        "lastSeen": "2026-12-07"
+      },
+      "durationMs": 278243,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1428767877",
+      "isrc": null,
+      "latinSource": "cutlet",
+      "popularity": 0.04,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/79/cc/0179cc51-2e05-2a98-9e60-81c3ae1f612e/mzaf_9475772250931226846.plus.aac.p.m4a"
+      },
+      "releaseDate": "2016-04-15",
+      "search": {
+        "artist": [
+          "hikarutada",
+          "utadahikaru",
+          "宇多田ひかる"
+        ],
+        "title": [
+          "hanatabawokimini",
+          "花束を君に"
+        ]
+      },
+      "songKey": "花束を君に|apple:ar:18756224",
+      "storeUrl": "https://music.apple.com/jp/album/%E8%8A%B1%E6%9D%9F%E3%82%92%E5%90%9B%E3%81%AB/1428766398?i=1428767877",
+      "title": "花束を君に",
+      "titleLatin": "Hanataba wo kimi ni"
+    },
+    {
       "albumId": "apple:al:1438144187",
       "artistDisplay": "あいみょん",
       "artistIds": [
         "apple:ar:1165017710"
       ],
       "chart": {
-        "appearances": 7,
+        "appearances": 8,
         "bestRank": 83,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 97,
-        "lastSeen": "2026-11-30"
+        "lastRank": 100,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 237933,
       "eligible": {
@@ -4258,7 +4486,7 @@
       "id": "apple:tr:1438144188",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1284,
+      "popularity": 0.1177,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4288,12 +4516,12 @@
         "apple:ar:74456960"
       ],
       "chart": {
-        "appearances": 5,
+        "appearances": 6,
         "bestRank": 63,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 83,
-        "lastSeen": "2026-11-30"
+        "lastRank": 95,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 259933,
       "eligible": {
@@ -4304,7 +4532,7 @@
       "id": "apple:tr:1440747285",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2072,
+      "popularity": 0.19,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4351,7 +4579,7 @@
       "id": "apple:tr:1440759359",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.1945,
+      "popularity": 0.1784,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4380,12 +4608,12 @@
         "apple:ar:18756224"
       ],
       "chart": {
-        "appearances": 7,
+        "appearances": 8,
         "bestRank": 44,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 44,
-        "lastSeen": "2026-11-30"
+        "lastRank": 56,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 328208,
       "eligible": {
@@ -4396,7 +4624,7 @@
       "id": "apple:tr:1440763351",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.57,
+      "popularity": 0.5227,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4425,12 +4653,12 @@
         "apple:ar:18756224"
       ],
       "chart": {
-        "appearances": 7,
+        "appearances": 8,
         "bestRank": 45,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 45,
-        "lastSeen": "2026-11-30"
+        "lastRank": 54,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 257894,
       "eligible": {
@@ -4441,7 +4669,7 @@
       "id": "apple:tr:1440763358",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.56,
+      "popularity": 0.5135,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4486,7 +4714,7 @@
       "id": "apple:tr:1440863574",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.0849,
+      "popularity": 0.0778,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4511,18 +4739,62 @@
       "titleLatin": "Cherii"
     },
     {
+      "albumId": "apple:al:1445118452",
+      "artistDisplay": "BIGBANG",
+      "artistIds": [
+        "apple:ar:318754656"
+      ],
+      "chart": {
+        "appearances": 1,
+        "bestRank": 87,
+        "firstSeen": "2026-12-07",
+        "inLatest": true,
+        "lastRank": 87,
+        "lastSeen": "2026-12-07"
+      },
+      "durationMs": 253240,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1445118460",
+      "isrc": null,
+      "latinSource": "cutlet",
+      "popularity": 0.14,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/77/ff/2c77ff07-8eef-d793-6d00-4a97ce726cc5/mzaf_13958665004950284959.plus.aac.p.m4a"
+      },
+      "releaseDate": "2009-01-01",
+      "search": {
+        "artist": [
+          "bigbang"
+        ],
+        "title": [
+          "koewokikasete",
+          "声をきかせて"
+        ]
+      },
+      "songKey": "声をきかせて|apple:ar:318754656",
+      "storeUrl": "https://music.apple.com/jp/album/%E5%A3%B0%E3%82%92%E3%81%8D%E3%81%8B%E3%81%9B%E3%81%A6/1445118452?i=1445118460",
+      "title": "声をきかせて",
+      "titleLatin": "Koe wo kikasete"
+    },
+    {
       "albumId": "apple:al:1445145788",
       "artistDisplay": "Mrs. GREEN APPLE",
       "artistIds": [
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 7,
+        "appearances": 8,
         "bestRank": 42,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 42,
-        "lastSeen": "2026-11-30"
+        "lastRank": 45,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 321760,
       "eligible": {
@@ -4533,7 +4805,7 @@
       "id": "apple:tr:1445145789",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.59,
+      "popularity": 0.56,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4561,12 +4833,12 @@
         "apple:ar:1165017710"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 22,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 27,
-        "lastSeen": "2026-11-30"
+        "lastRank": 28,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 306627,
       "eligible": {
@@ -4577,7 +4849,7 @@
       "id": "apple:tr:1446781787",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.74,
+      "popularity": 0.73,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4624,7 +4896,7 @@
       "id": "apple:tr:1446781794",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1167,
+      "popularity": 0.107,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4654,12 +4926,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 11,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 11,
-        "lastSeen": "2026-11-30"
+        "lastRank": 13,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 270040,
       "eligible": {
@@ -4670,7 +4942,7 @@
       "id": "apple:tr:1451566361",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.9,
+      "popularity": 0.88,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4699,12 +4971,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 48,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 53,
-        "lastSeen": "2026-11-30"
+        "lastRank": 60,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 261640,
       "eligible": {
@@ -4715,7 +4987,7 @@
       "id": "apple:tr:1451567084",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.48,
+      "popularity": 0.4402,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4743,12 +5015,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 3,
+        "appearances": 4,
         "bestRank": 37,
         "firstSeen": "2026-11-02",
         "inLatest": true,
-        "lastRank": 41,
-        "lastSeen": "2026-11-30"
+        "lastRank": 59,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 224520,
       "eligible": {
@@ -4759,7 +5031,7 @@
       "id": "apple:tr:1451567585",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.6,
+      "popularity": 0.5502,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4787,12 +5059,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 3,
+        "appearances": 4,
         "bestRank": 13,
         "firstSeen": "2026-11-02",
         "inLatest": true,
-        "lastRank": 13,
-        "lastSeen": "2026-11-30"
+        "lastRank": 17,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 340720,
       "eligible": {
@@ -4803,7 +5075,7 @@
       "id": "apple:tr:1451567627",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.88,
+      "popularity": 0.84,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4832,12 +5104,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 7,
+        "appearances": 8,
         "bestRank": 12,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 12,
-        "lastSeen": "2026-11-30"
+        "lastRank": 16,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 314280,
       "eligible": {
@@ -4848,7 +5120,7 @@
       "id": "apple:tr:1451567751",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.89,
+      "popularity": 0.85,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4877,12 +5149,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 15,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 19,
-        "lastSeen": "2026-11-30"
+        "lastRank": 20,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 294813,
       "eligible": {
@@ -4893,7 +5165,7 @@
       "id": "apple:tr:1451567963",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.82,
+      "popularity": 0.81,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4921,12 +5193,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 7,
+        "appearances": 8,
         "bestRank": 9,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 10,
-        "lastSeen": "2026-11-30"
+        "lastRank": 11,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 286053,
       "eligible": {
@@ -4937,7 +5209,7 @@
       "id": "apple:tr:1451570480",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.91,
+      "popularity": 0.9,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -4981,7 +5253,7 @@
       "id": "apple:tr:1451577753",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.5901,
+      "popularity": 0.5411,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5025,7 +5297,7 @@
       "id": "apple:tr:1451577754",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.5641,
+      "popularity": 0.5173,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5054,12 +5326,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 15,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 15,
-        "lastSeen": "2026-11-30"
+        "lastRank": 19,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 258333,
       "eligible": {
@@ -5070,7 +5342,7 @@
       "id": "apple:tr:1456063581",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.86,
+      "popularity": 0.82,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5097,12 +5369,12 @@
         "apple:ar:960568308"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 45,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 49,
-        "lastSeen": "2026-11-30"
+        "lastRank": 55,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 326440,
       "eligible": {
@@ -5113,7 +5385,7 @@
       "id": "apple:tr:1459216694",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.52,
+      "popularity": 0.4768,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5142,12 +5414,12 @@
         "apple:ar:1104839687"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 71,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 74,
-        "lastSeen": "2026-11-30"
+        "lastRank": 80,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 196253,
       "eligible": {
@@ -5158,7 +5430,7 @@
       "id": "apple:tr:1468137287",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.27,
+      "popularity": 0.2476,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5186,12 +5458,12 @@
         "apple:ar:1104839687"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 76,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 93,
-        "lastSeen": "2026-11-30"
+        "lastRank": 90,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 217120,
       "eligible": {
@@ -5202,7 +5474,7 @@
       "id": "apple:tr:1468137516",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.1487,
+      "popularity": 0.1363,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5230,12 +5502,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 7,
+        "appearances": 8,
         "bestRank": 88,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 90,
-        "lastSeen": "2026-11-30"
+        "lastRank": 92,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 212547,
       "eligible": {
@@ -5246,7 +5518,7 @@
       "id": "apple:tr:1471459432",
       "isrc": null,
       "latinSource": "provider",
-      "popularity": 0.1192,
+      "popularity": 0.1093,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5275,12 +5547,12 @@
         "apple:ar:960568308"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 72,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 80,
-        "lastSeen": "2026-11-30"
+        "lastRank": 86,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 299164,
       "eligible": {
@@ -5291,7 +5563,7 @@
       "id": "apple:tr:1479397583",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2659,
+      "popularity": 0.2439,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5338,7 +5610,7 @@
       "id": "apple:tr:1479397873",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.3696,
+      "popularity": 0.3389,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5383,7 +5655,7 @@
       "id": "apple:tr:1485857408",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.1363,
+      "popularity": 0.125,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5411,12 +5683,12 @@
         "apple:ar:1490256993"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 61,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 68,
-        "lastSeen": "2026-11-30"
+        "lastRank": 72,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 261013,
       "eligible": {
@@ -5427,7 +5699,7 @@
       "id": "apple:tr:1490256995",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.33,
+      "popularity": 0.3026,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5455,12 +5727,12 @@
         "apple:ar:956011835"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 67,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 85,
-        "lastSeen": "2026-11-30"
+        "lastRank": 79,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 197441,
       "eligible": {
@@ -5471,7 +5743,7 @@
       "id": "apple:tr:1496731154",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2843,
+      "popularity": 0.2607,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5501,12 +5773,12 @@
         "apple:ar:91160335"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 34,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 63,
-        "lastSeen": "2026-11-30"
+        "lastRank": 84,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 410213,
       "eligible": {
@@ -5517,7 +5789,7 @@
       "id": "apple:tr:1518845612",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.4677,
+      "popularity": 0.4289,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5547,12 +5819,12 @@
         "apple:ar:1490256993"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 71,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 88,
-        "lastSeen": "2026-11-30"
+        "lastRank": 82,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 248444,
       "eligible": {
@@ -5563,7 +5835,7 @@
       "id": "apple:tr:1528119630",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2051,
+      "popularity": 0.19,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5591,12 +5863,12 @@
         "apple:ar:1489331027"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 59,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 71,
-        "lastSeen": "2026-11-30"
+        "lastRank": 75,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 285587,
       "eligible": {
@@ -5607,7 +5879,7 @@
       "id": "apple:tr:1534620183",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3301,
+      "popularity": 0.3027,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5653,7 +5925,7 @@
       "id": "apple:tr:1537460612",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.1724,
+      "popularity": 0.1581,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5683,12 +5955,12 @@
         "apple:ar:530814268"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 66,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 70,
-        "lastSeen": "2026-11-30"
+        "lastRank": 76,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 255826,
       "eligible": {
@@ -5699,7 +5971,7 @@
       "id": "apple:tr:1538265741",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.321,
+      "popularity": 0.2943,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5745,7 +6017,7 @@
       "id": "apple:tr:1542182767",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2659,
+      "popularity": 0.2438,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5789,7 +6061,7 @@
       "id": "apple:tr:1542182776",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2918,
+      "popularity": 0.2676,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5833,7 +6105,7 @@
       "id": "apple:tr:1558511984",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.5798,
+      "popularity": 0.5317,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5877,7 +6149,7 @@
       "id": "apple:tr:1559813560",
       "isrc": null,
       "latinSource": "provider",
-      "popularity": 0.0519,
+      "popularity": 0.0476,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5906,12 +6178,12 @@
         "apple:ar:1486113150"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 38,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 47,
-        "lastSeen": "2026-11-30"
+        "lastRank": 64,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 231883,
       "eligible": {
@@ -5922,7 +6194,7 @@
       "id": "apple:tr:1564752145",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.5777,
+      "popularity": 0.5298,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5952,12 +6224,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 71,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 76,
-        "lastSeen": "2026-11-30"
+        "lastRank": 83,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 196226,
       "eligible": {
@@ -5968,7 +6240,7 @@
       "id": "apple:tr:1566811795",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2751,
+      "popularity": 0.2523,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -5996,12 +6268,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 31,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 31,
-        "lastSeen": "2026-11-30"
+        "lastRank": 32,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 285396,
       "eligible": {
@@ -6012,7 +6284,7 @@
       "id": "apple:tr:1579439168",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.7,
+      "popularity": 0.69,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6056,7 +6328,7 @@
       "id": "apple:tr:1585848051",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1249,
+      "popularity": 0.1145,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6101,7 +6373,7 @@
       "id": "apple:tr:1606369515",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3566,
+      "popularity": 0.327,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6145,7 +6417,7 @@
       "id": "apple:tr:1606369524",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4313,
+      "popularity": 0.3955,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6176,7 +6448,7 @@
         "appearances": 2,
         "bestRank": 84,
         "firstSeen": "2026-11-23",
-        "inLatest": true,
+        "inLatest": false,
         "lastRank": 84,
         "lastSeen": "2026-11-30"
       },
@@ -6189,7 +6461,7 @@
       "id": "apple:tr:1611482698",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.17,
+      "popularity": 0.1559,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6236,7 +6508,7 @@
       "id": "apple:tr:1612705343",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1903,
+      "popularity": 0.1745,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6267,12 +6539,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 63,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 69,
-        "lastSeen": "2026-11-30"
+        "lastRank": 74,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 203150,
       "eligible": {
@@ -6283,7 +6555,7 @@
       "id": "apple:tr:1623304209",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3393,
+      "popularity": 0.3111,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6312,12 +6584,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 66,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 77,
-        "lastSeen": "2026-11-30"
+        "lastRank": 81,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 250773,
       "eligible": {
@@ -6328,7 +6600,7 @@
       "id": "apple:tr:1627629624",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.24,
+      "popularity": 0.2201,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6373,7 +6645,7 @@
       "id": "apple:tr:1638978115",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4669,
+      "popularity": 0.4281,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6401,12 +6673,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 5,
+        "appearances": 6,
         "bestRank": 78,
         "firstSeen": "2026-10-19",
         "inLatest": true,
-        "lastRank": 78,
-        "lastSeen": "2026-11-30"
+        "lastRank": 91,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 254161,
       "eligible": {
@@ -6417,7 +6689,7 @@
       "id": "apple:tr:1639449127",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.23,
+      "popularity": 0.2109,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6448,12 +6720,12 @@
         "apple:ar:960568308"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 30,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 32,
-        "lastSeen": "2026-11-30"
+        "lastRank": 30,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 305509,
       "eligible": {
@@ -6464,7 +6736,7 @@
       "id": "apple:tr:1648108988",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.69,
+      "popularity": 0.71,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6493,12 +6765,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 59,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 59,
-        "lastSeen": "2026-11-30"
+        "lastRank": 67,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 235683,
       "eligible": {
@@ -6509,7 +6781,7 @@
       "id": "apple:tr:1648411352",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.42,
+      "popularity": 0.3851,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6538,12 +6810,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 7,
-        "bestRank": 24,
+        "appearances": 8,
+        "bestRank": 23,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 24,
-        "lastSeen": "2026-11-30"
+        "lastRank": 23,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 344227,
       "eligible": {
@@ -6554,7 +6826,7 @@
       "id": "apple:tr:1648865575",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.77,
+      "popularity": 0.78,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6597,7 +6869,7 @@
       "id": "apple:tr:1666355963",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.3048,
+      "popularity": 0.2795,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6626,12 +6898,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 6,
-        "bestRank": 39,
+        "appearances": 7,
+        "bestRank": 38,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 39,
-        "lastSeen": "2026-11-30"
+        "lastRank": 38,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 272965,
       "eligible": {
@@ -6642,7 +6914,7 @@
       "id": "apple:tr:1681600508",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.62,
+      "popularity": 0.63,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6671,12 +6943,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 60,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 64,
-        "lastSeen": "2026-11-30"
+        "lastRank": 71,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 263114,
       "eligible": {
@@ -6687,7 +6959,7 @@
       "id": "apple:tr:1691229801",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.37,
+      "popularity": 0.3393,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6730,7 +7002,7 @@
       "id": "apple:tr:1691229813",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3761,
+      "popularity": 0.3449,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6775,7 +7047,7 @@
       "id": "apple:tr:1691229814",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.4863,
+      "popularity": 0.446,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6802,12 +7074,12 @@
         "apple:ar:1487570516"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 1,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 3,
-        "lastSeen": "2026-11-30"
+        "lastRank": 5,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 278250,
       "eligible": {
@@ -6818,7 +7090,7 @@
       "id": "apple:tr:1706829387",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.98,
+      "popularity": 0.96,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6846,12 +7118,12 @@
         "apple:ar:1487570516"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 32,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 50,
-        "lastSeen": "2026-11-30"
+        "lastRank": 51,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 224805,
       "eligible": {
@@ -6862,7 +7134,7 @@
       "id": "apple:tr:1706832137",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.5685,
+      "popularity": 0.5214,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6893,7 +7165,7 @@
         "appearances": 2,
         "bestRank": 95,
         "firstSeen": "2026-11-23",
-        "inLatest": true,
+        "inLatest": false,
         "lastRank": 98,
         "lastSeen": "2026-11-30"
       },
@@ -6906,7 +7178,7 @@
       "id": "apple:tr:1710724753",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.055,
+      "popularity": 0.0505,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6952,7 +7224,7 @@
       "id": "apple:tr:1714599822",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.6484,
+      "popularity": 0.5946,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -6996,7 +7268,7 @@
       "id": "apple:tr:1720021609",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4928,
+      "popularity": 0.4519,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7025,12 +7297,12 @@
         "apple:ar:1486113150"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 33,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 34,
-        "lastSeen": "2026-11-30"
+        "lastRank": 44,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 310997,
       "eligible": {
@@ -7041,7 +7313,7 @@
       "id": "apple:tr:1733130377",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.67,
+      "popularity": 0.6144,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7071,12 +7343,12 @@
         "apple:ar:1734551937"
       ],
       "chart": {
-        "appearances": 2,
-        "bestRank": 62,
+        "appearances": 3,
+        "bestRank": 57,
         "firstSeen": "2026-11-23",
         "inLatest": true,
-        "lastRank": 62,
-        "lastSeen": "2026-11-30"
+        "lastRank": 57,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 160688,
       "eligible": {
@@ -7087,7 +7359,7 @@
       "id": "apple:tr:1736730541",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.39,
+      "popularity": 0.44,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7114,12 +7386,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 6,
+        "appearances": 7,
         "bestRank": 7,
         "firstSeen": "2026-10-10",
         "inLatest": true,
         "lastRank": 9,
-        "lastSeen": "2026-11-30"
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 288200,
       "eligible": {
@@ -7175,7 +7447,7 @@
       "id": "apple:tr:1748185862",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1427,
+      "popularity": 0.1309,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7205,12 +7477,12 @@
         "apple:ar:1487570516"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 58,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 75,
-        "lastSeen": "2026-11-30"
+        "lastRank": 94,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 235543,
       "eligible": {
@@ -7221,7 +7493,7 @@
       "id": "apple:tr:1771366342",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2788,
+      "popularity": 0.2557,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7249,12 +7521,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
-        "bestRank": 50,
+        "appearances": 9,
+        "bestRank": 39,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 57,
-        "lastSeen": "2026-11-30"
+        "lastRank": 39,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 280667,
       "eligible": {
@@ -7265,7 +7537,7 @@
       "id": "apple:tr:1790599512",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4402,
+      "popularity": 0.62,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7287,18 +7559,61 @@
       "titleLatin": "Daarin"
     },
     {
+      "albumId": "apple:al:1793026346",
+      "artistDisplay": "ILLIT",
+      "artistIds": [
+        "apple:ar:1734551937"
+      ],
+      "chart": {
+        "appearances": 1,
+        "bestRank": 68,
+        "firstSeen": "2026-12-07",
+        "inLatest": true,
+        "lastRank": 68,
+        "lastSeen": "2026-12-07"
+      },
+      "durationMs": 201760,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1793026654",
+      "isrc": null,
+      "latinSource": null,
+      "popularity": 0.33,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/e0/91/d0e0914f-3aa1-8b38-dfef-023a23670356/mzaf_15196190014403368802.plus.aac.p.m4a"
+      },
+      "releaseDate": "2025-02-14",
+      "search": {
+        "artist": [
+          "illit"
+        ],
+        "title": [
+          "almondchocolate"
+        ]
+      },
+      "songKey": "almondchocolate|apple:ar:1734551937",
+      "storeUrl": "https://music.apple.com/jp/album/almond-chocolate/1793026346?i=1793026654",
+      "title": "Almond Chocolate",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1794066812",
       "artistDisplay": "=LOVE",
       "artistIds": [
         "apple:ar:1273762750"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 31,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 35,
-        "lastSeen": "2026-11-30"
+        "lastRank": 34,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 239013,
       "eligible": {
@@ -7309,7 +7624,7 @@
       "id": "apple:tr:1794066813",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.66,
+      "popularity": 0.67,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7339,12 +7654,12 @@
         "apple:ar:252312257"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 58,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 81,
-        "lastSeen": "2026-11-30"
+        "lastRank": 70,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 252722,
       "eligible": {
@@ -7355,7 +7670,7 @@
       "id": "apple:tr:1795905600",
       "isrc": null,
       "latinSource": "provider",
-      "popularity": 0.2934,
+      "popularity": 0.31,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7385,12 +7700,12 @@
         "apple:ar:1792783458"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 34,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 43,
-        "lastSeen": "2026-11-30"
+        "lastRank": 36,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 164783,
       "eligible": {
@@ -7401,7 +7716,7 @@
       "id": "apple:tr:1803063210",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.58,
+      "popularity": 0.65,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7428,12 +7743,12 @@
         "apple:ar:1579021180"
       ],
       "chart": {
-        "appearances": 4,
-        "bestRank": 62,
+        "appearances": 5,
+        "bestRank": 53,
         "firstSeen": "2026-10-19",
         "inLatest": true,
-        "lastRank": 66,
-        "lastSeen": "2026-11-30"
+        "lastRank": 53,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 189533,
       "eligible": {
@@ -7444,7 +7759,7 @@
       "id": "apple:tr:1807959956",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3576,
+      "popularity": 0.48,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7472,12 +7787,12 @@
         "apple:ar:1792783458"
       ],
       "chart": {
-        "appearances": 8,
-        "bestRank": 88,
+        "appearances": 9,
+        "bestRank": 85,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 95,
-        "lastSeen": "2026-11-30"
+        "lastRank": 85,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 190080,
       "eligible": {
@@ -7488,7 +7803,7 @@
       "id": "apple:tr:1808822211",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.11,
+      "popularity": 0.16,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7515,12 +7830,12 @@
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 16,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 17,
-        "lastSeen": "2026-11-30"
+        "lastRank": 18,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 207845,
       "eligible": {
@@ -7531,7 +7846,7 @@
       "id": "apple:tr:1808852932",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.84,
+      "popularity": 0.83,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7576,7 +7891,7 @@
       "id": "apple:tr:1821087731",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1189,
+      "popularity": 0.1091,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7607,12 +7922,12 @@
         "apple:ar:1792783458"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 23,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 29,
-        "lastSeen": "2026-11-30"
+        "lastRank": 25,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 206707,
       "eligible": {
@@ -7623,7 +7938,7 @@
       "id": "apple:tr:1821849522",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.72,
+      "popularity": 0.76,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7666,7 +7981,7 @@
       "id": "apple:tr:1823814197",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.616,
+      "popularity": 0.5649,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7711,7 +8026,7 @@
       "id": "apple:tr:1826924334",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.2563,
+      "popularity": 0.235,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7754,7 +8069,7 @@
       "id": "apple:tr:1831207784",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1145,
+      "popularity": 0.105,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7782,12 +8097,12 @@
         "apple:ar:530814268"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 11,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 18,
-        "lastSeen": "2026-11-30"
+        "lastRank": 14,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 151573,
       "eligible": {
@@ -7798,7 +8113,7 @@
       "id": "apple:tr:1837658529",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.83,
+      "popularity": 0.87,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7828,12 +8143,12 @@
         "apple:ar:252239625"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 40,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 56,
-        "lastSeen": "2026-11-30"
+        "lastRank": 62,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 295600,
       "eligible": {
@@ -7844,7 +8159,7 @@
       "id": "apple:tr:1838917139",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.45,
+      "popularity": 0.4127,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7872,12 +8187,12 @@
         "apple:ar:18756224"
       ],
       "chart": {
-        "appearances": 8,
-        "bestRank": 87,
+        "appearances": 9,
+        "bestRank": 78,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 87,
-        "lastSeen": "2026-11-30"
+        "lastRank": 78,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 235947,
       "eligible": {
@@ -7888,7 +8203,7 @@
       "id": "apple:tr:1840081736",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.14,
+      "popularity": 0.23,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7923,12 +8238,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 23,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 86,
-        "lastSeen": "2026-11-30"
+        "lastRank": 77,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 257070,
       "eligible": {
@@ -7939,7 +8254,7 @@
       "id": "apple:tr:1841344390",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.4604,
+      "popularity": 0.4222,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -7982,7 +8297,7 @@
       "id": "apple:tr:1842368534",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2075,
+      "popularity": 0.1903,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8010,12 +8325,12 @@
         "apple:ar:1356706755"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 7,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 8,
-        "lastSeen": "2026-11-30"
+        "lastRank": 7,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 212400,
       "eligible": {
@@ -8026,7 +8341,7 @@
       "id": "apple:tr:1846753946",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.93,
+      "popularity": 0.94,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8050,18 +8365,61 @@
       "titleLatin": "Suki sugite metsu!"
     },
     {
+      "albumId": "apple:al:1854334752",
+      "artistDisplay": "HANA",
+      "artistIds": [
+        "apple:ar:1792783458"
+      ],
+      "chart": {
+        "appearances": 1,
+        "bestRank": 98,
+        "firstSeen": "2026-12-07",
+        "inLatest": true,
+        "lastRank": 98,
+        "lastSeen": "2026-12-07"
+      },
+      "durationMs": 173634,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1854334753",
+      "isrc": null,
+      "latinSource": null,
+      "popularity": 0.03,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/bd/01/81bd01a9-32b2-ddd3-7015-55c6ffecc2be/mzaf_17203297978967835980.plus.aac.p.m4a"
+      },
+      "releaseDate": "2025-12-05",
+      "search": {
+        "artist": [
+          "hana"
+        ],
+        "title": [
+          "nonstop"
+        ]
+      },
+      "songKey": "nonstop|apple:ar:1792783458",
+      "storeUrl": "https://music.apple.com/jp/album/non-stop/1854334752?i=1854334753",
+      "title": "NON STOP",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1860453443",
       "artistDisplay": "back number",
       "artistIds": [
         "apple:ar:302361237"
       ],
       "chart": {
-        "appearances": 2,
-        "bestRank": 90,
+        "appearances": 3,
+        "bestRank": 88,
         "firstSeen": "2026-11-23",
         "inLatest": true,
-        "lastRank": 100,
-        "lastSeen": "2026-11-30"
+        "lastRank": 88,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 226787,
       "eligible": {
@@ -8072,7 +8430,7 @@
       "id": "apple:tr:1860453512",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1009,
+      "popularity": 0.13,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8100,12 +8458,12 @@
         "apple:ar:1258439196"
       ],
       "chart": {
-        "appearances": 8,
-        "bestRank": 62,
+        "appearances": 9,
+        "bestRank": 48,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 67,
-        "lastSeen": "2026-11-30"
+        "lastRank": 48,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 215858,
       "eligible": {
@@ -8116,7 +8474,7 @@
       "id": "apple:tr:1860538548",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.3485,
+      "popularity": 0.53,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8143,12 +8501,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 8,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 22,
-        "lastSeen": "2026-11-30"
+        "lastRank": 21,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 270627,
       "eligible": {
@@ -8159,7 +8517,7 @@
       "id": "apple:tr:1867354081",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.79,
+      "popularity": 0.8,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8202,7 +8560,7 @@
       "id": "apple:tr:1867687787",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.0495,
+      "popularity": 0.0454,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8229,12 +8587,12 @@
         "apple:ar:1356706755"
       ],
       "chart": {
-        "appearances": 8,
-        "bestRank": 13,
+        "appearances": 9,
+        "bestRank": 12,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 16,
-        "lastSeen": "2026-11-30"
+        "lastRank": 12,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 204126,
       "eligible": {
@@ -8245,7 +8603,7 @@
       "id": "apple:tr:1869537742",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.85,
+      "popularity": 0.89,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8291,7 +8649,7 @@
       "id": "apple:tr:1874221480",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.0951,
+      "popularity": 0.0872,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8321,12 +8679,12 @@
         "apple:ar:548185047"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 48,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 89,
-        "lastSeen": "2026-11-30"
+        "lastRank": 69,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 267600,
       "eligible": {
@@ -8337,7 +8695,7 @@
       "id": "apple:tr:1879525016",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.2973,
+      "popularity": 0.32,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8365,12 +8723,12 @@
         "apple:ar:1792783458"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 49,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 58,
-        "lastSeen": "2026-11-30"
+        "lastRank": 52,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 214045,
       "eligible": {
@@ -8381,7 +8739,7 @@
       "id": "apple:tr:1884257489",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.43,
+      "popularity": 0.49,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8411,7 +8769,7 @@
         "appearances": 3,
         "bestRank": 94,
         "firstSeen": "2026-11-02",
-        "inLatest": true,
+        "inLatest": false,
         "lastRank": 94,
         "lastSeen": "2026-11-30"
       },
@@ -8424,7 +8782,7 @@
       "id": "apple:tr:1890060756",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.07,
+      "popularity": 0.0642,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8468,7 +8826,7 @@
       "id": "apple:tr:1891943326",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.398,
+      "popularity": 0.365,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8496,12 +8854,12 @@
         "apple:ar:1413556966"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 15,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 20,
-        "lastSeen": "2026-11-30"
+        "lastRank": 22,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 173854,
       "eligible": {
@@ -8512,7 +8870,7 @@
       "id": "apple:tr:1892738152",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.81,
+      "popularity": 0.79,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8539,12 +8897,12 @@
         "apple:ar:1734551937"
       ],
       "chart": {
-        "appearances": 8,
-        "bestRank": 5,
+        "appearances": 9,
+        "bestRank": 4,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 5,
-        "lastSeen": "2026-11-30"
+        "lastRank": 4,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 138284,
       "eligible": {
@@ -8555,7 +8913,7 @@
       "id": "apple:tr:1894837345",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.96,
+      "popularity": 0.97,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8598,7 +8956,7 @@
       "id": "apple:tr:273169347",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.0545,
+      "popularity": 0.05,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8642,7 +9000,7 @@
       "id": "apple:tr:279691859",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.0055,
+      "popularity": 0.005,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8670,12 +9028,12 @@
         "apple:ar:91853"
       ],
       "chart": {
-        "appearances": 1,
-        "bestRank": 73,
+        "appearances": 2,
+        "bestRank": 37,
         "firstSeen": "2026-11-30",
         "inLatest": true,
-        "lastRank": 73,
-        "lastSeen": "2026-11-30"
+        "lastRank": 37,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 241562,
       "eligible": {
@@ -8686,7 +9044,7 @@
       "id": "apple:tr:585972803",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.28,
+      "popularity": 0.64,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8715,12 +9073,12 @@
         "apple:ar:252312257"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 33,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 61,
-        "lastSeen": "2026-11-30"
+        "lastRank": 58,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 302921,
       "eligible": {
@@ -8731,7 +9089,7 @@
       "id": "apple:tr:604748203",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4768,
+      "popularity": 0.4373,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8761,12 +9119,12 @@
         "apple:ar:1356706755"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 30,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 60,
-        "lastSeen": "2026-11-30"
+        "lastRank": 46,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 230453,
       "eligible": {
@@ -8777,7 +9135,7 @@
       "id": "apple:tr:6762737233",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4585,
+      "popularity": 0.55,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8808,12 +9166,12 @@
         "apple:ar:530814268"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 66,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 91,
-        "lastSeen": "2026-11-30"
+        "lastRank": 89,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 248495,
       "eligible": {
@@ -8824,7 +9182,7 @@
       "id": "apple:tr:6774039202",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3026,
+      "popularity": 0.2775,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8872,7 +9230,7 @@
       "id": "apple:tr:6776482882",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.0109,
+      "popularity": 0.01,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8916,7 +9274,7 @@
       "id": "apple:tr:6777027010",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.0275,
+      "popularity": 0.0252,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8959,7 +9317,7 @@
       "id": "apple:tr:6778272103",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.0164,
+      "popularity": 0.015,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -8987,12 +9345,12 @@
         "apple:ar:1356706755"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 1,
         "firstSeen": "2026-10-10",
         "inLatest": true,
         "lastRank": 1,
-        "lastSeen": "2026-11-30"
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 220467,
       "eligible": {
@@ -9053,7 +9411,7 @@
       "id": "apple:tr:6785411720",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.0109,
+      "popularity": 0.01,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9082,12 +9440,12 @@
         "apple:ar:1808322699"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 18,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 23,
-        "lastSeen": "2026-11-30"
+        "lastRank": 33,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 226733,
       "eligible": {
@@ -9098,7 +9456,7 @@
       "id": "apple:tr:6785734870",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.78,
+      "popularity": 0.7153,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9127,12 +9485,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 5,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 7,
-        "lastSeen": "2026-11-30"
+        "lastRank": 10,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 211667,
       "eligible": {
@@ -9143,7 +9501,7 @@
       "id": "apple:tr:6788211810",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.94,
+      "popularity": 0.91,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9173,7 +9531,7 @@
         "appearances": 8,
         "bestRank": 43,
         "firstSeen": "2026-10-10",
-        "inLatest": true,
+        "inLatest": false,
         "lastRank": 99,
         "lastSeen": "2026-11-30"
       },
@@ -9186,7 +9544,7 @@
       "id": "apple:tr:6789046323",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.3162,
+      "popularity": 0.29,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9215,12 +9573,12 @@
         "apple:ar:1273762750"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 21,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 25,
-        "lastSeen": "2026-11-30"
+        "lastRank": 29,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 218200,
       "eligible": {
@@ -9231,7 +9589,7 @@
       "id": "apple:tr:6792630529",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.76,
+      "popularity": 0.72,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9262,12 +9620,12 @@
         "apple:ar:1792783458"
       ],
       "chart": {
-        "appearances": 8,
-        "bestRank": 48,
+        "appearances": 9,
+        "bestRank": 47,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 54,
-        "lastSeen": "2026-11-30"
+        "lastRank": 47,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 142667,
       "eligible": {
@@ -9278,7 +9636,7 @@
       "id": "apple:tr:6792947886",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.486,
+      "popularity": 0.54,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9323,7 +9681,7 @@
       "id": "apple:tr:6793456212",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.0273,
+      "popularity": 0.025,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9355,12 +9713,12 @@
         "apple:ar:74456960"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 33,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 33,
-        "lastSeen": "2026-11-30"
+        "lastRank": 49,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 251413,
       "eligible": {
@@ -9371,7 +9729,7 @@
       "id": "apple:tr:6793888335",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.68,
+      "popularity": 0.6236,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9401,12 +9759,12 @@
         "apple:ar:1165017710"
       ],
       "chart": {
-        "appearances": 5,
+        "appearances": 6,
         "bestRank": 76,
         "firstSeen": "2026-10-19",
         "inLatest": true,
-        "lastRank": 92,
-        "lastSeen": "2026-11-30"
+        "lastRank": 99,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 236732,
       "eligible": {
@@ -9417,7 +9775,7 @@
       "id": "apple:tr:6798303686",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1768,
+      "popularity": 0.1621,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9447,12 +9805,12 @@
         "apple:ar:956011835"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 11,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 26,
-        "lastSeen": "2026-11-30"
+        "lastRank": 31,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 205978,
       "eligible": {
@@ -9463,7 +9821,7 @@
       "id": "apple:tr:6799944400",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.75,
+      "popularity": 0.7,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9494,12 +9852,12 @@
         "apple:ar:252239625"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 3,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 6,
-        "lastSeen": "2026-11-30"
+        "lastRank": 8,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 234782,
       "eligible": {
@@ -9510,7 +9868,7 @@
       "id": "apple:tr:6803148739",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.95,
+      "popularity": 0.93,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9539,12 +9897,12 @@
         "apple:ar:1356706755"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 18,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 52,
-        "lastSeen": "2026-11-30"
+        "lastRank": 66,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 211867,
       "eligible": {
@@ -9555,7 +9913,7 @@
       "id": "apple:tr:6803798494",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.5319,
+      "popularity": 0.4877,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9586,12 +9944,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 6,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 21,
-        "lastSeen": "2026-11-30"
+        "lastRank": 26,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 231947,
       "eligible": {
@@ -9602,7 +9960,7 @@
       "id": "apple:tr:6808172970",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.8,
+      "popularity": 0.75,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9630,12 +9988,12 @@
         "apple:ar:962221033"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 13,
         "firstSeen": "2026-10-10",
         "inLatest": true,
-        "lastRank": 51,
-        "lastSeen": "2026-11-30"
+        "lastRank": 73,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 275040,
       "eligible": {
@@ -9646,7 +10004,7 @@
       "id": "apple:tr:6808173126",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.6081,
+      "popularity": 0.5576,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9691,7 +10049,7 @@
       "id": "apple:tr:6808173138",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4089,
+      "popularity": 0.375,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9735,7 +10093,7 @@
       "id": "apple:tr:6808173143",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.4471,
+      "popularity": 0.41,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9780,7 +10138,7 @@
       "id": "apple:tr:6808173145",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3435,
+      "popularity": 0.315,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9825,7 +10183,7 @@
       "id": "apple:tr:6808173276",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.2781,
+      "popularity": 0.255,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9868,7 +10226,7 @@
       "id": "apple:tr:6808173277",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.1636,
+      "popularity": 0.15,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9913,7 +10271,7 @@
       "id": "apple:tr:6808173279",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.2672,
+      "popularity": 0.245,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -9957,7 +10315,7 @@
       "id": "apple:tr:6808173281",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3108,
+      "popularity": 0.285,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10001,7 +10359,7 @@
       "id": "apple:tr:6808173287",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.3708,
+      "popularity": 0.34,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10044,7 +10402,7 @@
       "id": "apple:tr:6810920372",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.3177,
+      "popularity": 0.2914,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10074,7 +10432,7 @@
         "appearances": 8,
         "bestRank": 21,
         "firstSeen": "2026-10-10",
-        "inLatest": true,
+        "inLatest": false,
         "lastRank": 79,
         "lastSeen": "2026-11-30"
       },
@@ -10087,7 +10445,7 @@
       "id": "apple:tr:6815505071",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.5187,
+      "popularity": 0.4757,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10116,12 +10474,12 @@
         "apple:ar:1497146276"
       ],
       "chart": {
-        "appearances": 8,
+        "appearances": 9,
         "bestRank": 1,
         "firstSeen": "2026-10-10",
         "inLatest": true,
         "lastRank": 2,
-        "lastSeen": "2026-11-30"
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 206999,
       "eligible": {
@@ -10176,7 +10534,7 @@
       "id": "apple:tr:6817316271",
       "isrc": null,
       "latinSource": "manual",
-      "popularity": 0.2735,
+      "popularity": 0.2508,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10222,7 +10580,7 @@
       "id": "apple:tr:6817668876",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.3891,
+      "popularity": 0.3568,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10266,7 +10624,7 @@
       "id": "apple:tr:6818000111",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.3889,
+      "popularity": 0.3566,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10293,12 +10651,12 @@
         "apple:ar:1609409493"
       ],
       "chart": {
-        "appearances": 2,
+        "appearances": 3,
         "bestRank": 46,
         "firstSeen": "2026-11-23",
         "inLatest": true,
-        "lastRank": 46,
-        "lastSeen": "2026-11-30"
+        "lastRank": 65,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 185230,
       "eligible": {
@@ -10309,7 +10667,7 @@
       "id": "apple:tr:6819551082",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.55,
+      "popularity": 0.5044,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10336,12 +10694,12 @@
         "apple:ar:1794043761"
       ],
       "chart": {
-        "appearances": 5,
+        "appearances": 6,
         "bestRank": 9,
         "firstSeen": "2026-10-19",
         "inLatest": true,
-        "lastRank": 36,
-        "lastSeen": "2026-11-30"
+        "lastRank": 61,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 208000,
       "eligible": {
@@ -10352,7 +10710,7 @@
       "id": "apple:tr:6820428730",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.65,
+      "popularity": 0.5961,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10380,12 +10738,12 @@
         "apple:ar:1792783458"
       ],
       "chart": {
-        "appearances": 3,
+        "appearances": 4,
         "bestRank": 9,
         "firstSeen": "2026-11-02",
         "inLatest": true,
-        "lastRank": 40,
-        "lastSeen": "2026-11-30"
+        "lastRank": 41,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 159368,
       "eligible": {
@@ -10396,7 +10754,7 @@
       "id": "apple:tr:6822658971",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.6505,
+      "popularity": 0.6,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10423,12 +10781,12 @@
         "apple:ar:1734551937"
       ],
       "chart": {
-        "appearances": 3,
-        "bestRank": 4,
+        "appearances": 4,
+        "bestRank": 3,
         "firstSeen": "2026-11-02",
         "inLatest": true,
-        "lastRank": 4,
-        "lastSeen": "2026-11-30"
+        "lastRank": 3,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 181912,
       "eligible": {
@@ -10439,7 +10797,7 @@
       "id": "apple:tr:6823102262",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.97,
+      "popularity": 0.98,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10469,7 +10827,7 @@
         "appearances": 1,
         "bestRank": 65,
         "firstSeen": "2026-11-30",
-        "inLatest": true,
+        "inLatest": false,
         "lastRank": 65,
         "lastSeen": "2026-11-30"
       },
@@ -10482,7 +10840,7 @@
       "id": "apple:tr:6823148846",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.36,
+      "popularity": 0.3301,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10527,7 +10885,7 @@
       "id": "apple:tr:6823156005",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.5162,
+      "popularity": 0.4733,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10556,12 +10914,12 @@
         "apple:ar:1356706755"
       ],
       "chart": {
-        "appearances": 4,
+        "appearances": 5,
         "bestRank": 5,
         "firstSeen": "2026-10-26",
         "inLatest": true,
-        "lastRank": 14,
-        "lastSeen": "2026-11-30"
+        "lastRank": 15,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 205867,
       "eligible": {
@@ -10572,7 +10930,7 @@
       "id": "apple:tr:6824399888",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.87,
+      "popularity": 0.86,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10619,7 +10977,7 @@
       "id": "apple:tr:6824719545",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.4879,
+      "popularity": 0.4474,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10649,7 +11007,7 @@
         "appearances": 1,
         "bestRank": 72,
         "firstSeen": "2026-11-30",
-        "inLatest": true,
+        "inLatest": false,
         "lastRank": 72,
         "lastSeen": "2026-11-30"
       },
@@ -10662,7 +11020,7 @@
       "id": "apple:tr:6826973477",
       "isrc": null,
       "latinSource": "cutlet",
-      "popularity": 0.29,
+      "popularity": 0.2659,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10686,18 +11044,108 @@
       "titleLatin": "Chitchana muteki"
     },
     {
+      "albumId": "apple:al:6826982161",
+      "artistDisplay": "BE:FIRST",
+      "artistIds": [
+        "apple:ar:1579021180"
+      ],
+      "chart": {
+        "appearances": 1,
+        "bestRank": 42,
+        "firstSeen": "2026-12-07",
+        "inLatest": true,
+        "lastRank": 42,
+        "lastSeen": "2026-12-07"
+      },
+      "durationMs": 223746,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:6826982162",
+      "isrc": null,
+      "latinSource": null,
+      "popularity": 0.59,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/cc/2a/38cc2a71-6917-bffa-fd92-be8e132ec84a/mzaf_7533327761766814500.plus.aac.p.m4a"
+      },
+      "releaseDate": "2026-11-30",
+      "search": {
+        "artist": [
+          "befirst"
+        ],
+        "title": [
+          "danceonchristmas"
+        ]
+      },
+      "songKey": "danceonchristmas|apple:ar:1579021180",
+      "storeUrl": "https://music.apple.com/jp/album/dance-on-christmas/6826982161?i=6826982162",
+      "title": "Dance on Christmas",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:6834199101",
+      "artistDisplay": "Official髭男dism",
+      "artistIds": [
+        "apple:ar:960568308"
+      ],
+      "chart": {
+        "appearances": 1,
+        "bestRank": 24,
+        "firstSeen": "2026-12-07",
+        "inLatest": true,
+        "lastRank": 24,
+        "lastSeen": "2026-12-07"
+      },
+      "durationMs": 350147,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:6834199103",
+      "isrc": null,
+      "latinSource": "cutlet",
+      "popularity": 0.77,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/52/78/ec5278fc-2ace-dfe6-6002-d9239d0754b3/mzaf_17562572375465023886.plus.aac.p.m4a"
+      },
+      "releaseDate": "2026-12-01",
+      "search": {
+        "artist": [
+          "officialhigedanjism",
+          "officialhigeotokojism",
+          "official髭男jism"
+        ],
+        "title": [
+          "ebagurin",
+          "evergren",
+          "えばーぐりーん"
+        ]
+      },
+      "songKey": "えばーぐりーん|apple:ar:960568308",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3/6834199101?i=6834199103",
+      "title": "エバーグリーン",
+      "titleLatin": "Ebaaguriin"
+    },
+    {
       "albumId": "apple:al:6835788955",
       "artistDisplay": "BIGBANG",
       "artistIds": [
         "apple:ar:318754656"
       ],
       "chart": {
-        "appearances": 1,
+        "appearances": 2,
         "bestRank": 55,
         "firstSeen": "2026-11-30",
         "inLatest": true,
-        "lastRank": 55,
-        "lastSeen": "2026-11-30"
+        "lastRank": 63,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 164145,
       "eligible": {
@@ -10708,7 +11156,7 @@
       "id": "apple:tr:6835789167",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.46,
+      "popularity": 0.4218,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10735,12 +11183,12 @@
         "apple:ar:1808322699"
       ],
       "chart": {
-        "appearances": 1,
+        "appearances": 2,
         "bestRank": 28,
         "firstSeen": "2026-11-30",
         "inLatest": true,
-        "lastRank": 28,
-        "lastSeen": "2026-11-30"
+        "lastRank": 43,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 233468,
       "eligible": {
@@ -10751,7 +11199,7 @@
       "id": "apple:tr:6837295978",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.73,
+      "popularity": 0.6694,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10772,18 +11220,62 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:6838556083",
+      "artistDisplay": "Ayumu Imazu",
+      "artistIds": [
+        "apple:ar:1497146276"
+      ],
+      "chart": {
+        "appearances": 1,
+        "bestRank": 6,
+        "firstSeen": "2026-12-07",
+        "inLatest": true,
+        "lastRank": 6,
+        "lastSeen": "2026-12-07"
+      },
+      "durationMs": 217176,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:6838556084",
+      "isrc": null,
+      "latinSource": "cutlet",
+      "popularity": 0.95,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/48/34/3e483463-17f7-34b9-604a-d04377dcc40d/mzaf_5924056609438202135.plus.aac.p.m4a"
+      },
+      "releaseDate": "2026-12-04",
+      "search": {
+        "artist": [
+          "ayumuimazu"
+        ],
+        "title": [
+          "kokuhaku",
+          "告白"
+        ]
+      },
+      "songKey": "告白|apple:ar:1497146276",
+      "storeUrl": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD/6838556083?i=6838556084",
+      "title": "告白",
+      "titleLatin": "Kokuhaku"
+    },
+    {
       "albumId": "apple:al:913802950",
       "artistDisplay": "BESTie",
       "artistIds": [
         "apple:ar:830073965"
       ],
       "chart": {
-        "appearances": 2,
-        "bestRank": 37,
+        "appearances": 3,
+        "bestRank": 35,
         "firstSeen": "2026-11-23",
         "inLatest": true,
-        "lastRank": 37,
-        "lastSeen": "2026-11-30"
+        "lastRank": 35,
+        "lastSeen": "2026-12-07"
       },
       "durationMs": 192070,
       "eligible": {
@@ -10794,7 +11286,7 @@
       "id": "apple:tr:913803072",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.64,
+      "popularity": 0.66,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
@@ -10837,7 +11329,7 @@
       "id": "apple:tr:949250892",
       "isrc": null,
       "latinSource": null,
-      "popularity": 0.1472,
+      "popularity": 0.135,
       "preview": {
         "durationSec": 30,
         "startSec": 0,
