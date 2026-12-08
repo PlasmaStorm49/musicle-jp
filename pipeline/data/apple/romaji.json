@@ -84,6 +84,10 @@
     "エスカパレード": [
       "Esukapareedo"
     ],
+    "エバーグリーン": [
+      "Ebaaguriin",
+      "Evergreen"
+    ],
     "エピソード": [
       "Episoodo",
       "Episode"
@@ -223,8 +227,14 @@
     "君はロックを聴かない": [
       "Kimi wa rokku wo kikanai"
     ],
+    "告白": [
+      "Kokuhaku"
+    ],
     "咲き誇れ": [
       "Sakihokore"
+    ],
+    "声をきかせて": [
+      "Koe wo kikasete"
     ],
     "夏の影": [
       "Natsu no kage"
@@ -339,6 +349,9 @@
     ],
     "花束": [
       "Hanataba"
+    ],
+    "花束を君に": [
+      "Hanataba wo kimi ni"
     ],
     "藤井 風": [
       "Fujiifuu"
