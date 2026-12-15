@@ -1,0 +1,833 @@
+{
+  "anime": [
+    {
+      "levels": {
+        "mal": 3
+      },
+      "malId": 21473,
+      "name": "Persona 3 the Movie 2: Midsummer Knight's Dream",
+      "season": "spring",
+      "series": [
+        {
+          "name": "Persona",
+          "slug": "persona"
+        }
+      ],
+      "slug": "persona_3_the_movie_2_midsummer_knights_dream",
+      "synonyms": [
+        "Persona 3 the Movie: #2 Midsummer Knight's Dream",
+        "PERSONA3 THE MOVIE —#2 Midsummer Knight's Dream—"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Lotus Juice"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Fate is In Our Hands",
+          "stats": {
+            "animethemes": 7,
+            "anisongdb": 26.0
+          },
+          "track": "1748507202",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Yumi Kawamura"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 1
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "One Hand, One Heartbeat",
+          "stats": {
+            "animethemes": 6,
+            "anisongdb": 18.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Yumi Kawamura"
+          ],
+          "levels": {
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "One single word",
+          "stats": {
+            "anisongdb": 21.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Emi Mochizuki",
+            "Yuzu Ohkawa",
+            "Karin Yasui"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Wild ni Eigyou Chuu♪",
+          "stats": {
+            "anisongdb": 16.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Yumi Kawamura"
+          ],
+          "levels": {
+            "anisongdb": 5
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "When The Moon's Reaching Out Stars",
+          "stats": {
+            "anisongdb": 53.0
+          },
+          "track": "1546593408",
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Lotus Juice"
+          ],
+          "levels": {
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Deep Breath Deep Breath",
+          "stats": {
+            "anisongdb": 32.0
+          },
+          "track": "1546593639",
+          "type": "IN"
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "levels": {
+        "mal": 3
+      },
+      "malId": 59207,
+      "name": "Mikadono Sanshimai wa Angai, Choroi.",
+      "season": "summer",
+      "series": [],
+      "slug": "mikadono_sanshimai_wa_angai_choroi",
+      "synonyms": [
+        "Dealing with Mikadono Sisters Is a Breeze",
+        "帝乃三姉妹は案外、チョロい。"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Nichiyoubi no MAISONdes"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 2
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Kimi ni Fusawashii Kiseki",
+          "stats": {
+            "animethemes": 62,
+            "anisongdb": 26.0
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Yurina Amami"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 3
+          },
+          "result": "no-artist",
+          "sequence": 1,
+          "song": "Aimai Graffiti",
+          "stats": {
+            "animethemes": 33,
+            "anisongdb": 30.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Aoi Koga",
+            "古賀葵"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 1
+          },
+          "result": "no-match",
+          "sequence": 2,
+          "song": "One Road",
+          "stats": {
+            "animethemes": 2,
+            "anisongdb": 19.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Yoshino Aoyama",
+            "青山吉能"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": 3,
+          "song": "Sunrise Prism",
+          "stats": {
+            "animethemes": 2,
+            "anisongdb": 20.0
+          },
+          "track": null,
+          "type": "ED"
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 49828,
+      "name": "Mobile Suit Gundam: The Witch from Mercury",
+      "season": "fall",
+      "series": [
+        {
+          "name": "Mobile Suit Gundam",
+          "slug": "gundam"
+        }
+      ],
+      "slug": "mobile_suit_gundam_the_witch_from_mercury",
+      "synonyms": [
+        "Kidou Senshi Gundam: Suisei no Majo",
+        "G-Witch"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "YOASOBI"
+          ],
+          "levels": {
+            "animethemes": 6,
+            "anisongdb": 6
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Shukufuku",
+          "stats": {
+            "animethemes": 131,
+            "anisongdb": 65.0
+          },
+          "track": "1645308331",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Shiyui"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Kimiyo Kedakakuare",
+          "stats": {
+            "animethemes": 89,
+            "anisongdb": 40.0
+          },
+          "track": "1646019250",
+          "type": "ED"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 36432,
+      "name": "Toaru Majutsu no Index III",
+      "season": "fall",
+      "series": [
+        {
+          "name": "Toaru",
+          "slug": "toaru"
+        }
+      ],
+      "slug": "toaru_majutsu_no_index_iii",
+      "synonyms": [
+        "A Certain Magical Index III",
+        "とある魔術の禁書目録III",
+        "Toaru Majutsu no Index 3",
+        "Toaru Majutsu no Kinsho Mokuroku 3"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Maon Kurosaki"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "Gravitation",
+          "stats": {
+            "animethemes": 100,
+            "anisongdb": 46.0
+          },
+          "track": "1804665095",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Maon Kurosaki"
+          ],
+          "levels": {
+            "animethemes": 6,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "ROAR",
+          "stats": {
+            "animethemes": 121,
+            "anisongdb": 41.0
+          },
+          "track": "1805000707",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Yuka Iguchi",
+            "井口裕香"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "Kakumei Zenya",
+          "stats": {
+            "animethemes": 16,
+            "anisongdb": 24.0
+          },
+          "track": "1440553665",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Yuka Iguchi",
+            "井口裕香"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "Owaranai Uta",
+          "stats": {
+            "animethemes": 16,
+            "anisongdb": 22.0
+          },
+          "track": "1449235878",
+          "type": "ED"
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "levels": {
+        "mal": 3
+      },
+      "malId": 35828,
+      "name": "Miira no Kaikata",
+      "season": "winter",
+      "series": [],
+      "slug": "miira_no_kaikata",
+      "synonyms": [
+        "How to Keep a Mummy",
+        "ミイラの飼い方"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Tsuri Bit"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Fushigi na Tabi wa Tsuzuku no sa",
+          "stats": {
+            "animethemes": 19,
+            "anisongdb": 26.0
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Iketeru Hearts"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 1
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Rosetta Stone",
+          "stats": {
+            "animethemes": 11,
+            "anisongdb": 19.0
+          },
+          "track": null,
+          "type": "ED"
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 19775,
+      "name": "Sidonia no Kishi",
+      "season": "spring",
+      "series": [
+        {
+          "name": "Sidonia no Kishi",
+          "slug": "sidonia_no_kishi"
+        }
+      ],
+      "slug": "sidonia_no_kishi",
+      "synonyms": [
+        "Knights of Sidonia",
+        "シドニアの騎士"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "angela"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 6
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Sidonia",
+          "stats": {
+            "animethemes": 61,
+            "anisongdb": 65.0
+          },
+          "track": "850175895",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Eri Kitamura",
+            "喜多村英梨"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "show",
+          "stats": {
+            "animethemes": 11,
+            "anisongdb": 23.0
+          },
+          "track": "871578934",
+          "type": "ED"
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 34914,
+      "name": "New Game!!",
+      "season": "summer",
+      "series": [
+        {
+          "name": "New Game!",
+          "slug": "new_game"
+        }
+      ],
+      "slug": "new_game_2017",
+      "synonyms": [
+        "NEW GAME!!"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "fourfolium"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "STEP by STEP UP↑↑↑↑",
+          "stats": {
+            "animethemes": 103,
+            "anisongdb": 48.0
+          },
+          "track": "1252543775",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "fourfolium"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "JUMPin' JUMP UP!!!!",
+          "stats": {
+            "animethemes": 39,
+            "anisongdb": 42.0
+          },
+          "track": "1252565044",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "fourfolium",
+            "KOCHO"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "Yumeiro Compass",
+          "stats": {
+            "animethemes": 24,
+            "anisongdb": 29.0
+          },
+          "track": "1252565045",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Hibiku Yamamura",
+            "Akane Fujita"
+          ],
+          "levels": {
+            "anisongdb": 3
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Miracle☆Magical☆Moonranger -Special Edition.-",
+          "stats": {
+            "anisongdb": 33.0
+          },
+          "track": null,
+          "type": "IN"
+        }
+      ],
+      "year": 2017
+    }
+  ],
+  "artists": {
+    "1133869636": {
+      "artistName": "fourfolium"
+    },
+    "1148517400": {
+      "artistName": "古賀 葵"
+    },
+    "1490256993": {
+      "artistName": "YOASOBI"
+    },
+    "1492222209": {
+      "artistName": "Shiyui"
+    },
+    "151385495": {
+      "artistName": "Lotus Juice"
+    },
+    "2299478": {
+      "artistName": "angela"
+    },
+    "280815519": {
+      "artistName": "喜多村英梨"
+    },
+    "339140433": {
+      "artistName": "井口裕香"
+    },
+    "391325535": {
+      "artistName": "Maon Kurosaki"
+    },
+    "440662956": {
+      "artistName": "Yumi Kawamura"
+    }
+  },
+  "fetchedAt": "2026-12-15T06:37:20Z",
+  "id": "2026-12-15T063720Z",
+  "provider": "apple",
+  "resolved": {
+    "Emi Mochizuki": [],
+    "Hibiku Yamamura": [],
+    "Iketeru Hearts": [],
+    "Karin Yasui": [],
+    "Nichiyoubi no MAISONdes": [],
+    "Tsuri Bit": [],
+    "Yumi Kawamura": [
+      "440662956"
+    ],
+    "Yurina Amami": [],
+    "Yuzu Ohkawa": [],
+    "古賀葵": [
+      "1148517400"
+    ],
+    "青山吉能": []
+  },
+  "storefront": "jp",
+  "tracks": {
+    "1252543775": {
+      "artistId": "1133869636",
+      "artistName": "fourfolium",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/c2/16/23/c216230d-da05-6cb8-4426-5bac2fc7f456/JK_ZMCZ-11295.jpg/100x100bb.jpg",
+      "collectionId": "1252543771",
+      "collectionName": "TVアニメ「NEW GAME!!」オープニングテーマ「STEP by STEP UP↑↑↑↑」 - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/fa/da/06/fada06d0-77ff-2bc1-113c-1257fec8ff6d/mzaf_6659693342427164583.plus.aac.p.m4a",
+      "releaseDate": "2017-07-26T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1252543775",
+      "trackName": "STEP by STEP UP↑↑↑↑",
+      "trackTimeMillis": 252507,
+      "trackViewUrl": "https://music.apple.com/jp/album/step-by-step-up/1252543771?i=1252543775&uo=4"
+    },
+    "1252565044": {
+      "artistId": "1133869636",
+      "artistName": "fourfolium",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/90/ce/f7/90cef75c-4926-d886-c4cd-f4c1a9e7beba/JK_ZMCZ-11296.jpg/100x100bb.jpg",
+      "collectionId": "1252565038",
+      "collectionName": "TVアニメ「NEW GAME!!」エンディングテーマ「JUMPin' JUMP UP!!!!」 - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/43/7d/cf/437dcfa8-9676-216b-7fca-a1da1922d266/mzaf_7507498316423024887.plus.aac.p.m4a",
+      "releaseDate": "2017-07-26T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1252565044",
+      "trackName": "JUMPin' JUMP UP!!!!",
+      "trackTimeMillis": 217547,
+      "trackViewUrl": "https://music.apple.com/jp/album/jumpin-jump-up/1252565038?i=1252565044&uo=4"
+    },
+    "1252565045": {
+      "artistId": "1133869636",
+      "artistName": "fourfolium",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/90/ce/f7/90cef75c-4926-d886-c4cd-f4c1a9e7beba/JK_ZMCZ-11296.jpg/100x100bb.jpg",
+      "collectionId": "1252565038",
+      "collectionName": "TVアニメ「NEW GAME!!」エンディングテーマ「JUMPin' JUMP UP!!!!」 - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/53/d9/a1/53d9a105-9458-69e3-55ce-98a6b0e6507a/mzaf_3473150652910187105.plus.aac.p.m4a",
+      "releaseDate": "2017-07-26T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1252565045",
+      "trackName": "ユメイロコンパス",
+      "trackTimeMillis": 284320,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%A1%E3%82%A4%E3%83%AD%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9/1252565038?i=1252565045&uo=4"
+    },
+    "1440553665": {
+      "artistId": "339140433",
+      "artistName": "井口裕香",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8a/3c/20/8a3c200d-6499-e821-e556-d0531598319e/1000735134_JKT_TR1400.jpg/100x100bb.jpg",
+      "collectionId": "1440553664",
+      "collectionName": "革命前夜 -とある魔術の禁書目録Ⅲ ED- - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/7e/54/fc7e544c-4da9-2a5a-9557-d5f3f17dbee0/mzaf_7046959401096239479.plus.aac.p.m4a",
+      "releaseDate": "2018-11-21T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1440553665",
+      "trackName": "革命前夜",
+      "trackTimeMillis": 226352,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E9%9D%A9%E5%91%BD%E5%89%8D%E5%A4%9C/1440553664?i=1440553665&uo=4"
+    },
+    "1449235878": {
+      "artistId": "339140433",
+      "artistName": "井口裕香",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/cc/66/00cc6661-d0cf-389b-ebb5-6c1bcb286cf9/1000739882_Iguchi_Owaranai_JKT.jpg/100x100bb.jpg",
+      "collectionId": "1449235877",
+      "collectionName": "終わらない歌 -とある魔術の禁書目録Ⅲ 新ED-",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/1c/08/6d/1c086dda-039c-a0e3-a05e-9da8c1cd2420/mzaf_5158796901970294792.plus.aac.p.m4a",
+      "releaseDate": "2019-02-13T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1449235878",
+      "trackName": "終わらない歌",
+      "trackTimeMillis": 240670,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E6%AD%8C/1449235877?i=1449235878&uo=4"
+    },
+    "1546593408": {
+      "artistId": "440662956",
+      "artistName": "川村ゆみ",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/12/fa/1d12fa12-9c78-b46f-5e57-ad2ba930a6ae/049646_J.jpg/100x100bb.jpg",
+      "collectionArtistName": "川村ゆみ, 小宮知子, アトラスサウンドチーム & Lotus Juice",
+      "collectionId": "1546593202",
+      "collectionName": "ペルソナ3 オリジナル・サウンドトラック",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/c0/b0/96c0b0b8-b139-8230-dbbb-a2772e5ae647/mzaf_1462387439355596193.plus.aac.p.m4a",
+      "releaseDate": "2006-07-19T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1546593408",
+      "trackName": "When The Moon's Reaching Out Stars",
+      "trackTimeMillis": 155827,
+      "trackViewUrl": "https://music.apple.com/jp/album/when-the-moons-reaching-out-stars/1546593202?i=1546593408&uo=4"
+    },
+    "1546593639": {
+      "artistId": "151385495",
+      "artistName": "Lotus Juice",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/12/fa/1d12fa12-9c78-b46f-5e57-ad2ba930a6ae/049646_J.jpg/100x100bb.jpg",
+      "collectionArtistName": "川村ゆみ, 小宮知子, アトラスサウンドチーム & Lotus Juice",
+      "collectionId": "1546593202",
+      "collectionName": "ペルソナ3 オリジナル・サウンドトラック",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/ec/ad/86ecad61-c831-eddb-2de3-f23091bcc180/mzaf_7746502614260516456.plus.aac.p.m4a",
+      "releaseDate": "2006-07-19T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1546593639",
+      "trackName": "Deep Breath Deep Breath",
+      "trackTimeMillis": 140680,
+      "trackViewUrl": "https://music.apple.com/jp/album/deep-breath-deep-breath/1546593202?i=1546593639&uo=4"
+    },
+    "1645308331": {
+      "artistId": "1490256993",
+      "artistName": "YOASOBI",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5c/45/a9/5c45a9cf-678a-a945-3544-923382e5d1c4/197186993001.jpg/100x100bb.jpg",
+      "collectionId": "1645308325",
+      "collectionName": "祝福 - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/be/da/0dbeda3d-29d0-a2ae-ec11-161ceb896481/mzaf_7186255124424987338.plus.aac.p.m4a",
+      "releaseDate": "2022-10-01T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1645308331",
+      "trackName": "祝福",
+      "trackTimeMillis": 196235,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E7%A5%9D%E7%A6%8F/1645308325?i=1645308331&uo=4"
+    },
+    "1646019250": {
+      "artistId": "1492222209",
+      "artistName": "シユイ",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0b/27/b1/0b27b1df-7a85-fad3-2f18-f28b5b00b2a5/4547366587005.jpg/100x100bb.jpg",
+      "collectionId": "1646019237",
+      "collectionName": "君よ 気高くあれ - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/34/ee/1f34eef7-c9f2-fb03-e0c0-ec919ebb45c8/mzaf_10203035447381128228.plus.aac.p.m4a",
+      "releaseDate": "2022-10-09T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1646019250",
+      "trackName": "君よ 気高くあれ",
+      "trackTimeMillis": 216800,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E5%90%9B%E3%82%88-%E6%B0%97%E9%AB%98%E3%81%8F%E3%81%82%E3%82%8C/1646019237?i=1646019250&uo=4"
+    },
+    "1748507202": {
+      "artistId": "151385495",
+      "artistName": "Lotus Juice",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/31/28/323128ca-15f2-f189-b8d7-f399305ee202/4534530152084.jpg/100x100bb.jpg",
+      "collectionId": "1748507200",
+      "collectionName": "Fate is In Our Hands - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/d3/6b/e5d36b6f-f564-06a6-ca45-eb962fc9ca27/mzaf_110888400103728494.plus.aac.p.m4a",
+      "releaseDate": "2015-03-18T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1748507202",
+      "trackName": "Fate is In Our Hands",
+      "trackTimeMillis": 285973,
+      "trackViewUrl": "https://music.apple.com/jp/album/fate-is-in-our-hands/1748507200?i=1748507202&uo=4"
+    },
+    "1804665095": {
+      "artistId": "391325535",
+      "artistName": "黒崎真音",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/52/77/415277b4-87b5-719e-1452-bc9d299bc32d/5021732653956.jpg/100x100bb.jpg",
+      "collectionId": "1804665092",
+      "collectionName": "Gravitation - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/5c/e3/1d5ce31a-9589-ef79-453d-ddbe4b174ac9/mzaf_3677131134803254461.plus.aac.p.m4a",
+      "releaseDate": "2018-01-06T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1804665095",
+      "trackName": "Gravitation",
+      "trackTimeMillis": 262959,
+      "trackViewUrl": "https://music.apple.com/jp/album/gravitation/1804665092?i=1804665095&uo=4"
+    },
+    "1805000707": {
+      "artistId": "391325535",
+      "artistName": "黒崎真音",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/ae/74/aaae7415-c9b0-a3d8-0c9a-a1525dad2fb4/5021732654106.jpg/100x100bb.jpg",
+      "collectionId": "1805000704",
+      "collectionName": "ROAR - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/d0/05/8bd005b1-fbe5-777a-bd65-df84ed1bb9c0/mzaf_16193032246976706522.plus.aac.p.m4a",
+      "releaseDate": "2019-02-09T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1805000707",
+      "trackName": "ROAR",
+      "trackTimeMillis": 247986,
+      "trackViewUrl": "https://music.apple.com/jp/album/roar/1805000704?i=1805000707&uo=4"
+    },
+    "850175895": {
+      "artistId": "2299478",
+      "artistName": "angela",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/92/11/02/92110259-d9ab-3738-0db4-7733506d1e76/KICM-3277-01_iTS.jpg/100x100bb.jpg",
+      "collectionId": "850175885",
+      "collectionName": "シドニア - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/15/f7/0315f77b-387f-4280-6574-693e64b3a5a8/mzaf_11335429821936170507.plus.aac.p.m4a",
+      "releaseDate": "2014-05-21T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "850175895",
+      "trackName": "シドニア",
+      "trackTimeMillis": 263052,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%89%E3%83%8B%E3%82%A2/850175885?i=850175895&uo=4"
+    },
+    "871578934": {
+      "artistId": "280815519",
+      "artistName": "喜多村英梨",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/fa/56/14/fa561477-ea0b-0d98-fea8-206ac86e37a5/KICM-1517.jpg/100x100bb.jpg",
+      "collectionId": "871578888",
+      "collectionName": "掌 -show- - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/47/32/354732c1-5b66-443e-f73b-900588b8396c/mzaf_8054624777581376713.plus.aac.p.m4a",
+      "releaseDate": "2014-05-14T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "871578934",
+      "trackName": "掌 -show-",
+      "trackTimeMillis": 260760,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E6%8E%8C-show/871578888?i=871578934&uo=4"
+    }
+  }
+}

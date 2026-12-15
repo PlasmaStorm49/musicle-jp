@@ -4057,6 +4057,358 @@
           "answer": "fixture:tr:tr39"
         }
       ]
+    },
+    "2026-12-29": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr07",
+          "options": [
+            "fixture:al:al33",
+            "fixture:al:al18",
+            "fixture:al:al10",
+            "fixture:al:al07"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr06",
+          "options": [
+            "fixture:al:al08",
+            "fixture:al:al16",
+            "fixture:al:al20",
+            "fixture:al:al06"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr26",
+          "options": [
+            "fixture:al:al11",
+            "fixture:al:al03",
+            "fixture:al:al22",
+            "fixture:al:al21"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 83,
+      "song": [
+        {
+          "answer": "fixture:tr:tr21"
+        },
+        {
+          "answer": "fixture:tr:tr10"
+        },
+        {
+          "answer": "fixture:tr:tr31"
+        }
+      ]
+    },
+    "2026-12-30": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr01",
+          "options": [
+            "fixture:al:al01",
+            "fixture:al:al05",
+            "fixture:al:al20",
+            "fixture:al:al07"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr22",
+          "options": [
+            "fixture:al:al21",
+            "fixture:al:al15",
+            "fixture:al:al20",
+            "fixture:al:al04"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr38",
+          "options": [
+            "fixture:al:al29",
+            "fixture:al:al17",
+            "fixture:al:al24",
+            "fixture:al:al30"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 84,
+      "song": [
+        {
+          "answer": "fixture:tr:tr20"
+        },
+        {
+          "answer": "fixture:tr:tr15"
+        },
+        {
+          "answer": "fixture:tr:tr17"
+        }
+      ]
+    },
+    "2026-12-31": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr08",
+          "options": [
+            "fixture:al:al08",
+            "fixture:al:al21",
+            "fixture:al:al16",
+            "fixture:al:al06"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr37",
+          "options": [
+            "fixture:al:al02",
+            "fixture:al:al32",
+            "fixture:al:al09",
+            "fixture:al:al07"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr36",
+          "options": [
+            "fixture:al:al29",
+            "fixture:al:al04",
+            "fixture:al:al22",
+            "fixture:al:al03"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 85,
+      "song": [
+        {
+          "answer": "fixture:tr:tr32"
+        },
+        {
+          "answer": "fixture:tr:tr24"
+        },
+        {
+          "answer": "fixture:tr:tr04"
+        }
+      ]
+    },
+    "2027-01-01": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr42",
+          "options": [
+            "fixture:al:al33",
+            "fixture:al:al08",
+            "fixture:al:al22",
+            "fixture:al:al03"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr19",
+          "options": [
+            "fixture:al:al11",
+            "fixture:al:al04",
+            "fixture:al:al17",
+            "fixture:al:al27"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr39",
+          "options": [
+            "fixture:al:al29",
+            "fixture:al:al31",
+            "fixture:al:al24",
+            "fixture:al:al30"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 86,
+      "song": [
+        {
+          "answer": "fixture:tr:tr40"
+        },
+        {
+          "answer": "fixture:tr:tr30"
+        },
+        {
+          "answer": "fixture:tr:tr16"
+        }
+      ]
+    },
+    "2027-01-02": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr21",
+          "options": [
+            "fixture:al:al20",
+            "fixture:al:al16",
+            "fixture:al:al19",
+            "fixture:al:al09"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr31",
+          "options": [
+            "fixture:al:al03",
+            "fixture:al:al25",
+            "fixture:al:al22",
+            "fixture:al:al23"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr25",
+          "options": [
+            "fixture:al:al10",
+            "fixture:al:al33",
+            "fixture:al:al16",
+            "fixture:al:al08"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 87,
+      "song": [
+        {
+          "answer": "fixture:tr:tr06"
+        },
+        {
+          "answer": "fixture:tr:tr09"
+        },
+        {
+          "answer": "fixture:tr:tr28"
+        }
+      ]
+    },
+    "2027-01-03": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr20",
+          "options": [
+            "fixture:al:al14",
+            "fixture:al:al16",
+            "fixture:al:al07",
+            "fixture:al:al18"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr03",
+          "options": [
+            "fixture:al:al08",
+            "fixture:al:al21",
+            "fixture:al:al03",
+            "fixture:al:al24"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr17",
+          "options": [
+            "fixture:al:al33",
+            "fixture:al:al10",
+            "fixture:al:al16",
+            "fixture:al:al08"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 88,
+      "song": [
+        {
+          "answer": "fixture:tr:tr07"
+        },
+        {
+          "answer": "fixture:tr:tr05"
+        },
+        {
+          "answer": "fixture:tr:tr26"
+        }
+      ]
+    },
+    "2027-01-04": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr08",
+          "options": [
+            "fixture:al:al14",
+            "fixture:al:al06",
+            "fixture:al:al09",
+            "fixture:al:al08"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr24",
+          "options": [
+            "fixture:al:al24",
+            "fixture:al:al28",
+            "fixture:al:al21",
+            "fixture:al:al20"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr37",
+          "options": [
+            "fixture:al:al16",
+            "fixture:al:al02",
+            "fixture:al:al32",
+            "fixture:al:al07"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 89,
+      "song": [
+        {
+          "answer": "fixture:tr:tr35"
+        },
+        {
+          "answer": "fixture:tr:tr27"
+        },
+        {
+          "answer": "fixture:tr:tr04"
+        }
+      ]
+    },
+    "2027-01-05": {
+      "album": [
+        {
+          "answer": "fixture:tr:tr32",
+          "options": [
+            "fixture:al:al26",
+            "fixture:al:al10",
+            "fixture:al:al07",
+            "fixture:al:al05"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr30",
+          "options": [
+            "fixture:al:al24",
+            "fixture:al:al33",
+            "fixture:al:al27",
+            "fixture:al:al23"
+          ]
+        },
+        {
+          "answer": "fixture:tr:tr36",
+          "options": [
+            "fixture:al:al04",
+            "fixture:al:al29",
+            "fixture:al:al27",
+            "fixture:al:al30"
+          ]
+        }
+      ],
+      "catalogVersion": "2026-10-05.9836b431",
+      "number": 90,
+      "song": [
+        {
+          "answer": "fixture:tr:tr16"
+        },
+        {
+          "answer": "fixture:tr:tr34"
+        },
+        {
+          "answer": "fixture:tr:tr22"
+        }
+      ]
     }
   },
   "epoch": "2026-10-08",

@@ -4315,6 +4315,611 @@
           "b": "fixture:tr:tr34"
         }
       ]
+    },
+    "2026-12-29": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "min",
+      "family": "membros",
+      "mal": true,
+      "number": 83,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 90000
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 2300000
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 60000
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "diff": 120000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 60000
+          }
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "b",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 350000
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 1500000
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 31000
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "a",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "diff": 210000
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "a",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "diff": 580000
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "b",
+          "b": "fixture:tr:tr34",
+          "info": {
+            "diff": 260000
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "diff": 200000
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 520000
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "diff": 55000
+          }
+        },
+        {
+          "a": "fixture:tr:tr19",
+          "answer": "a",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 580000
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 90000
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "b",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "diff": 210000
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 2100000
+          }
+        },
+        {
+          "a": "fixture:tr:tr30",
+          "answer": "a",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "diff": 640000
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr25",
+          "info": {
+            "diff": 550000
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 140000
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "b",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 700000
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 90000
+          }
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "a",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "diff": 2300000
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 400000
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 200000
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 640000
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 640000
+          }
+        },
+        {
+          "a": "fixture:tr:tr39",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 170000
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "b",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 80000
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 270000
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "a",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 30000
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 110000
+          }
+        }
+      ]
+    },
+    "2026-12-30": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "min",
+      "family": "ano",
+      "mal": true,
+      "number": 84,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2026
+              },
+              {
+                "season": "spring",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr08",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2025
+              },
+              {
+                "season": "summer",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "spring",
+                "year": 2019
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "winter",
+                "year": 2023
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "spring",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2024
+              },
+              {
+                "season": "summer",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "fall",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2025
+              },
+              {
+                "season": "fall",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "b",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2026
+              },
+              {
+                "season": "summer",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "b",
+          "b": "fixture:tr:tr27",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "spring",
+                "year": 2019
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr37",
+          "answer": "a",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2024
+              },
+              {
+                "season": "winter",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr39",
+          "answer": "b",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2024
+              },
+              {
+                "season": "winter",
+                "year": 2023
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "b",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2023
+              },
+              {
+                "season": "fall",
+                "year": 2025
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "2026-12-31": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "nao",
+      "family": "fonte",
+      "mal": true,
+      "number": 85,
+      "param": "manga",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr05"
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr33"
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr32"
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "b",
+          "b": "fixture:tr:tr25"
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr16"
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr36"
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr09"
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr19"
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr31"
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "a",
+          "b": "fixture:tr:tr41"
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr37"
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "b",
+          "b": "fixture:tr:tr40"
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "b",
+          "b": "fixture:tr:tr07"
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "a",
+          "b": "fixture:tr:tr24"
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "a",
+          "b": "fixture:tr:tr27"
+        }
+      ]
     }
   },
   "epoch": "2026-10-08",
