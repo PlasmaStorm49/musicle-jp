@@ -6229,6 +6229,19 @@
       "type": "ep"
     },
     {
+      "artistDisplay": "ダイスケ",
+      "artistIds": [
+        "apple:ar:318681400"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/55/2b/a2/552ba2ae-4ba9-b18d-555d-dd18ae40871b/4988010036348.jpg/300x300bb.jpg",
+      "id": "apple:al:1536263668",
+      "latinSource": null,
+      "releaseDate": "2011-03-02",
+      "title": "いつだって。 - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
       "artistDisplay": "School Food Punishment",
       "artistIds": [
         "apple:ar:250129599"
@@ -8490,6 +8503,19 @@
       "title": "SHIVER - Single",
       "titleLatin": null,
       "type": "single"
+    },
+    {
+      "artistDisplay": "Rie fu",
+      "artistIds": [
+        "apple:ar:410204901"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/f6/52/c3f65290-e7cd-888b-44dc-14a2cff50600/jacket_SRCL07552B00Z_550.jpg/300x300bb.jpg",
+      "id": "apple:al:1537428558",
+      "latinSource": null,
+      "releaseDate": "2011-02-16",
+      "title": "For You - EP",
+      "titleLatin": null,
+      "type": "ep"
     },
     {
       "artistDisplay": "UVERworld",
@@ -11405,6 +11431,19 @@
       "latinSource": null,
       "releaseDate": "2021-10-08",
       "title": "シンデレラ - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
+      "artistDisplay": "GARNiDELiA",
+      "artistIds": [
+        "apple:ar:449080818"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/ea/a5/7beaa575-c08a-8dbd-b3f4-c57364fec759/PCSP_03746_A.jpg/300x300bb.jpg",
+      "id": "apple:al:1587301584",
+      "latinSource": null,
+      "releaseDate": "2021-10-09",
+      "title": "オトメの心得 - Single",
       "titleLatin": null,
       "type": "single"
     },
@@ -15861,6 +15900,19 @@
       "type": "single"
     },
     {
+      "artistDisplay": "20th Century",
+      "artistIds": [
+        "apple:ar:1624802454"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/b0/84/4db08437-0294-5354-1f4d-bf28f54ef7d3/ANTCD-A0000015425.jpg/300x300bb.jpg",
+      "id": "apple:al:1786918492",
+      "latinSource": null,
+      "releaseDate": "2005-10-12",
+      "title": "トニ選曲集",
+      "titleLatin": null,
+      "type": "album"
+    },
+    {
       "artistDisplay": "幾田りら",
       "artistIds": [
         "apple:ar:1489581870"
@@ -17060,6 +17112,19 @@
       "type": "single"
     },
     {
+      "artistDisplay": "Furui Riho",
+      "artistIds": [
+        "apple:ar:1466177133"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/86/e7/8586e740-4fdd-4416-8291-e1ef2bd7e4df/PCSP_06591_A.jpg/300x300bb.jpg",
+      "id": "apple:al:1820346749",
+      "latinSource": null,
+      "releaseDate": "2025-07-07",
+      "title": "Hello - EP",
+      "titleLatin": null,
+      "type": "ep"
+    },
+    {
       "artistDisplay": "はしメロ",
       "artistIds": [
         "apple:ar:1512940685"
@@ -17082,6 +17147,19 @@
       "latinSource": null,
       "releaseDate": "2025-07-04",
       "title": "Kawaii Kaiwai - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
+      "artistDisplay": "TOMOO",
+      "artistIds": [
+        "apple:ar:1317217947"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/ee/30/fdee30b7-2f91-6e46-2e67-929ed5152c3c/PCSP_06607_A.jpg/300x300bb.jpg",
+      "id": "apple:al:1821610286",
+      "latinSource": null,
+      "releaseDate": "2025-07-02",
+      "title": "LUCKY - Single",
       "titleLatin": null,
       "type": "single"
     },
@@ -17633,6 +17711,19 @@
       "type": "single"
     },
     {
+      "artistDisplay": "Coming Century",
+      "artistIds": [
+        "apple:ar:554586086"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/56/ad/5056ad78-2495-ac2d-f734-e16042ce67f6/ANTCD-A0000018292.jpg/300x300bb.jpg",
+      "id": "apple:al:1848136943",
+      "latinSource": null,
+      "releaseDate": "2005-06-22",
+      "title": "UTAO-UTAO - EP",
+      "titleLatin": null,
+      "type": "ep"
+    },
+    {
       "artistDisplay": "V6",
       "artistIds": [
         "apple:ar:1846534400"
@@ -17670,6 +17761,19 @@
       "title": "Still Life (Talking)",
       "titleLatin": null,
       "type": "album"
+    },
+    {
+      "artistDisplay": "TRAX",
+      "artistIds": [
+        "apple:ar:357465061"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/6e/3f/3c/mzi.tazgjcgh.jpg/300x300bb.jpg",
+      "id": "apple:al:185400061",
+      "latinSource": null,
+      "releaseDate": "2006-09-06",
+      "title": "Blaze Away - EP",
+      "titleLatin": null,
+      "type": "ep"
     },
     {
       "artistDisplay": "StylipS",
@@ -18337,6 +18441,19 @@
       "type": "album"
     },
     {
+      "artistDisplay": "BACK-ON",
+      "artistIds": [
+        "apple:ar:80865036"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/e5/4a/5c/mzi.zkfwosrg.jpg/300x300bb.jpg",
+      "id": "apple:al:256428009",
+      "latinSource": null,
+      "releaseDate": "2007-06-06",
+      "title": "BLAZE LINE / a day dreaming... - EP",
+      "titleLatin": null,
+      "type": "ep"
+    },
+    {
       "artistDisplay": "LM.C",
       "artistIds": [
         "apple:ar:258426684"
@@ -18374,6 +18491,19 @@
       "title": "「三横一村」",
       "titleLatin": null,
       "type": "album"
+    },
+    {
+      "artistDisplay": "BACK-ON",
+      "artistIds": [
+        "apple:ar:80865036"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/dd/a2/bb/mzi.wsyxhcbw.jpg/300x300bb.jpg",
+      "id": "apple:al:263675482",
+      "latinSource": null,
+      "releaseDate": "2007-09-19",
+      "title": "flower - EP",
+      "titleLatin": null,
+      "type": "ep"
     },
     {
       "artistDisplay": "CHERRYBLOSSOM",
@@ -19494,6 +19624,19 @@
       "title": "ずるいよ…/I Wish(通常盤) - EP",
       "titleLatin": null,
       "type": "ep"
+    },
+    {
+      "artistDisplay": "ペレス・プラード",
+      "artistIds": [
+        "apple:ar:118345717"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/6d/4c/07/mzi.zrvhwgvp.jpg/300x300bb.jpg",
+      "id": "apple:al:495901569",
+      "latinSource": null,
+      "releaseDate": "1992-01-01",
+      "title": "The Unforgettable Perez Prado, Pt. 1",
+      "titleLatin": null,
+      "type": "album"
     },
     {
       "artistDisplay": "99RadioService",
@@ -21935,6 +22078,12 @@
       "nameLatin": null
     },
     {
+      "id": "apple:ar:118345717",
+      "latinSource": "provider",
+      "name": "ペレス・プラード",
+      "nameLatin": "Dámaso Pérez Prado"
+    },
+    {
       "id": "apple:ar:1185371943",
       "latinSource": null,
       "name": "Omoinotake",
@@ -22106,6 +22255,12 @@
       "id": "apple:ar:1314784980",
       "latinSource": null,
       "name": "EMPiRE",
+      "nameLatin": null
+    },
+    {
+      "id": "apple:ar:1317217947",
+      "latinSource": null,
+      "name": "TOMOO",
       "nameLatin": null
     },
     {
@@ -22436,6 +22591,12 @@
       "id": "apple:ar:1464116465",
       "latinSource": null,
       "name": "Study",
+      "nameLatin": null
+    },
+    {
+      "id": "apple:ar:1466177133",
+      "latinSource": null,
+      "name": "Furui Riho",
       "nameLatin": null
     },
     {
@@ -22898,6 +23059,12 @@
       "id": "apple:ar:1620384378",
       "latinSource": null,
       "name": "MIMiNARI",
+      "nameLatin": null
+    },
+    {
+      "id": "apple:ar:1624802454",
+      "latinSource": null,
+      "name": "20th Century",
       "nameLatin": null
     },
     {
@@ -24329,6 +24496,12 @@
       "nameLatin": "Shinsei Kamattechan"
     },
     {
+      "id": "apple:ar:357465061",
+      "latinSource": null,
+      "name": "TRAX",
+      "nameLatin": null
+    },
+    {
       "id": "apple:ar:363343180",
       "latinSource": "provider",
       "name": "永井聖一",
@@ -25166,6 +25339,12 @@
       "id": "apple:ar:554553208",
       "latinSource": null,
       "name": "SunSet Swish",
+      "nameLatin": null
+    },
+    {
+      "id": "apple:ar:554586086",
+      "latinSource": null,
+      "name": "Coming Century",
       "nameLatin": null
     },
     {
@@ -26543,7 +26722,7 @@
       "nameLatin": null
     }
   ],
-  "catalogVersion": "2026-11-30.0639bdee",
+  "catalogVersion": "2026-12-21.99627ed5",
   "franchises": [
     {
       "id": "anime:fr:100_man_no_inochi_no_ue_ni_ore_wa_tatteiru",
@@ -27400,6 +27579,13 @@
       ]
     },
     {
+      "id": "anime:fr:city_the_animation",
+      "name": "City The Animation",
+      "search": [
+        "cichtheanimachion"
+      ]
+    },
+    {
       "id": "anime:fr:clannad",
       "name": "Clannad",
       "search": [
@@ -27942,6 +28128,13 @@
         "shinevangelionmovie",
         "shinseikievangelion",
         "しんえゔぁんげりおん劇場版"
+      ]
+    },
+    {
+      "id": "anime:fr:eyeshield_21",
+      "name": "Eyeshield 21",
+      "search": [
+        "eyeshield21"
       ]
     },
     {
@@ -28765,6 +28958,15 @@
         "horimiyapiece",
         "horimiyathemisshingpieces",
         "ほりみやpiece"
+      ]
+    },
+    {
+      "id": "anime:fr:hourou_musuko",
+      "name": "Hourou Musuko",
+      "search": [
+        "horomusuko",
+        "wanderingson",
+        "放浪息子"
       ]
     },
     {
@@ -31840,6 +32042,15 @@
       ]
     },
     {
+      "id": "anime:fr:taishou_otome_otogibanashi",
+      "name": "Taishou Otome Otogibanashi",
+      "search": [
+        "taishotomefairytale",
+        "taishotomeotogibanashi",
+        "大正おとめ御伽話"
+      ]
+    },
+    {
       "id": "anime:fr:takopii_no_genzai",
       "name": "Takopii no Genzai",
       "search": [
@@ -32725,7 +32936,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-30T22:32:12Z",
+  "generatedAt": "2026-12-21T18:55:50Z",
   "provider": "apple",
   "schemaVersion": 1,
   "snapshots": [
@@ -32772,6 +32983,10 @@
     {
       "fetchedAt": "2026-11-30T22:32:12Z",
       "id": "2026-11-30T223212Z"
+    },
+    {
+      "fetchedAt": "2026-12-21T18:55:50Z",
+      "id": "2026-12-21T185550Z"
     }
   ],
   "storefront": "jp",
@@ -63002,6 +63217,62 @@
       "titleLatin": "Shunkan Sentimental"
     },
     {
+      "albumId": "apple:al:1536263668",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:hourou_musuko"
+        ],
+        "themes": [
+          {
+            "anime": "Hourou Musuko",
+            "cover": {
+              "large": "anime/large-cover/g6dC2RxsNM5IWcpcVBXMcDMe06KKC3U8kclKkKZO.png",
+              "small": "anime/small-cover/qq0XRZwUt611klqjDler6chbizHQHIrBc5h18LyB.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "ダイスケ",
+      "artistIds": [
+        "apple:ar:318681400"
+      ],
+      "durationMs": 297907,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1536263669",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/24/0a/91/240a9196-e0d2-693e-0d2a-211727653c81/mzaf_11350806524238755264.plus.aac.p.m4a"
+      },
+      "releaseDate": "2011-03-02",
+      "search": {
+        "artist": [
+          "daisuke",
+          "だいすけ"
+        ],
+        "title": [
+          "itsudatte",
+          "いつだって"
+        ]
+      },
+      "songKey": "いつだって|apple:ar:318681400",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%A0%E3%81%A3%E3%81%A6/1536263668?i=1536263669",
+      "title": "いつだって。",
+      "titleLatin": "Itsudatte"
+    },
+    {
       "albumId": "apple:al:1536264076",
       "anime": {
         "franchiseIds": [
@@ -73158,6 +73429,60 @@
       "songKey": "shiver|apple:ar:308794328",
       "storeUrl": "https://music.apple.com/jp/album/shiver/1537420176?i=1537420177",
       "title": "SHIVER",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1537428558",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:hourou_musuko"
+        ],
+        "themes": [
+          {
+            "anime": "Hourou Musuko",
+            "cover": {
+              "large": "anime/large-cover/g6dC2RxsNM5IWcpcVBXMcDMe06KKC3U8kclKkKZO.png",
+              "small": "anime/small-cover/qq0XRZwUt611klqjDler6chbizHQHIrBc5h18LyB.avif"
+            },
+            "sequence": null,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "Rie fu",
+      "artistIds": [
+        "apple:ar:410204901"
+      ],
+      "durationMs": 243960,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1537428561",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/fb/cf/04fbcfa2-8450-42eb-39b5-0bd88f3419c5/mzaf_2157493470655276717.plus.aac.p.m4a"
+      },
+      "releaseDate": "2011-02-16",
+      "search": {
+        "artist": [
+          "riefu"
+        ],
+        "title": [
+          "foryo"
+        ]
+      },
+      "songKey": "foryou|apple:ar:410204901",
+      "storeUrl": "https://music.apple.com/jp/album/for-you/1537428558?i=1537428561",
+      "title": "For You",
       "titleLatin": null
     },
     {
@@ -87536,6 +87861,61 @@
       "storeUrl": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%83%87%E3%83%AC%E3%83%A9/1587259900?i=1587259902",
       "title": "シンデレラ",
       "titleLatin": "Cinderella"
+    },
+    {
+      "albumId": "apple:al:1587301584",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:taishou_otome_otogibanashi"
+        ],
+        "themes": [
+          {
+            "anime": "Taishou Otome Otogibanashi",
+            "cover": {
+              "large": "anime/large-cover/CjWaPHeUX2Y6Q0tWrB7c6krnHuh4zAixPW2ZXIZy.jpg",
+              "small": "anime/small-cover/VSgXzNmtvVPxLQtoF29fd2q0gkqlFOda2cbUtwpC.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "GARNiDELiA",
+      "artistIds": [
+        "apple:ar:449080818"
+      ],
+      "durationMs": 188880,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1587301585",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/fd/e0/c8fde0fd-e927-bc51-fbea-fff141d9967d/mzaf_3431686654852333450.plus.aac.p.m4a"
+      },
+      "releaseDate": "2021-10-09",
+      "search": {
+        "artist": [
+          "garnidelia"
+        ],
+        "title": [
+          "otomenokokoroe",
+          "おとめの心得"
+        ]
+      },
+      "songKey": "おとめの心得|apple:ar:449080818",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%88%E3%83%A1%E3%81%AE%E5%BF%83%E5%BE%97/1587301584?i=1587301585",
+      "title": "オトメの心得",
+      "titleLatin": "Otome no Kokoroe"
     },
     {
       "albumId": "apple:al:1588017680",
@@ -108001,6 +108381,60 @@
       "titleLatin": "Hashire Sakamoto"
     },
     {
+      "albumId": "apple:al:1786918492",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:eyeshield_21"
+        ],
+        "themes": [
+          {
+            "anime": "Eyeshield 21",
+            "cover": {
+              "large": "anime/large-cover/UhjhmmBv3xWzzssZ8LbVefckisyRoHlxgmbEUEX0.jpg",
+              "small": "anime/small-cover/uzuTmJIEX9a8HVUdwGtkYKbFwDDiRpjVQUbrtae5.avif"
+            },
+            "sequence": 2,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "20th Century",
+      "artistIds": [
+        "apple:ar:1624802454"
+      ],
+      "durationMs": 280760,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1786918513",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/43/db/4343db02-501f-0244-e33d-18c5a125d00f/mzaf_3532760735770899567.plus.aac.p.m4a"
+      },
+      "releaseDate": "2005-10-12",
+      "search": {
+        "artist": [
+          "20thcentsury"
+        ],
+        "title": [
+          "inocence"
+        ]
+      },
+      "songKey": "innocence|apple:ar:1624802454",
+      "storeUrl": "https://music.apple.com/jp/album/innocence/1786918492?i=1786918513",
+      "title": "INNOCENCE",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1786972161",
       "anime": {
         "franchiseIds": [
@@ -114523,6 +114957,60 @@
       "titleLatin": "Tsuki to Watashi no Kakurenbo"
     },
     {
+      "albumId": "apple:al:1820346749",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:city_the_animation"
+        ],
+        "themes": [
+          {
+            "anime": "City The Animation",
+            "cover": {
+              "large": "anime/large-cover/3uUN1ibdHoKxPfdjhckg00fKo0GMHuejHX86BGwt.jpg",
+              "small": "anime/small-cover/k5mwr27Qpps1zjI4Ikp5ZsbwvYaMhbs9Fj1xcrN5.avif"
+            },
+            "sequence": null,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "Furui Riho",
+      "artistIds": [
+        "apple:ar:1466177133"
+      ],
+      "durationMs": 232096,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1820346750",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/f6/27/19f627e5-c096-c025-fbeb-3490c00d2036/mzaf_15622672743315014990.plus.aac.p.m4a"
+      },
+      "releaseDate": "2025-07-07",
+      "search": {
+        "artist": [
+          "furuiriho"
+        ],
+        "title": [
+          "hello"
+        ]
+      },
+      "songKey": "hello|apple:ar:1466177133",
+      "storeUrl": "https://music.apple.com/jp/album/hello/1820346749?i=1820346750",
+      "title": "Hello",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1820406072",
       "anime": {
         "franchiseIds": [
@@ -114630,6 +115118,60 @@
       "songKey": "kawaiikaiwai|apple:ar:1818268490",
       "storeUrl": "https://music.apple.com/jp/album/kawaii-kaiwai/1820843495?i=1820844012",
       "title": "Kawaii Kaiwai",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1821610286",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:city_the_animation"
+        ],
+        "themes": [
+          {
+            "anime": "City The Animation",
+            "cover": {
+              "large": "anime/large-cover/3uUN1ibdHoKxPfdjhckg00fKo0GMHuejHX86BGwt.jpg",
+              "small": "anime/small-cover/k5mwr27Qpps1zjI4Ikp5ZsbwvYaMhbs9Fj1xcrN5.avif"
+            },
+            "sequence": 1,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "TOMOO",
+      "artistIds": [
+        "apple:ar:1317217947"
+      ],
+      "durationMs": 209515,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1821610288",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/96/f7/bd96f7dd-933a-0a71-8eb0-1a9388d733e0/mzaf_13963212753408524137.plus.aac.p.m4a"
+      },
+      "releaseDate": "2025-07-02",
+      "search": {
+        "artist": [
+          "tomo"
+        ],
+        "title": [
+          "lucky"
+        ]
+      },
+      "songKey": "lucky|apple:ar:1317217947",
+      "storeUrl": "https://music.apple.com/jp/album/lucky/1821610286?i=1821610288",
+      "title": "LUCKY",
       "titleLatin": null
     },
     {
@@ -117064,6 +117606,60 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:1848136943",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:eyeshield_21"
+        ],
+        "themes": [
+          {
+            "anime": "Eyeshield 21",
+            "cover": {
+              "large": "anime/large-cover/UhjhmmBv3xWzzssZ8LbVefckisyRoHlxgmbEUEX0.jpg",
+              "small": "anime/small-cover/uzuTmJIEX9a8HVUdwGtkYKbFwDDiRpjVQUbrtae5.avif"
+            },
+            "sequence": 1,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "Coming Century",
+      "artistIds": [
+        "apple:ar:554586086"
+      ],
+      "durationMs": 256867,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1848136946",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/68/78/4168784e-12ec-3a5b-4a64-0c59475a16cb/mzaf_3712449653924648915.plus.aac.p.m4a"
+      },
+      "releaseDate": "2005-06-22",
+      "search": {
+        "artist": [
+          "comingcentsury"
+        ],
+        "title": [
+          "breakthrogh"
+        ]
+      },
+      "songKey": "breakthrough|apple:ar:554586086",
+      "storeUrl": "https://music.apple.com/jp/album/breakthrough/1848136943?i=1848136946",
+      "title": "BREAKTHROUGH",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1848248143",
       "anime": {
         "franchiseIds": [
@@ -117224,6 +117820,60 @@
       "songKey": "lasttrainhome|apple:ar:115059",
       "storeUrl": "https://music.apple.com/jp/album/last-train-home/1849573932?i=1849573939",
       "title": "Last Train Home",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:185400061",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:eyeshield_21"
+        ],
+        "themes": [
+          {
+            "anime": "Eyeshield 21",
+            "cover": {
+              "large": "anime/large-cover/UhjhmmBv3xWzzssZ8LbVefckisyRoHlxgmbEUEX0.jpg",
+              "small": "anime/small-cover/uzuTmJIEX9a8HVUdwGtkYKbFwDDiRpjVQUbrtae5.avif"
+            },
+            "sequence": 2,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "TRAX",
+      "artistIds": [
+        "apple:ar:357465061"
+      ],
+      "durationMs": 228360,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:185400090",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/99/d8/c1/99d8c1b8-8b10-f69a-98f0-573dc81ae05a/mzaf_8020104433285441885.plus.aac.p.m4a"
+      },
+      "releaseDate": "2006-09-06",
+      "search": {
+        "artist": [
+          "trax"
+        ],
+        "title": [
+          "blazeaway"
+        ]
+      },
+      "songKey": "blazeaway|apple:ar:357465061",
+      "storeUrl": "https://music.apple.com/jp/album/blaze-away/185400061?i=185400090",
+      "title": "Blaze Away",
       "titleLatin": null
     },
     {
@@ -120303,6 +120953,114 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:256428009",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:eyeshield_21"
+        ],
+        "themes": [
+          {
+            "anime": "Eyeshield 21",
+            "cover": {
+              "large": "anime/large-cover/UhjhmmBv3xWzzssZ8LbVefckisyRoHlxgmbEUEX0.jpg",
+              "small": "anime/small-cover/uzuTmJIEX9a8HVUdwGtkYKbFwDDiRpjVQUbrtae5.avif"
+            },
+            "sequence": 4,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "BACK-ON",
+      "artistIds": [
+        "apple:ar:80865036"
+      ],
+      "durationMs": 246587,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:256428014",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/06/19/d20619b3-2b4f-6177-e008-44b4caabd89e/mzaf_4710574778687934847.plus.aac.p.m4a"
+      },
+      "releaseDate": "2007-06-06",
+      "search": {
+        "artist": [
+          "backon"
+        ],
+        "title": [
+          "blazeline"
+        ]
+      },
+      "songKey": "blazeline|apple:ar:80865036",
+      "storeUrl": "https://music.apple.com/jp/album/blaze-line/256428009?i=256428014",
+      "title": "BLAZE LINE",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:256428009",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:eyeshield_21"
+        ],
+        "themes": [
+          {
+            "anime": "Eyeshield 21",
+            "cover": {
+              "large": "anime/large-cover/UhjhmmBv3xWzzssZ8LbVefckisyRoHlxgmbEUEX0.jpg",
+              "small": "anime/small-cover/uzuTmJIEX9a8HVUdwGtkYKbFwDDiRpjVQUbrtae5.avif"
+            },
+            "sequence": 5,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "BACK-ON",
+      "artistIds": [
+        "apple:ar:80865036"
+      ],
+      "durationMs": 233800,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:256428104",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/d8/f5/b4d8f5ba-0f7e-b080-f4c5-1e39ad1763d3/mzaf_9166003692378026711.plus.aac.p.m4a"
+      },
+      "releaseDate": "2007-06-06",
+      "search": {
+        "artist": [
+          "backon"
+        ],
+        "title": [
+          "adaydreaming"
+        ]
+      },
+      "songKey": "adaydreaming|apple:ar:80865036",
+      "storeUrl": "https://music.apple.com/jp/album/a-day-dreaming/256428009?i=256428104",
+      "title": "a day dreaming...",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:258429911",
       "anime": {
         "franchiseIds": [
@@ -120462,6 +121220,60 @@
       "songKey": "brandnewworld|apple:ar:96922416",
       "storeUrl": "https://music.apple.com/jp/album/brand-new-world/263226738?i=263227838",
       "title": "BRAND NEW WORLD",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:263675482",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:eyeshield_21"
+        ],
+        "themes": [
+          {
+            "anime": "Eyeshield 21",
+            "cover": {
+              "large": "anime/large-cover/UhjhmmBv3xWzzssZ8LbVefckisyRoHlxgmbEUEX0.jpg",
+              "small": "anime/small-cover/uzuTmJIEX9a8HVUdwGtkYKbFwDDiRpjVQUbrtae5.avif"
+            },
+            "sequence": 6,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "BACK-ON",
+      "artistIds": [
+        "apple:ar:80865036"
+      ],
+      "durationMs": 228500,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:263675510",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/cb/eb/83cbeb70-ba3a-9dd9-fd05-d85732bca5a0/mzaf_14636599917699467362.plus.aac.p.m4a"
+      },
+      "releaseDate": "2007-09-19",
+      "search": {
+        "artist": [
+          "backon"
+        ],
+        "title": [
+          "flower"
+        ]
+      },
+      "songKey": "flower|apple:ar:80865036",
+      "storeUrl": "https://music.apple.com/jp/album/flower/263675482?i=263675510",
+      "title": "flower",
       "titleLatin": null
     },
     {
@@ -126599,6 +127411,61 @@
       "songKey": "iwish|apple:ar:447563023",
       "storeUrl": "https://music.apple.com/jp/album/i-wish/491251780?i=491251782",
       "title": "I Wish",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:495901569",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:city_the_animation"
+        ],
+        "themes": [
+          {
+            "anime": "City The Animation",
+            "cover": {
+              "large": "anime/large-cover/3uUN1ibdHoKxPfdjhckg00fKo0GMHuejHX86BGwt.jpg",
+              "small": "anime/small-cover/k5mwr27Qpps1zjI4Ikp5ZsbwvYaMhbs9Fj1xcrN5.avif"
+            },
+            "sequence": 3,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "ペレス・プラード",
+      "artistIds": [
+        "apple:ar:118345717"
+      ],
+      "durationMs": 168613,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:495901572",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/c3/e5/ef/c3e5ef48-6980-b189-7f21-fcd54ed8680b/mzaf_3222128923467636521.plus.aac.p.m4a"
+      },
+      "releaseDate": "1992-01-01",
+      "search": {
+        "artist": [
+          "damasoperezprado",
+          "ぺれすぷらーど"
+        ],
+        "title": [
+          "manbono5"
+        ]
+      },
+      "songKey": "mambono5|apple:ar:118345717",
+      "storeUrl": "https://music.apple.com/jp/album/mambo-no-5/495901569?i=495901572",
+      "title": "Mambo No. 5",
       "titleLatin": null
     },
     {

@@ -1,0 +1,3024 @@
+{
+  "days": {
+    "2027-01-01": {
+      "artists": [
+        "fixture:ar:ar02",
+        "fixture:ar:ar07"
+      ],
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "nao",
+      "family": "artistas",
+      "group": "yokaze-aoi",
+      "mal": true,
+      "number": 86,
+      "param": "Yokaze Theater",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "b",
+          "b": "fixture:tr:tr15"
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "a",
+          "b": "fixture:tr:tr38"
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "a",
+          "b": "fixture:tr:tr23"
+        }
+      ]
+    },
+    "2027-01-02": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "nota",
+      "mal": true,
+      "number": 87,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 0.49
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "diff": 0.54
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "diff": 0.52
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 0.66
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "diff": 0.49
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 0.95
+          }
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "a",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 0.91
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 0.3
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 0.62
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr25",
+          "info": {
+            "diff": 1.24
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "diff": 0.91
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "diff": 0.37
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 0.35
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "b",
+          "b": "fixture:tr:tr27",
+          "info": {
+            "diff": 0.66
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr08",
+          "info": {
+            "diff": 0.28
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "a",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 0.91
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "b",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 0.38
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "diff": 0.49
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "diff": 0.3
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "diff": 0.17
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 1.32
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr19",
+          "info": {
+            "diff": 0.95
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "diff": 1.73
+          }
+        },
+        {
+          "a": "fixture:tr:tr39",
+          "answer": "a",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 0.35
+          }
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 0.77
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 0.8
+          }
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr30",
+          "info": {
+            "diff": 0.54
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 1.1
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 1.32
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr31",
+          "info": {
+            "diff": 0.77
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 0.7
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 0.24
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "a",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 1.29
+          }
+        }
+      ]
+    },
+    "2027-01-03": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "playlists",
+      "mal": true,
+      "number": 88,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr40",
+          "info": {
+            "playlists": [
+              18,
+              7
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "b",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "playlists": [
+              120,
+              355
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr08",
+          "info": {
+            "playlists": [
+              41,
+              15
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "playlists": [
+              150,
+              190
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "playlists": [
+              405,
+              820
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "playlists": [
+              31,
+              230
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "playlists": [
+              72,
+              55
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "playlists": [
+              268,
+              165
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr19",
+          "info": {
+            "playlists": [
+              60,
+              3
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "a",
+          "b": "fixture:tr:tr26",
+          "info": {
+            "playlists": [
+              8,
+              3
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr30",
+          "answer": "b",
+          "b": "fixture:tr:tr25",
+          "info": {
+            "playlists": [
+              2,
+              12
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "playlists": [
+              820,
+              97
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "b",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "playlists": [
+              6,
+              14
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "b",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "playlists": [
+              4,
+              22
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "a",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "playlists": [
+              88,
+              47
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "a",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "playlists": [
+              64,
+              35
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "b",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "playlists": [
+              5,
+              28
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "playlists": [
+              310,
+              820
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-04": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "nao",
+      "family": "rotulo",
+      "mal": true,
+      "number": 89,
+      "param": "Fantasy",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr33"
+        },
+        {
+          "a": "fixture:tr:tr19",
+          "answer": "b",
+          "b": "fixture:tr:tr09"
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr36"
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr41"
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "b",
+          "b": "fixture:tr:tr10"
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr23"
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr20"
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr21"
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "b",
+          "b": "fixture:tr:tr01"
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "a",
+          "b": "fixture:tr:tr27"
+        }
+      ]
+    },
+    "2027-01-05": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "tem",
+      "family": "tema",
+      "mal": true,
+      "number": 90,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "themes": [
+              "OP2",
+              "ED1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr37",
+          "answer": "b",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr30",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "themes": [
+              "ED2",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr08",
+          "info": {
+            "themes": [
+              "OP1",
+              "ED1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "themes": [
+              "ED1",
+              "OP1"
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-06": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "min",
+      "family": "ano",
+      "mal": true,
+      "number": 91,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2024
+              },
+              {
+                "season": "summer",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2026
+              },
+              {
+                "season": "summer",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "spring",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2019
+              },
+              {
+                "season": "summer",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2025
+              },
+              {
+                "season": "winter",
+                "year": 2023
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2024
+              },
+              {
+                "season": "fall",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "a",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "winter",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "a",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "winter",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "a",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2023
+              },
+              {
+                "season": "fall",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "a",
+          "b": "fixture:tr:tr34",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2021
+              },
+              {
+                "season": "spring",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "b",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "b",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "summer",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "a",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2019
+              },
+              {
+                "season": "summer",
+                "year": 2026
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-07": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "nao",
+      "family": "estudio",
+      "mal": true,
+      "number": 92,
+      "param": "Kumo Animation",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "b",
+          "b": "fixture:tr:tr10"
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr16"
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr05"
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr38"
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr21"
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr18"
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr08"
+        },
+        {
+          "a": "fixture:tr:tr37",
+          "answer": "b",
+          "b": "fixture:tr:tr36"
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr40"
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "b",
+          "b": "fixture:tr:tr42"
+        }
+      ]
+    },
+    "2027-01-08": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "membros",
+      "mal": true,
+      "number": 93,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 520000
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 850000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 240000
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 520000
+          }
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 110000
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "diff": 370000
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 1700000
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "diff": 230000
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 290000
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "b",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "diff": 490000
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "a",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "diff": 1900000
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "diff": 2300000
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 820000
+          }
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 120000
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "a",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 580000
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 520000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr30",
+          "info": {
+            "diff": 240000
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 430000
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "b",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "diff": 2100000
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 320000
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 86000
+          }
+        },
+        {
+          "a": "fixture:tr:tr39",
+          "answer": "b",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "diff": 520000
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 180000
+          }
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 56000
+          }
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "a",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 370000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 60000
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "a",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 640000
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 620000
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr19",
+          "info": {
+            "diff": 2100000
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "diff": 50000
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 530000
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "diff": 350000
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 310000
+          }
+        }
+      ]
+    },
+    "2027-01-09": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "tem",
+      "family": "fonte",
+      "mal": true,
+      "number": 94,
+      "param": "original",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr17"
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr38"
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr10"
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr33"
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr30"
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr39"
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr35"
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "a",
+          "b": "fixture:tr:tr36"
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "a",
+          "b": "fixture:tr:tr20"
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "a",
+          "b": "fixture:tr:tr23"
+        }
+      ]
+    },
+    "2027-01-10": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "min",
+      "family": "nota",
+      "mal": true,
+      "number": 95,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 0.39
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 1.08
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 0.11
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 1.29
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 1.24
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr41",
+          "info": {
+            "diff": 1.86
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "diff": 0.7
+          }
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 1.15
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "diff": 0.24
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr30",
+          "info": {
+            "diff": 1.73
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr32",
+          "info": {
+            "diff": 0.14
+          }
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 0.53
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 0.41
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "diff": 0.17
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 1.08
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "b",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 0.24
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr08",
+          "info": {
+            "diff": 0.15
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "b",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "diff": 0.37
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "b",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 0.53
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "diff": 1.08
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 0.31
+          }
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 0.49
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 0.38
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "diff": 0.28
+          }
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "b",
+          "b": "fixture:tr:tr19",
+          "info": {
+            "diff": 1.62
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 0.28
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "a",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 0.24
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "b",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 0.59
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "a",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 0.17
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "a",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "diff": 0.38
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 0.53
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "diff": 0.33
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 0.3
+          }
+        }
+      ]
+    },
+    "2027-01-11": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "tem",
+      "family": "rotulo",
+      "mal": true,
+      "number": 96,
+      "param": "Comedy",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr42"
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr17"
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr40"
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr10"
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr06"
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "a",
+          "b": "fixture:tr:tr05"
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr19"
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "a",
+          "b": "fixture:tr:tr21"
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "a",
+          "b": "fixture:tr:tr33"
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr15"
+        }
+      ]
+    },
+    "2027-01-12": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "ano",
+      "mal": true,
+      "number": 97,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2024
+              },
+              {
+                "season": "fall",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "a",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr10",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "spring",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2023
+              },
+              {
+                "season": "fall",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2024
+              },
+              {
+                "season": "summer",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr40",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "winter",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2025
+              },
+              {
+                "season": "spring",
+                "year": 2019
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "b",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "fall",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "a",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "a",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr37",
+          "answer": "a",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2024
+              },
+              {
+                "season": "winter",
+                "year": 2023
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "b",
+          "b": "fixture:tr:tr32",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "spring",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "a",
+          "b": "fixture:tr:tr34",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "spring",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr27",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "spring",
+                "year": 2019
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-13": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "nao",
+      "family": "ano_x",
+      "mal": true,
+      "number": 98,
+      "param": 2026,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "years": [
+              2023,
+              2026
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "a",
+          "b": "fixture:tr:tr40",
+          "info": {
+            "years": [
+              2025,
+              2026
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "years": [
+              2026,
+              2025
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "years": [
+              2026,
+              2025
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr41",
+          "info": {
+            "years": [
+              2021,
+              2026
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "years": [
+              2024,
+              2026
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "b",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "years": [
+              2026,
+              2024
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "a",
+          "b": "fixture:tr:tr32",
+          "info": {
+            "years": [
+              2024,
+              2026
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-14": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "amq",
+      "mal": true,
+      "number": 99,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "a",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "rates": [
+              85.7,
+              33.7
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "rates": [
+              48.6,
+              77.1
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr31",
+          "info": {
+            "rates": [
+              50.8,
+              24.8
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "rates": [
+              44.9,
+              68.4
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "rates": [
+              81.2,
+              79.8
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "rates": [
+              88.9,
+              59.9
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "rates": [
+              26.3,
+              55.0
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr39",
+          "answer": "b",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "rates": [
+              40.2,
+              71.3
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr30",
+          "info": {
+            "rates": [
+              74.6,
+              12.6
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "a",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "rates": [
+              94.2,
+              38.8
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "a",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "rates": [
+              43.3,
+              18.0
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "b",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "rates": [
+              52.7,
+              68.4
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "b",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "rates": [
+              31.9,
+              46.5
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "b",
+          "b": "fixture:tr:tr34",
+          "info": {
+            "rates": [
+              37.4,
+              63.8
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr19",
+          "answer": "b",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "rates": [
+              10.5,
+              21.1
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "b",
+          "b": "fixture:tr:tr27",
+          "info": {
+            "rates": [
+              57.3,
+              83.5
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "b",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "rates": [
+              27.6,
+              61.4
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "a",
+          "b": "fixture:tr:tr26",
+          "info": {
+            "rates": [
+              79.8,
+              15.3
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-15": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "min",
+      "family": "membros",
+      "mal": true,
+      "number": 100,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "a",
+          "b": "fixture:tr:tr05",
+          "info": {
+            "diff": 140000
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 550000
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "diff": 640000
+          }
+        },
+        {
+          "a": "fixture:tr:tr06",
+          "answer": "b",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 170000
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "a",
+          "b": "fixture:tr:tr23",
+          "info": {
+            "diff": 400000
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "a",
+          "b": "fixture:tr:tr33",
+          "info": {
+            "diff": 460000
+          }
+        },
+        {
+          "a": "fixture:tr:tr21",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "diff": 2300000
+          }
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "b",
+          "b": "fixture:tr:tr20",
+          "info": {
+            "diff": 260000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "b",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "diff": 240000
+          }
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "b",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "diff": 670000
+          }
+        },
+        {
+          "a": "fixture:tr:tr07",
+          "answer": "b",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "diff": 310000
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "diff": 520000
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 260000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr27",
+          "info": {
+            "diff": 2100000
+          }
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "a",
+          "b": "fixture:tr:tr22",
+          "info": {
+            "diff": 60000
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 110000
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 640000
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 210000
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "diff": 140000
+          }
+        },
+        {
+          "a": "fixture:tr:tr26",
+          "answer": "a",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "diff": 790000
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr38",
+          "info": {
+            "diff": 440000
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr34",
+          "info": {
+            "diff": 530000
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 55000
+          }
+        },
+        {
+          "a": "fixture:tr:tr19",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "diff": 240000
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "a",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "diff": 1800000
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr40",
+          "info": {
+            "diff": 210000
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 230000
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 320000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr41",
+          "info": {
+            "diff": 580000
+          }
+        },
+        {
+          "a": "fixture:tr:tr01",
+          "answer": "a",
+          "b": "fixture:tr:tr30",
+          "info": {
+            "diff": 31000
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 350000
+          }
+        },
+        {
+          "a": "fixture:tr:tr25",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "diff": 260000
+          }
+        },
+        {
+          "a": "fixture:tr:tr40",
+          "answer": "a",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "diff": 190000
+          }
+        }
+      ]
+    },
+    "2027-01-16": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "min",
+      "family": "playlists",
+      "mal": true,
+      "number": 101,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr40",
+          "info": {
+            "playlists": [
+              165,
+              7
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "a",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "playlists": [
+              60,
+              230
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr20",
+          "answer": "a",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "playlists": [
+              150,
+              268
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr18",
+          "answer": "a",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "playlists": [
+              28,
+              820
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "b",
+          "b": "fixture:tr:tr36",
+          "info": {
+            "playlists": [
+              55,
+              41
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr09",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "playlists": [
+              31,
+              190
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "playlists": [
+              120,
+              18
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr42",
+          "answer": "b",
+          "b": "fixture:tr:tr16",
+          "info": {
+            "playlists": [
+              405,
+              72
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr15",
+          "info": {
+            "playlists": [
+              355,
+              4
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr32",
+          "answer": "a",
+          "b": "fixture:tr:tr25",
+          "info": {
+            "playlists": [
+              8,
+              12
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr30",
+          "answer": "a",
+          "b": "fixture:tr:tr08",
+          "info": {
+            "playlists": [
+              2,
+              15
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "b",
+          "b": "fixture:tr:tr17",
+          "info": {
+            "playlists": [
+              64,
+              18
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr37",
+          "answer": "a",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "playlists": [
+              14,
+              22
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr31",
+          "answer": "b",
+          "b": "fixture:tr:tr26",
+          "info": {
+            "playlists": [
+              6,
+              3
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "b",
+          "b": "fixture:tr:tr35",
+          "info": {
+            "playlists": [
+              88,
+              35
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr19",
+          "answer": "a",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "playlists": [
+              3,
+              47
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr24",
+          "answer": "b",
+          "b": "fixture:tr:tr29",
+          "info": {
+            "playlists": [
+              97,
+              5
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "playlists": [
+              310,
+              190
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-17": {
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "max",
+      "family": "ano",
+      "mal": true,
+      "number": 102,
+      "rounds": [
+        {
+          "a": "fixture:tr:tr23",
+          "answer": "b",
+          "b": "fixture:tr:tr09",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2025
+              },
+              {
+                "season": "spring",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr17",
+          "answer": "a",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2026
+              },
+              {
+                "season": "summer",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr36",
+          "answer": "a",
+          "b": "fixture:tr:tr21",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2024
+              },
+              {
+                "season": "spring",
+                "year": 2019
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr22",
+          "answer": "b",
+          "b": "fixture:tr:tr06",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2024
+              },
+              {
+                "season": "spring",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr33",
+          "answer": "b",
+          "b": "fixture:tr:tr40",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2021
+              },
+              {
+                "season": "winter",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr16",
+          "answer": "b",
+          "b": "fixture:tr:tr01",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2023
+              },
+              {
+                "season": "summer",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr05",
+          "answer": "b",
+          "b": "fixture:tr:tr42",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "winter",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr35",
+          "answer": "b",
+          "b": "fixture:tr:tr32",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "spring",
+                "year": 2026
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr15",
+          "answer": "a",
+          "b": "fixture:tr:tr07",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr34",
+          "answer": "a",
+          "b": "fixture:tr:tr39",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2025
+              },
+              {
+                "season": "fall",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "a",
+          "b": "fixture:tr:tr24",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2026
+              },
+              {
+                "season": "fall",
+                "year": 2025
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr29",
+          "answer": "a",
+          "b": "fixture:tr:tr18",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2026
+              },
+              {
+                "season": "winter",
+                "year": 2023
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr08",
+          "answer": "a",
+          "b": "fixture:tr:tr37",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "summer",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr10",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2019
+              },
+              {
+                "season": "summer",
+                "year": 2025
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "2027-01-18": {
+      "artists": [
+        "fixture:ar:ar07",
+        "fixture:ar:ar02"
+      ],
+      "catalogVersion": "2026-10-05.268bd5cb",
+      "direction": "nao",
+      "family": "artistas",
+      "group": "yokaze-aoi",
+      "mal": true,
+      "number": 103,
+      "param": "Aoi Yuu",
+      "rounds": [
+        {
+          "a": "fixture:tr:tr27",
+          "answer": "b",
+          "b": "fixture:tr:tr24"
+        },
+        {
+          "a": "fixture:tr:tr38",
+          "answer": "a",
+          "b": "fixture:tr:tr15"
+        },
+        {
+          "a": "fixture:tr:tr41",
+          "answer": "b",
+          "b": "fixture:tr:tr23"
+        }
+      ]
+    }
+  },
+  "epoch": "2026-10-08",
+  "kind": "anime-quiz",
+  "month": "2027-01",
+  "schemaVersion": 1,
+  "timezone": "America/Sao_Paulo"
+}

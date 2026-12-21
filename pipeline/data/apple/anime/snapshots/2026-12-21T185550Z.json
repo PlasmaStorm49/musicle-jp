@@ -1,0 +1,902 @@
+{
+  "anime": [
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 15,
+      "name": "Eyeshield 21",
+      "season": "spring",
+      "series": [],
+      "slug": "eyeshield_21",
+      "synonyms": [
+        "Eyeshield21"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Coming Century"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "Breakthrough",
+          "stats": {
+            "animethemes": 57,
+            "anisongdb": 28.0
+          },
+          "track": "1848136946",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "20th Century"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "Innocence",
+          "stats": {
+            "animethemes": 42,
+            "anisongdb": 24.0
+          },
+          "track": "1786918513",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "ZZ"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 3
+          },
+          "result": "no-match",
+          "sequence": 3,
+          "song": "Dang Dang",
+          "stats": {
+            "animethemes": 48,
+            "anisongdb": 30.0
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "BACK-ON"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 4,
+          "song": "BLAZE LINE",
+          "stats": {
+            "animethemes": 54,
+            "anisongdb": 29.0
+          },
+          "track": "256428014",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "SHORT LEG SUMMER"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 2
+          },
+          "result": "no-artist",
+          "sequence": 5,
+          "song": "Honoo no Runningback",
+          "stats": {
+            "animethemes": 37,
+            "anisongdb": 28.0
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Osamu Sasaki"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 1
+          },
+          "result": "no-match",
+          "sequence": 1,
+          "song": "BE FREE",
+          "stats": {
+            "animethemes": 13,
+            "anisongdb": 19.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "TRAX"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "Blaze Away",
+          "stats": {
+            "animethemes": 18,
+            "anisongdb": 24.0
+          },
+          "track": "185400090",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Beni Arashiro"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": 3,
+          "song": "Goal",
+          "stats": {
+            "animethemes": 13,
+            "anisongdb": 20.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Aya Hirano",
+            "平野綾"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": 4,
+          "song": "Run to Win",
+          "stats": {
+            "animethemes": 9,
+            "anisongdb": 21.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "BACK-ON"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 5,
+          "song": "A day dreaming...",
+          "stats": {
+            "animethemes": 15,
+            "anisongdb": 23.0
+          },
+          "track": "256428104",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "BACK-ON"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 6,
+          "song": "Flower",
+          "stats": {
+            "animethemes": 24,
+            "anisongdb": 26.0
+          },
+          "track": "263675510",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "SHORT LEG SUMMER"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 2
+          },
+          "result": "no-artist",
+          "sequence": 7,
+          "song": "Song of Power",
+          "stats": {
+            "animethemes": 7,
+            "anisongdb": 26.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "ZZ"
+          ],
+          "levels": {
+            "anisongdb": 2
+          },
+          "result": "ambiguous",
+          "sequence": null,
+          "song": "Be Survivor",
+          "stats": {
+            "anisongdb": 25.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Ma-Kiss"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Light",
+          "stats": {
+            "anisongdb": 12.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Oujo White Knights"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "MIDNIGHT SUNSHINE",
+          "stats": {
+            "anisongdb": 16.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Shoko Nakagawa"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "Go for it!!",
+          "stats": {
+            "anisongdb": 12.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Miyu Irino"
+          ],
+          "levels": {
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "GO!!",
+          "stats": {
+            "anisongdb": 20.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Deimon Devil Bats"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Chain of power",
+          "stats": {
+            "anisongdb": 16.0
+          },
+          "track": null,
+          "type": "IN"
+        }
+      ],
+      "year": 2005
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 45055,
+      "name": "Taishou Otome Otogibanashi",
+      "season": "fall",
+      "series": [],
+      "slug": "taishou_otome_otogibanashi",
+      "synonyms": [
+        "Taisho Otome Fairy Tale",
+        "大正オトメ御伽話"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "GARNiDELiA"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Otome no Kokoroe",
+          "stats": {
+            "animethemes": 43,
+            "anisongdb": 32.0
+          },
+          "track": "1587301585",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Shunichi Toki"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "no-match",
+          "sequence": 1,
+          "song": "Makogoro ni Kanade",
+          "stats": {
+            "animethemes": 13,
+            "anisongdb": 21.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Ayasa Itou",
+            "伊藤彩沙"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 3
+          },
+          "result": "no-match",
+          "sequence": 2,
+          "song": "Koi no Uta",
+          "stats": {
+            "animethemes": 12,
+            "anisongdb": 31.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Ayasa Ito"
+          ],
+          "levels": {
+            "anisongdb": 2
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Tsukiyo no Kotori",
+          "stats": {
+            "anisongdb": 28.0
+          },
+          "track": null,
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "Ayasa Ito"
+          ],
+          "levels": {
+            "anisongdb": 3
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Koi no Uta",
+          "stats": {
+            "anisongdb": 34.0
+          },
+          "track": null,
+          "type": "IN"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "levels": {
+        "mal": 3
+      },
+      "malId": 8426,
+      "name": "Hourou Musuko",
+      "season": "winter",
+      "series": [],
+      "slug": "hourou_musuko",
+      "synonyms": [
+        "Wandering Son",
+        "放浪息子"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Daisuke"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Itsudatte",
+          "stats": {
+            "animethemes": 30,
+            "anisongdb": 28.0
+          },
+          "track": "1536263669",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Rie fu"
+          ],
+          "levels": {
+            "animethemes": 2,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "For You",
+          "stats": {
+            "animethemes": 17,
+            "anisongdb": 27.0
+          },
+          "track": "1537428561",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "TAKUMA"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "Otokomichi Matsuribana",
+          "stats": {
+            "anisongdb": 19.0
+          },
+          "track": null,
+          "type": "IN"
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 73,
+      "name": "Full Metal Panic! The Second Raid",
+      "season": "summer",
+      "series": [
+        {
+          "name": "Full Metal Panic!",
+          "slug": "full_metal_panic"
+        }
+      ],
+      "slug": "full_metal_panic_the_second_raid",
+      "synonyms": [
+        "Full Metal Panic! TSR"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Mikuni Shimokawa"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 3
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Minami Kaze",
+          "stats": {
+            "animethemes": 69,
+            "anisongdb": 30.0
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Mikuni Shimokawa"
+          ],
+          "levels": {
+            "animethemes": 3,
+            "anisongdb": 1
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Mouichido Kimi ni Aitai",
+          "stats": {
+            "animethemes": 21,
+            "anisongdb": 18.0
+          },
+          "track": null,
+          "type": "ED"
+        }
+      ],
+      "year": 2005
+    },
+    {
+      "levels": {
+        "mal": 2
+      },
+      "malId": 59898,
+      "name": "City The Animation",
+      "season": "summer",
+      "series": [],
+      "slug": "city_the_animation",
+      "synonyms": [
+        "CITY THE ANIMATION"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Furui Riho"
+          ],
+          "levels": {
+            "animethemes": 6,
+            "anisongdb": 4
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Hello",
+          "stats": {
+            "animethemes": 156,
+            "anisongdb": 49.0
+          },
+          "track": "1820346750",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "TOMOO"
+          ],
+          "levels": {
+            "animethemes": 5,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "LUCKY",
+          "stats": {
+            "animethemes": 100,
+            "anisongdb": 39.0
+          },
+          "track": "1821610288",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Dámaso Pérez Prado"
+          ],
+          "levels": {
+            "animethemes": 3
+          },
+          "result": "matched",
+          "sequence": 3,
+          "song": "MAMBO NO. 5",
+          "stats": {
+            "animethemes": 28
+          },
+          "track": "495901572",
+          "type": "ED"
+        }
+      ],
+      "year": 2025
+    }
+  ],
+  "artists": {
+    "1080909320": {
+      "artistName": "伊藤彩沙"
+    },
+    "118345717": {
+      "artistName": "Dámaso Pérez Prado"
+    },
+    "1317217947": {
+      "artistName": "TOMOO"
+    },
+    "1466177133": {
+      "artistName": "Furui Riho"
+    },
+    "1494345174": {
+      "artistName": "TRAX"
+    },
+    "158153311": {
+      "artistName": "TRAX"
+    },
+    "1609612299": {
+      "artistName": "Osamu Sasaki"
+    },
+    "1624802454": {
+      "artistName": "20th Century"
+    },
+    "318681400": {
+      "artistName": "Daisuke"
+    },
+    "334100962": {
+      "artistName": "20th Century"
+    },
+    "357465061": {
+      "artistName": "TRAX"
+    },
+    "410204901": {
+      "artistName": "Rie fu"
+    },
+    "449080818": {
+      "artistName": "GARNiDELiA"
+    },
+    "554586086": {
+      "artistName": "Coming Century"
+    },
+    "664522752": {
+      "artistName": "Dámaso Pérez Prado"
+    },
+    "6838877353": {
+      "artistName": "20th Century"
+    },
+    "79977948": {
+      "artistName": "Beni Arashiro"
+    },
+    "80865036": {
+      "artistName": "BACK-ON"
+    }
+  },
+  "fetchedAt": "2026-12-21T18:55:50Z",
+  "id": "2026-12-21T185550Z",
+  "provider": "apple",
+  "resolved": {
+    "20th Century": [
+      "1624802454",
+      "334100962",
+      "6838877353"
+    ],
+    "Ayasa Ito": [],
+    "Ayasa Itou": [],
+    "Beni Arashiro": [
+      "79977948"
+    ],
+    "Coming Century": [
+      "554586086"
+    ],
+    "Deimon Devil Bats": [],
+    "Dámaso Pérez Prado": [
+      "118345717",
+      "664522752"
+    ],
+    "Furui Riho": [
+      "1466177133"
+    ],
+    "Ma-Kiss": [],
+    "Osamu Sasaki": [
+      "1609612299"
+    ],
+    "Oujo White Knights": [],
+    "SHORT LEG SUMMER": [],
+    "TOMOO": [
+      "1317217947"
+    ],
+    "TRAX": [
+      "357465061",
+      "158153311",
+      "1494345174"
+    ],
+    "伊藤彩沙": [
+      "1080909320"
+    ]
+  },
+  "storefront": "jp",
+  "tracks": {
+    "1536263669": {
+      "artistId": "318681400",
+      "artistName": "ダイスケ",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/55/2b/a2/552ba2ae-4ba9-b18d-555d-dd18ae40871b/4988010036348.jpg/100x100bb.jpg",
+      "collectionId": "1536263668",
+      "collectionName": "いつだって。 - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/24/0a/91/240a9196-e0d2-693e-0d2a-211727653c81/mzaf_11350806524238755264.plus.aac.p.m4a",
+      "releaseDate": "2011-03-02T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1536263669",
+      "trackName": "いつだって。",
+      "trackTimeMillis": 297907,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%A0%E3%81%A3%E3%81%A6/1536263668?i=1536263669&uo=4"
+    },
+    "1537428561": {
+      "artistId": "410204901",
+      "artistName": "Rie fu",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/f6/52/c3f65290-e7cd-888b-44dc-14a2cff50600/jacket_SRCL07552B00Z_550.jpg/100x100bb.jpg",
+      "collectionId": "1537428558",
+      "collectionName": "For You - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/fb/cf/04fbcfa2-8450-42eb-39b5-0bd88f3419c5/mzaf_2157493470655276717.plus.aac.p.m4a",
+      "releaseDate": "2011-02-16T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1537428561",
+      "trackName": "For You",
+      "trackTimeMillis": 243960,
+      "trackViewUrl": "https://music.apple.com/jp/album/for-you/1537428558?i=1537428561&uo=4"
+    },
+    "1587301585": {
+      "artistId": "449080818",
+      "artistName": "GARNiDELiA",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/ea/a5/7beaa575-c08a-8dbd-b3f4-c57364fec759/PCSP_03746_A.jpg/100x100bb.jpg",
+      "collectionId": "1587301584",
+      "collectionName": "オトメの心得 - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/fd/e0/c8fde0fd-e927-bc51-fbea-fff141d9967d/mzaf_3431686654852333450.plus.aac.p.m4a",
+      "releaseDate": "2021-10-09T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1587301585",
+      "trackName": "オトメの心得",
+      "trackTimeMillis": 188880,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%88%E3%83%A1%E3%81%AE%E5%BF%83%E5%BE%97/1587301584?i=1587301585&uo=4"
+    },
+    "1786918513": {
+      "artistId": "1624802454",
+      "artistName": "20th Century",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/b0/84/4db08437-0294-5354-1f4d-bf28f54ef7d3/ANTCD-A0000015425.jpg/100x100bb.jpg",
+      "collectionId": "1786918492",
+      "collectionName": "トニ選曲集",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/43/db/4343db02-501f-0244-e33d-18c5a125d00f/mzaf_3532760735770899567.plus.aac.p.m4a",
+      "releaseDate": "2005-10-12T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1786918513",
+      "trackName": "INNOCENCE",
+      "trackTimeMillis": 280760,
+      "trackViewUrl": "https://music.apple.com/jp/album/innocence/1786918492?i=1786918513&uo=4"
+    },
+    "1820346750": {
+      "artistId": "1466177133",
+      "artistName": "Furui Riho",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/86/e7/8586e740-4fdd-4416-8291-e1ef2bd7e4df/PCSP_06591_A.jpg/100x100bb.jpg",
+      "collectionId": "1820346749",
+      "collectionName": "Hello - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/f6/27/19f627e5-c096-c025-fbeb-3490c00d2036/mzaf_15622672743315014990.plus.aac.p.m4a",
+      "releaseDate": "2025-07-07T07:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1820346750",
+      "trackName": "Hello",
+      "trackTimeMillis": 232096,
+      "trackViewUrl": "https://music.apple.com/jp/album/hello/1820346749?i=1820346750&uo=4"
+    },
+    "1821610288": {
+      "artistId": "1317217947",
+      "artistName": "TOMOO",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/ee/30/fdee30b7-2f91-6e46-2e67-929ed5152c3c/PCSP_06607_A.jpg/100x100bb.jpg",
+      "collectionId": "1821610286",
+      "collectionName": "LUCKY - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/96/f7/bd96f7dd-933a-0a71-8eb0-1a9388d733e0/mzaf_13963212753408524137.plus.aac.p.m4a",
+      "releaseDate": "2025-07-02T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1821610288",
+      "trackName": "LUCKY",
+      "trackTimeMillis": 209515,
+      "trackViewUrl": "https://music.apple.com/jp/album/lucky/1821610286?i=1821610288&uo=4"
+    },
+    "1848136946": {
+      "artistId": "554586086",
+      "artistName": "Coming Century",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/56/ad/5056ad78-2495-ac2d-f734-e16042ce67f6/ANTCD-A0000018292.jpg/100x100bb.jpg",
+      "collectionArtistName": "V6",
+      "collectionId": "1848136943",
+      "collectionName": "UTAO-UTAO - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/68/78/4168784e-12ec-3a5b-4a64-0c59475a16cb/mzaf_3712449653924648915.plus.aac.p.m4a",
+      "releaseDate": "2005-06-22T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1848136946",
+      "trackName": "BREAKTHROUGH",
+      "trackTimeMillis": 256867,
+      "trackViewUrl": "https://music.apple.com/jp/album/breakthrough/1848136943?i=1848136946&uo=4"
+    },
+    "185400090": {
+      "artistId": "357465061",
+      "artistName": "TRAX",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/6e/3f/3c/mzi.tazgjcgh.jpg/100x100bb.jpg",
+      "collectionId": "185400061",
+      "collectionName": "Blaze Away - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/99/d8/c1/99d8c1b8-8b10-f69a-98f0-573dc81ae05a/mzaf_8020104433285441885.plus.aac.p.m4a",
+      "releaseDate": "2006-09-06T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "185400090",
+      "trackName": "Blaze Away",
+      "trackTimeMillis": 228360,
+      "trackViewUrl": "https://music.apple.com/jp/album/blaze-away/185400061?i=185400090&uo=4"
+    },
+    "256428014": {
+      "artistId": "80865036",
+      "artistName": "BACK-ON",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/e5/4a/5c/mzi.zkfwosrg.jpg/100x100bb.jpg",
+      "collectionId": "256428009",
+      "collectionName": "BLAZE LINE / a day dreaming... - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/06/19/d20619b3-2b4f-6177-e008-44b4caabd89e/mzaf_4710574778687934847.plus.aac.p.m4a",
+      "releaseDate": "2007-06-06T07:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "256428014",
+      "trackName": "BLAZE LINE",
+      "trackTimeMillis": 246587,
+      "trackViewUrl": "https://music.apple.com/jp/album/blaze-line/256428009?i=256428014&uo=4"
+    },
+    "256428104": {
+      "artistId": "80865036",
+      "artistName": "BACK-ON",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/e5/4a/5c/mzi.zkfwosrg.jpg/100x100bb.jpg",
+      "collectionId": "256428009",
+      "collectionName": "BLAZE LINE / a day dreaming... - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/d8/f5/b4d8f5ba-0f7e-b080-f4c5-1e39ad1763d3/mzaf_9166003692378026711.plus.aac.p.m4a",
+      "releaseDate": "2007-06-06T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "256428104",
+      "trackName": "a day dreaming...",
+      "trackTimeMillis": 233800,
+      "trackViewUrl": "https://music.apple.com/jp/album/a-day-dreaming/256428009?i=256428104&uo=4"
+    },
+    "263675510": {
+      "artistId": "80865036",
+      "artistName": "BACK-ON",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/dd/a2/bb/mzi.wsyxhcbw.jpg/100x100bb.jpg",
+      "collectionId": "263675482",
+      "collectionName": "flower - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/cb/eb/83cbeb70-ba3a-9dd9-fd05-d85732bca5a0/mzaf_14636599917699467362.plus.aac.p.m4a",
+      "releaseDate": "2007-09-19T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "263675510",
+      "trackName": "flower",
+      "trackTimeMillis": 228500,
+      "trackViewUrl": "https://music.apple.com/jp/album/flower/263675482?i=263675510&uo=4"
+    },
+    "495901572": {
+      "artistId": "118345717",
+      "artistName": "ペレス・プラード",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/6d/4c/07/mzi.zrvhwgvp.jpg/100x100bb.jpg",
+      "collectionId": "495901569",
+      "collectionName": "The Unforgettable Perez Prado, Pt. 1",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/c3/e5/ef/c3e5ef48-6980-b189-7f21-fcd54ed8680b/mzaf_3222128923467636521.plus.aac.p.m4a",
+      "releaseDate": "1992-01-01T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "495901572",
+      "trackName": "Mambo No. 5",
+      "trackTimeMillis": 168613,
+      "trackViewUrl": "https://music.apple.com/jp/album/mambo-no-5/495901569?i=495901572&uo=4"
+    }
+  }
+}
