@@ -11198,6 +11198,1534 @@
           "b": "apple:tr:1189895464"
         }
       ]
+    },
+    "2026-12-29": {
+      "catalogVersion": "2026-12-28.57df7bb1",
+      "direction": "min",
+      "family": "membros",
+      "mal": true,
+      "number": 66,
+      "rounds": [
+        {
+          "a": "apple:tr:1491369450",
+          "answer": "a",
+          "b": "apple:tr:666788983",
+          "info": {
+            "diff": 4100000
+          }
+        },
+        {
+          "a": "apple:tr:1537250251",
+          "answer": "b",
+          "b": "apple:tr:1133869639",
+          "info": {
+            "diff": 2900000
+          }
+        },
+        {
+          "a": "apple:tr:1536267895",
+          "answer": "a",
+          "b": "apple:tr:1536376515",
+          "info": {
+            "diff": 3100000
+          }
+        },
+        {
+          "a": "apple:tr:1420545183",
+          "answer": "b",
+          "b": "apple:tr:1657159810",
+          "info": {
+            "diff": 1600000
+          }
+        },
+        {
+          "a": "apple:tr:1743348859",
+          "answer": "b",
+          "b": "apple:tr:1586797917",
+          "info": {
+            "diff": 2900000
+          }
+        },
+        {
+          "a": "apple:tr:1536385879",
+          "answer": "b",
+          "b": "apple:tr:1891344097",
+          "info": {
+            "diff": 2500000
+          }
+        },
+        {
+          "a": "apple:tr:683161859",
+          "answer": "b",
+          "b": "apple:tr:1837312387",
+          "info": {
+            "diff": 3200000
+          }
+        },
+        {
+          "a": "apple:tr:1658961985",
+          "answer": "a",
+          "b": "apple:tr:672112045",
+          "info": {
+            "diff": 2400000
+          }
+        },
+        {
+          "a": "apple:tr:1881924298",
+          "answer": "a",
+          "b": "apple:tr:1452751446",
+          "info": {
+            "diff": 990000
+          }
+        },
+        {
+          "a": "apple:tr:1566508411",
+          "answer": "a",
+          "b": "apple:tr:1536256935",
+          "info": {
+            "diff": 1800000
+          }
+        },
+        {
+          "a": "apple:tr:1536927173",
+          "answer": "b",
+          "b": "apple:tr:1799629119",
+          "info": {
+            "diff": 790000
+          }
+        },
+        {
+          "a": "apple:tr:1538102612",
+          "answer": "a",
+          "b": "apple:tr:396835086",
+          "info": {
+            "diff": 1300000
+          }
+        },
+        {
+          "a": "apple:tr:1616853923",
+          "answer": "a",
+          "b": "apple:tr:1140022697",
+          "info": {
+            "diff": 1400000
+          }
+        },
+        {
+          "a": "apple:tr:1891246000",
+          "answer": "a",
+          "b": "apple:tr:1448661542",
+          "info": {
+            "diff": 380000
+          }
+        },
+        {
+          "a": "apple:tr:1535617938",
+          "answer": "a",
+          "b": "apple:tr:1531284503",
+          "info": {
+            "diff": 470000
+          }
+        },
+        {
+          "a": "apple:tr:1536307628",
+          "answer": "b",
+          "b": "apple:tr:1167937298",
+          "info": {
+            "diff": 1300000
+          }
+        },
+        {
+          "a": "apple:tr:1537258597",
+          "answer": "b",
+          "b": "apple:tr:1535550389",
+          "info": {
+            "diff": 1000000
+          }
+        },
+        {
+          "a": "apple:tr:1673669282",
+          "answer": "a",
+          "b": "apple:tr:1842987736",
+          "info": {
+            "diff": 340000
+          }
+        },
+        {
+          "a": "apple:tr:890355478",
+          "answer": "b",
+          "b": "apple:tr:1027316508",
+          "info": {
+            "diff": 960000
+          }
+        },
+        {
+          "a": "apple:tr:1537785429",
+          "answer": "b",
+          "b": "apple:tr:1537233338",
+          "info": {
+            "diff": 350000
+          }
+        },
+        {
+          "a": "apple:tr:1708333825",
+          "answer": "b",
+          "b": "apple:tr:1618069050",
+          "info": {
+            "diff": 410000
+          }
+        },
+        {
+          "a": "apple:tr:1804643212",
+          "answer": "a",
+          "b": "apple:tr:503822449",
+          "info": {
+            "diff": 230000
+          }
+        },
+        {
+          "a": "apple:tr:1498022230",
+          "answer": "b",
+          "b": "apple:tr:1082993319",
+          "info": {
+            "diff": 450000
+          }
+        },
+        {
+          "a": "apple:tr:1749227045",
+          "answer": "a",
+          "b": "apple:tr:1537785430",
+          "info": {
+            "diff": 290000
+          }
+        },
+        {
+          "a": "apple:tr:1444894516",
+          "answer": "b",
+          "b": "apple:tr:1537770377",
+          "info": {
+            "diff": 610000
+          }
+        },
+        {
+          "a": "apple:tr:1169309396",
+          "answer": "a",
+          "b": "apple:tr:736586184",
+          "info": {
+            "diff": 230000
+          }
+        },
+        {
+          "a": "apple:tr:1801627765",
+          "answer": "a",
+          "b": "apple:tr:1235477105",
+          "info": {
+            "diff": 200000
+          }
+        },
+        {
+          "a": "apple:tr:216250653",
+          "answer": "a",
+          "b": "apple:tr:1880590189",
+          "info": {
+            "diff": 190000
+          }
+        },
+        {
+          "a": "apple:tr:1208912296",
+          "answer": "a",
+          "b": "apple:tr:1536266749",
+          "info": {
+            "diff": 410000
+          }
+        },
+        {
+          "a": "apple:tr:1804665586",
+          "answer": "a",
+          "b": "apple:tr:1535811729",
+          "info": {
+            "diff": 450000
+          }
+        },
+        {
+          "a": "apple:tr:1504630292",
+          "answer": "b",
+          "b": "apple:tr:6769312886",
+          "info": {
+            "diff": 430000
+          }
+        },
+        {
+          "a": "apple:tr:1560633691",
+          "answer": "b",
+          "b": "apple:tr:1644634313",
+          "info": {
+            "diff": 110000
+          }
+        },
+        {
+          "a": "apple:tr:1804638585",
+          "answer": "a",
+          "b": "apple:tr:1563683060",
+          "info": {
+            "diff": 310000
+          }
+        },
+        {
+          "a": "apple:tr:838213290",
+          "answer": "b",
+          "b": "apple:tr:1688986835",
+          "info": {
+            "diff": 360000
+          }
+        },
+        {
+          "a": "apple:tr:1469518211",
+          "answer": "b",
+          "b": "apple:tr:1588285619",
+          "info": {
+            "diff": 150000
+          }
+        },
+        {
+          "a": "apple:tr:1298566998",
+          "answer": "b",
+          "b": "apple:tr:1707113931",
+          "info": {
+            "diff": 81000
+          }
+        },
+        {
+          "a": "apple:tr:390872599",
+          "answer": "a",
+          "b": "apple:tr:546266905",
+          "info": {
+            "diff": 150000
+          }
+        },
+        {
+          "a": "apple:tr:1313188575",
+          "answer": "b",
+          "b": "apple:tr:1847222366",
+          "info": {
+            "diff": 250000
+          }
+        },
+        {
+          "a": "apple:tr:1535548884",
+          "answer": "b",
+          "b": "apple:tr:1536508601",
+          "info": {
+            "diff": 270000
+          }
+        },
+        {
+          "a": "apple:tr:1593817522",
+          "answer": "a",
+          "b": "apple:tr:1536129579",
+          "info": {
+            "diff": 300000
+          }
+        },
+        {
+          "a": "apple:tr:1317172061",
+          "answer": "a",
+          "b": "apple:tr:1537904702",
+          "info": {
+            "diff": 92000
+          }
+        },
+        {
+          "a": "apple:tr:1706781383",
+          "answer": "b",
+          "b": "apple:tr:1443165153",
+          "info": {
+            "diff": 540000
+          }
+        },
+        {
+          "a": "apple:tr:595259109",
+          "answer": "b",
+          "b": "apple:tr:1104167608",
+          "info": {
+            "diff": 330000
+          }
+        },
+        {
+          "a": "apple:tr:258925768",
+          "answer": "a",
+          "b": "apple:tr:1536272040",
+          "info": {
+            "diff": 390000
+          }
+        },
+        {
+          "a": "apple:tr:1537452458",
+          "answer": "b",
+          "b": "apple:tr:1462933223",
+          "info": {
+            "diff": 330000
+          }
+        },
+        {
+          "a": "apple:tr:1535625588",
+          "answer": "b",
+          "b": "apple:tr:1537230152",
+          "info": {
+            "diff": 280000
+          }
+        },
+        {
+          "a": "apple:tr:1757958797",
+          "answer": "b",
+          "b": "apple:tr:668520684",
+          "info": {
+            "diff": 470000
+          }
+        },
+        {
+          "a": "apple:tr:1536367112",
+          "answer": "a",
+          "b": "apple:tr:1838294577",
+          "info": {
+            "diff": 64000
+          }
+        },
+        {
+          "a": "apple:tr:1121899694",
+          "answer": "a",
+          "b": "apple:tr:1863631485",
+          "info": {
+            "diff": 88000
+          }
+        },
+        {
+          "a": "apple:tr:1536116908",
+          "answer": "a",
+          "b": "apple:tr:1537237394",
+          "info": {
+            "diff": 450000
+          }
+        }
+      ]
+    },
+    "2026-12-30": {
+      "catalogVersion": "2026-12-28.57df7bb1",
+      "direction": "min",
+      "family": "ano",
+      "mal": true,
+      "number": 67,
+      "rounds": [
+        {
+          "a": "apple:tr:1538283758",
+          "answer": "b",
+          "b": "apple:tr:1837312387",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2019
+              },
+              {
+                "season": "spring",
+                "year": 2006
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:258925768",
+          "answer": "a",
+          "b": "apple:tr:1447344522",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 1995
+              },
+              {
+                "season": "winter",
+                "year": 2019
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1838294577",
+          "answer": "b",
+          "b": "apple:tr:1537785552",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2025
+              },
+              {
+                "season": "fall",
+                "year": 2011
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:74963378",
+          "answer": "a",
+          "b": "apple:tr:1538279412",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 1996
+              },
+              {
+                "season": "spring",
+                "year": 2016
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537901887",
+          "answer": "b",
+          "b": "apple:tr:1537433534",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2018
+              },
+              {
+                "season": "spring",
+                "year": 2011
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1501836651",
+          "answer": "a",
+          "b": "apple:tr:1538284600",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2014
+              },
+              {
+                "season": "summer",
+                "year": 2020
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1608120436",
+          "answer": "b",
+          "b": "apple:tr:637426727",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2022
+              },
+              {
+                "season": "spring",
+                "year": 2013
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1748950153",
+          "answer": "a",
+          "b": "apple:tr:1534682707",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2015
+              },
+              {
+                "season": "fall",
+                "year": 2020
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1555448454",
+          "answer": "b",
+          "b": "apple:tr:1804638919",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2021
+              },
+              {
+                "season": "spring",
+                "year": 2013
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1738375540",
+          "answer": "b",
+          "b": "apple:tr:1536271840",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2024
+              },
+              {
+                "season": "fall",
+                "year": 2014
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1027316508",
+          "answer": "a",
+          "b": "apple:tr:1533684239",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2015
+              },
+              {
+                "season": "fall",
+                "year": 2020
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1491298429",
+          "answer": "b",
+          "b": "apple:tr:571216110",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2020
+              },
+              {
+                "season": "fall",
+                "year": 2012
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1451937929",
+          "answer": "b",
+          "b": "apple:tr:972935149",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2019
+              },
+              {
+                "season": "winter",
+                "year": 2015
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1804659825",
+          "answer": "a",
+          "b": "apple:tr:1077263357",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2010
+              },
+              {
+                "season": "winter",
+                "year": 2016
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1536129191",
+          "answer": "a",
+          "b": "apple:tr:1317172061",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2015
+              },
+              {
+                "season": "fall",
+                "year": 2017
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1799905006",
+          "answer": "b",
+          "b": "apple:tr:1472477314",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2023
+              },
+              {
+                "season": "summer",
+                "year": 2019
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1448661542",
+          "answer": "b",
+          "b": "apple:tr:1068452102",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2019
+              },
+              {
+                "season": "fall",
+                "year": 2015
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:961856558",
+          "answer": "a",
+          "b": "apple:tr:1160081889",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2015
+              },
+              {
+                "season": "fall",
+                "year": 2016
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537396552",
+          "answer": "a",
+          "b": "apple:tr:1537240985",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2008
+              },
+              {
+                "season": "fall",
+                "year": 2010
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1658686229",
+          "answer": "b",
+          "b": "apple:tr:1573359701",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2023
+              },
+              {
+                "season": "summer",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1472333776",
+          "answer": "a",
+          "b": "apple:tr:1559709916",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2019
+              },
+              {
+                "season": "spring",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537258597",
+          "answer": "a",
+          "b": "apple:tr:1548308058",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2019
+              },
+              {
+                "season": "winter",
+                "year": 2021
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1745621387",
+          "answer": "a",
+          "b": "apple:tr:1077270917",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2015
+              },
+              {
+                "season": "winter",
+                "year": 2016
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1884501324",
+          "answer": "b",
+          "b": "apple:tr:1535535212",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2015
+              },
+              {
+                "season": "spring",
+                "year": 2014
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1889741674",
+          "answer": "b",
+          "b": "apple:tr:1753887555",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2025
+              },
+              {
+                "season": "summer",
+                "year": 2024
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1748751675",
+          "answer": "b",
+          "b": "apple:tr:1683295726",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2012
+              },
+              {
+                "season": "spring",
+                "year": 2011
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1563664866",
+          "answer": "b",
+          "b": "apple:tr:1523974306",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2021
+              },
+              {
+                "season": "summer",
+                "year": 2020
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1536017193",
+          "answer": "a",
+          "b": "apple:tr:1440720406",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2016
+              },
+              {
+                "season": "summer",
+                "year": 2016
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:950594416",
+          "answer": "a",
+          "b": "apple:tr:988282749",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2014
+              },
+              {
+                "season": "winter",
+                "year": 2015
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1647132944",
+          "answer": "b",
+          "b": "apple:tr:1605735698",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2022
+              },
+              {
+                "season": "winter",
+                "year": 2022
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537461096",
+          "answer": "b",
+          "b": "apple:tr:1263024640",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2018
+              },
+              {
+                "season": "summer",
+                "year": 2017
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:899032145",
+          "answer": "a",
+          "b": "apple:tr:1537252592",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2014
+              },
+              {
+                "season": "summer",
+                "year": 2014
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537444998",
+          "answer": "b",
+          "b": "apple:tr:1745664452",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2012
+              },
+              {
+                "season": "spring",
+                "year": 2012
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:855007248",
+          "answer": "b",
+          "b": "apple:tr:1747710463",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2014
+              },
+              {
+                "season": "fall",
+                "year": 2013
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537756981",
+          "answer": "b",
+          "b": "apple:tr:1335884583",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2018
+              },
+              {
+                "season": "winter",
+                "year": 2018
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537230152",
+          "answer": "a",
+          "b": "apple:tr:1721842999",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2003
+              },
+              {
+                "season": "spring",
+                "year": 2004
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537899857",
+          "answer": "a",
+          "b": "apple:tr:1435021559",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2018
+              },
+              {
+                "season": "summer",
+                "year": 2018
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1618069050",
+          "answer": "a",
+          "b": "apple:tr:1645233448",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2022
+              },
+              {
+                "season": "fall",
+                "year": 2022
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1373074462",
+          "answer": "b",
+          "b": "apple:tr:6762765878",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2018
+              },
+              {
+                "season": "winter",
+                "year": 2018
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1537461940",
+          "answer": "a",
+          "b": "apple:tr:779338971",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2013
+              },
+              {
+                "season": "winter",
+                "year": 2014
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:540652915",
+          "answer": "a",
+          "b": "apple:tr:613997780",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2012
+              },
+              {
+                "season": "winter",
+                "year": 2013
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1384766614",
+          "answer": "a",
+          "b": "apple:tr:1017323146",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2015
+              },
+              {
+                "season": "summer",
+                "year": 2015
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1538158588",
+          "answer": "b",
+          "b": "apple:tr:1538258224",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2016
+              },
+              {
+                "season": "spring",
+                "year": 2016
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1189895464",
+          "answer": "b",
+          "b": "apple:tr:1537525522",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2014
+              },
+              {
+                "season": "winter",
+                "year": 2014
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1804676358",
+          "answer": "a",
+          "b": "apple:tr:1536140851",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2006
+              },
+              {
+                "season": "spring",
+                "year": 2006
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1658961985",
+          "answer": "a",
+          "b": "apple:tr:1681043284",
+          "info": {
+            "seasons": [
+              {
+                "season": "winter",
+                "year": 2023
+              },
+              {
+                "season": "spring",
+                "year": 2023
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1442782772",
+          "answer": "b",
+          "b": "apple:tr:1130222050",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2015
+              },
+              {
+                "season": "spring",
+                "year": 2015
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:131944614",
+          "answer": "b",
+          "b": "apple:tr:1536482409",
+          "info": {
+            "seasons": [
+              {
+                "season": "fall",
+                "year": 2005
+              },
+              {
+                "season": "spring",
+                "year": 2005
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:666788983",
+          "answer": "b",
+          "b": "apple:tr:1536267895",
+          "info": {
+            "seasons": [
+              {
+                "season": "spring",
+                "year": 2013
+              },
+              {
+                "season": "fall",
+                "year": 2012
+              }
+            ]
+          }
+        },
+        {
+          "a": "apple:tr:1804653450",
+          "answer": "b",
+          "b": "apple:tr:1172691626",
+          "info": {
+            "seasons": [
+              {
+                "season": "summer",
+                "year": 2015
+              },
+              {
+                "season": "winter",
+                "year": 2015
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "2026-12-31": {
+      "catalogVersion": "2026-12-28.57df7bb1",
+      "direction": "nao",
+      "family": "fonte",
+      "mal": true,
+      "number": 68,
+      "param": "light_novel",
+      "rounds": [
+        {
+          "a": "apple:tr:726712355",
+          "answer": "b",
+          "b": "apple:tr:1192132909"
+        },
+        {
+          "a": "apple:tr:1536385879",
+          "answer": "a",
+          "b": "apple:tr:1077263357"
+        },
+        {
+          "a": "apple:tr:1536746075",
+          "answer": "a",
+          "b": "apple:tr:1880590189"
+        },
+        {
+          "a": "apple:tr:1723078323",
+          "answer": "b",
+          "b": "apple:tr:1536273662"
+        },
+        {
+          "a": "apple:tr:1197271760",
+          "answer": "b",
+          "b": "apple:tr:1535541218"
+        },
+        {
+          "a": "apple:tr:172013839",
+          "answer": "a",
+          "b": "apple:tr:1537907913"
+        },
+        {
+          "a": "apple:tr:1537461567",
+          "answer": "b",
+          "b": "apple:tr:1028416927"
+        },
+        {
+          "a": "apple:tr:1536272040",
+          "answer": "a",
+          "b": "apple:tr:1538285451"
+        },
+        {
+          "a": "apple:tr:1735688365",
+          "answer": "b",
+          "b": "apple:tr:1748751675"
+        },
+        {
+          "a": "apple:tr:1766032830",
+          "answer": "b",
+          "b": "apple:tr:1579284334"
+        },
+        {
+          "a": "apple:tr:1593817522",
+          "answer": "b",
+          "b": "apple:tr:1536366757"
+        },
+        {
+          "a": "apple:tr:1536129357",
+          "answer": "a",
+          "b": "apple:tr:1801465189"
+        },
+        {
+          "a": "apple:tr:1566508411",
+          "answer": "a",
+          "b": "apple:tr:1498022230"
+        },
+        {
+          "a": "apple:tr:6786531455",
+          "answer": "a",
+          "b": "apple:tr:1130222050"
+        },
+        {
+          "a": "apple:tr:1576302599",
+          "answer": "a",
+          "b": "apple:tr:1804621939"
+        },
+        {
+          "a": "apple:tr:1600645668",
+          "answer": "b",
+          "b": "apple:tr:1546582968"
+        },
+        {
+          "a": "apple:tr:378277094",
+          "answer": "a",
+          "b": "apple:tr:1538285560"
+        },
+        {
+          "a": "apple:tr:1234850523",
+          "answer": "a",
+          "b": "apple:tr:1504630292"
+        },
+        {
+          "a": "apple:tr:1033068302",
+          "answer": "b",
+          "b": "apple:tr:1024336457"
+        },
+        {
+          "a": "apple:tr:1294628520",
+          "answer": "a",
+          "b": "apple:tr:576675807"
+        },
+        {
+          "a": "apple:tr:1539086414",
+          "answer": "b",
+          "b": "apple:tr:1536482652"
+        },
+        {
+          "a": "apple:tr:398118228",
+          "answer": "a",
+          "b": "apple:tr:1537253153"
+        },
+        {
+          "a": "apple:tr:1503288558",
+          "answer": "b",
+          "b": "apple:tr:1441281837"
+        },
+        {
+          "a": "apple:tr:1072279988",
+          "answer": "b",
+          "b": "apple:tr:1420545183"
+        },
+        {
+          "a": "apple:tr:1822722663",
+          "answer": "b",
+          "b": "apple:tr:1537252592"
+        },
+        {
+          "a": "apple:tr:6782046124",
+          "answer": "a",
+          "b": "apple:tr:1588017689"
+        },
+        {
+          "a": "apple:tr:1536268997",
+          "answer": "a",
+          "b": "apple:tr:1804636351"
+        },
+        {
+          "a": "apple:tr:1537251504",
+          "answer": "a",
+          "b": "apple:tr:1537331608"
+        },
+        {
+          "a": "apple:tr:1804676358",
+          "answer": "a",
+          "b": "apple:tr:1562780431"
+        },
+        {
+          "a": "apple:tr:969906388",
+          "answer": "a",
+          "b": "apple:tr:1555448454"
+        },
+        {
+          "a": "apple:tr:1144397118",
+          "answer": "a",
+          "b": "apple:tr:1068441643"
+        },
+        {
+          "a": "apple:tr:730903332",
+          "answer": "b",
+          "b": "apple:tr:1474793063"
+        },
+        {
+          "a": "apple:tr:1536460254",
+          "answer": "b",
+          "b": "apple:tr:1558065412"
+        },
+        {
+          "a": "apple:tr:1483941722",
+          "answer": "b",
+          "b": "apple:tr:74963378"
+        },
+        {
+          "a": "apple:tr:1535548884",
+          "answer": "a",
+          "b": "apple:tr:1227376617"
+        },
+        {
+          "a": "apple:tr:1537251780",
+          "answer": "a",
+          "b": "apple:tr:1112838203"
+        },
+        {
+          "a": "apple:tr:1728408651",
+          "answer": "b",
+          "b": "apple:tr:1047177065"
+        },
+        {
+          "a": "apple:tr:350341889",
+          "answer": "a",
+          "b": "apple:tr:1738866009"
+        },
+        {
+          "a": "apple:tr:988282749",
+          "answer": "a",
+          "b": "apple:tr:1550231281"
+        },
+        {
+          "a": "apple:tr:1537249240",
+          "answer": "b",
+          "b": "apple:tr:1804662307"
+        },
+        {
+          "a": "apple:tr:1634361549",
+          "answer": "b",
+          "b": "apple:tr:1605713094"
+        },
+        {
+          "a": "apple:tr:1536129191",
+          "answer": "a",
+          "b": "apple:tr:1586797917"
+        },
+        {
+          "a": "apple:tr:1544891588",
+          "answer": "b",
+          "b": "apple:tr:1821801224"
+        },
+        {
+          "a": "apple:tr:1258423705",
+          "answer": "a",
+          "b": "apple:tr:1537250251"
+        },
+        {
+          "a": "apple:tr:1550230067",
+          "answer": "b",
+          "b": "apple:tr:1889741674"
+        },
+        {
+          "a": "apple:tr:1727121181",
+          "answer": "a",
+          "b": "apple:tr:1472333776"
+        },
+        {
+          "a": "apple:tr:1889815276",
+          "answer": "a",
+          "b": "apple:tr:1487526752"
+        },
+        {
+          "a": "apple:tr:1795905600",
+          "answer": "a",
+          "b": "apple:tr:426884619"
+        },
+        {
+          "a": "apple:tr:1768188136",
+          "answer": "b",
+          "b": "apple:tr:672112045"
+        },
+        {
+          "a": "apple:tr:1333849728",
+          "answer": "a",
+          "b": "apple:tr:1447344522"
+        }
+      ]
     }
   },
   "epoch": "2026-10-25",
