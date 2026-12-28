@@ -430,6 +430,19 @@
       "type": "ep"
     },
     {
+      "artistDisplay": "大橋彩香",
+      "artistIds": [
+        "apple:ar:902911130"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/a2/e9/22/a2e922dd-fe89-6886-adf7-ace9b6d2d1a4/mzm.funktdcz.jpg/300x300bb.jpg",
+      "id": "apple:al:1054279810",
+      "latinSource": null,
+      "releaseDate": "2015-11-11",
+      "title": "おしえてブルースカイ - Single",
+      "titleLatin": null,
+      "type": "single"
+    },
+    {
       "artistDisplay": "A応P",
       "artistIds": [
         "apple:ar:879381975"
@@ -493,6 +506,19 @@
       "title": "TVアニメ『モンスター娘のいる日常』オリジナル・サウンドトラック",
       "titleLatin": null,
       "type": "album"
+    },
+    {
+      "artistDisplay": "大橋彩香",
+      "artistIds": [
+        "apple:ar:902911130"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/86/d3/68/86d36832-7be8-293d-7b7f-8e168f170efa/LACM-14428.jpg/300x300bb.jpg",
+      "id": "apple:al:1064020940",
+      "latinSource": null,
+      "releaseDate": "2015-12-09",
+      "title": "ヒトツニナリタイ - Single",
+      "titleLatin": null,
+      "type": "single"
     },
     {
       "artistDisplay": "コブクロ",
@@ -649,6 +675,19 @@
       "title": "Landscape - Single",
       "titleLatin": null,
       "type": "single"
+    },
+    {
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/dc/17/52/dc1752ad-17fc-5f3b-3676-d4b647dfbe03/LACA-9438.jpg/300x300bb.jpg",
+      "id": "apple:al:1074205616",
+      "latinSource": null,
+      "releaseDate": "2016-01-13",
+      "title": "TVアニメ『コメット・ルシファー』オリジナルサウンドトラック GIFT FROM GARDEN INDIGO",
+      "titleLatin": null,
+      "type": "compilation"
     },
     {
       "artistDisplay": "シシド・カフカ",
@@ -4600,6 +4639,32 @@
       "latinSource": null,
       "releaseDate": "2020-08-12",
       "title": "clearly",
+      "titleLatin": null,
+      "type": "album"
+    },
+    {
+      "artistDisplay": "fhána",
+      "artistIds": [
+        "apple:ar:516817774"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b4/83/2e/b4832ef3-25bd-8348-a80e-f58c6c1b3d4c/4540774144105_cover.jpg/300x300bb.jpg",
+      "id": "apple:al:1522667515",
+      "latinSource": null,
+      "releaseDate": "2015-10-28",
+      "title": "コメットルシファー ~The Seed and the Sower~ 【アニメ盤】 - EP",
+      "titleLatin": null,
+      "type": "ep"
+    },
+    {
+      "artistDisplay": "fhána",
+      "artistIds": [
+        "apple:ar:516817774"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/17/1e/b0171eff-0a8d-03f0-dfd3-de6094f7bc9e/4540774155576_cover.jpg/300x300bb.jpg",
+      "id": "apple:al:1522679094",
+      "latinSource": null,
+      "releaseDate": "2016-04-27",
+      "title": "What a Wonderful World Line",
       "titleLatin": null,
       "type": "album"
     },
@@ -13350,6 +13415,19 @@
       "type": "ep"
     },
     {
+      "artistDisplay": "Veil",
+      "artistIds": [
+        "apple:ar:1689055499"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/67/a8/6667a86f-904c-7e4b-b1b5-21c628030ce5/AMG-7020.jpg/300x300bb.jpg",
+      "id": "apple:al:1683294511",
+      "latinSource": null,
+      "releaseDate": "2010-10-27",
+      "title": "I miss you (TVアニメ「FORTUNE ARTERIAL ～赤い約束～」)",
+      "titleLatin": null,
+      "type": "album"
+    },
+    {
       "artistDisplay": "ディー・ダブリュー・ビー",
       "artistIds": [
         "apple:ar:446031022"
@@ -20341,6 +20419,19 @@
       "type": "album"
     },
     {
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/95/95/a99595fd-5a80-c7fc-0b1c-47afdea72df1/4562409330394.png/300x300bb.jpg",
+      "id": "apple:al:6820091788",
+      "latinSource": null,
+      "releaseDate": "2015-12-23",
+      "title": "Joy Heart",
+      "titleLatin": null,
+      "type": "album"
+    },
+    {
       "artistDisplay": "pe'zmoku",
       "artistIds": [
         "apple:ar:267858523"
@@ -23006,6 +23097,12 @@
       "id": "apple:ar:1681043282",
       "latinSource": null,
       "name": "The 13th tailor",
+      "nameLatin": null
+    },
+    {
+      "id": "apple:ar:1689055499",
+      "latinSource": null,
+      "name": "Veil",
       "nameLatin": null
     },
     {
@@ -26543,7 +26640,7 @@
       "nameLatin": null
     }
   ],
-  "catalogVersion": "2026-11-30.0639bdee",
+  "catalogVersion": "2026-12-28.57df7bb1",
   "franchises": [
     {
       "id": "anime:fr:100_man_no_inochi_no_ue_ni_ore_wa_tatteiru",
@@ -27463,6 +27560,13 @@
       ]
     },
     {
+      "id": "anime:fr:comet_lucifer",
+      "name": "Comet Lucifer",
+      "search": [
+        "cometlucifer"
+      ]
+    },
+    {
       "id": "anime:fr:conception",
       "name": "Conception",
       "search": [
@@ -28007,6 +28111,13 @@
         "fullmetalalchemistbrotherhod",
         "haganenorenkinjutsushi",
         "haganenorenkinjutsushi2009"
+      ]
+    },
+    {
+      "id": "anime:fr:fortune_arterial_akai_yakusoku",
+      "name": "Fortune Arterial: Akai Yakusoku",
+      "search": [
+        "fortsunearterialakaiyakusoku"
       ]
     },
     {
@@ -32725,7 +32836,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-30T22:32:12Z",
+  "generatedAt": "2026-12-28T20:00:18Z",
   "provider": "apple",
   "schemaVersion": 1,
   "snapshots": [
@@ -32772,6 +32883,10 @@
     {
       "fetchedAt": "2026-11-30T22:32:12Z",
       "id": "2026-11-30T223212Z"
+    },
+    {
+      "fetchedAt": "2026-12-28T20:00:18Z",
+      "id": "2026-12-28T200018Z"
     }
   ],
   "storefront": "jp",
@@ -34885,6 +35000,118 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:1054279810",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": 1,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "大橋彩香",
+      "artistIds": [
+        "apple:ar:902911130"
+      ],
+      "durationMs": 321133,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1054280351",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/89/0f/eb/890feb4c-1558-528b-ca5d-47019a574df3/mzaf_3009039191826091161.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-11-11",
+      "search": {
+        "artist": [
+          "ayakaohashi",
+          "大橋彩香"
+        ],
+        "title": [
+          "oshietebluesky",
+          "おしえてぶるーすかい"
+        ]
+      },
+      "songKey": "おしえてぶるーすかい|apple:ar:902911130",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%97%E3%81%88%E3%81%A6%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B9%E3%82%AB%E3%82%A4/1054279810?i=1054280351",
+      "title": "おしえてブルースカイ",
+      "titleLatin": "Oshiete Blue Sky"
+    },
+    {
+      "albumId": "apple:al:1054279810",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": 3,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "大橋彩香",
+      "artistIds": [
+        "apple:ar:902911130"
+      ],
+      "durationMs": 284867,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1054280352",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/59/8b/7c/598b7c40-3133-20bf-f38f-b98b04d27bdb/mzaf_3514981409249242050.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-11-11",
+      "search": {
+        "artist": [
+          "ayakaohashi",
+          "大橋彩香"
+        ],
+        "title": [
+          "hadashinomamademokowakunai",
+          "裸足のままでもこわくない"
+        ]
+      },
+      "songKey": "裸足のままでもこわくない|apple:ar:902911130",
+      "storeUrl": "https://music.apple.com/jp/album/%E8%A3%B8%E8%B6%B3%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7%E3%82%82%E3%81%93%E3%82%8F%E3%81%8F%E3%81%AA%E3%81%84/1054279810?i=1054280352",
+      "title": "裸足のままでもこわくない",
+      "titleLatin": "Hadashi no Mama Demo Kowakunai"
+    },
+    {
       "albumId": "apple:al:1054841129",
       "anime": {
         "franchiseIds": [
@@ -35213,6 +35440,62 @@
       "storeUrl": "https://music.apple.com/jp/album/%E7%8B%A9%E3%82%8A%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F/1058781578?i=1058782353",
       "title": "狩りたかった",
       "titleLatin": "Karitakatta"
+    },
+    {
+      "albumId": "apple:al:1064020940",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": 5,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "大橋彩香",
+      "artistIds": [
+        "apple:ar:902911130"
+      ],
+      "durationMs": 301267,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1064020941",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music7/v4/9d/be/6b/9dbe6ba0-4965-5b2e-364d-497b0aff52a2/mzaf_1156751351462015236.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-12-09",
+      "search": {
+        "artist": [
+          "ayakaohashi",
+          "大橋彩香"
+        ],
+        "title": [
+          "hitotsuninaritai",
+          "ひとつになりたい"
+        ]
+      },
+      "songKey": "ひとつになりたい|apple:ar:902911130",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%83%92%E3%83%88%E3%83%84%E3%83%8B%E3%83%8A%E3%83%AA%E3%82%BF%E3%82%A4/1064020940?i=1064020941",
+      "title": "ヒトツニナリタイ",
+      "titleLatin": "Hitotsu ni Naritai"
     },
     {
       "albumId": "apple:al:1064440713",
@@ -35995,6 +36278,61 @@
       "songKey": "landscape|apple:ar:807899875",
       "storeUrl": "https://music.apple.com/jp/album/landscape/1072629617?i=1072629618",
       "title": "Landscape",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1074205616",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": 2,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "durationMs": 92880,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1074206393",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/76/d3/93/76d393d7-e8b5-dbe3-add3-0f649639cea0/mzaf_7009608123105432987.plus.aac.p.m4a"
+      },
+      "releaseDate": "2016-01-13",
+      "search": {
+        "artist": [
+          "true"
+        ],
+        "title": [
+          "evolve",
+          "evolvetvshize"
+        ]
+      },
+      "songKey": "evolve|apple:ar:1139014441",
+      "storeUrl": "https://music.apple.com/jp/album/evolve-tv-size/1074205616?i=1074206393",
+      "title": "evolve(TV size)",
       "titleLatin": null
     },
     {
@@ -55677,6 +56015,171 @@
       "storeUrl": "https://music.apple.com/jp/album/over-and-over/1522410351?i=1522410357",
       "title": "over and over",
       "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1522667515",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": 1,
+            "type": "OP"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "fhána",
+      "artistIds": [
+        "apple:ar:516817774"
+      ],
+      "durationMs": 246000,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1522667521",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/63/3f/d0633faa-23c1-1967-f20c-4f93b6b60348/mzaf_11433139137703300876.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-10-28",
+      "search": {
+        "artist": [
+          "fhana"
+        ],
+        "title": [
+          "cometluciferthesedandthesower",
+          "こめっとるしふぁーthesedandthesower"
+        ]
+      },
+      "songKey": "こめっとるしふぁーtheseedandthesower|apple:ar:516817774",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%A1%E3%83%83%E3%83%88%E3%83%AB%E3%82%B7%E3%83%95%E3%82%A1%E3%83%BC-the-seed-and-the-sower/1522667515?i=1522667521",
+      "title": "コメットルシファー ~The Seed and the Sower~",
+      "titleLatin": "Comet Lucifer ~The Seed and the Sower~"
+    },
+    {
+      "albumId": "apple:al:1522667515",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": null,
+            "type": "IN"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "fhána",
+      "artistIds": [
+        "apple:ar:516817774"
+      ],
+      "durationMs": 278000,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1522667833",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/f4/50/51f45020-8251-d8a0-ab6d-6ee028ab985b/mzaf_4927697879510464369.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-10-28",
+      "search": {
+        "artist": [
+          "fhana"
+        ],
+        "title": [
+          "cosmosnoyoni",
+          "こすもすのように"
+        ]
+      },
+      "songKey": "こすもすのように|apple:ar:516817774",
+      "storeUrl": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB/1522667515?i=1522667833",
+      "title": "コスモスのように",
+      "titleLatin": "Cosmos no You ni"
+    },
+    {
+      "albumId": "apple:al:1522679094",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": 4,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "fhána",
+      "artistIds": [
+        "apple:ar:516817774"
+      ],
+      "durationMs": 274000,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1522679586",
+      "latinSource": "provider",
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/89/a0/9489a011-284e-95c1-d03f-e3989e0c41b0/mzaf_9699860105529176866.plus.aac.p.m4a"
+      },
+      "releaseDate": "2016-04-27",
+      "search": {
+        "artist": [
+          "fhana"
+        ],
+        "title": [
+          "tsuiokunokanata",
+          "追憶のかなた"
+        ]
+      },
+      "songKey": "追憶のかなた|apple:ar:516817774",
+      "storeUrl": "https://music.apple.com/jp/album/%E8%BF%BD%E6%86%B6%E3%81%AE%E3%81%8B%E3%81%AA%E3%81%9F/1522679094?i=1522679586",
+      "title": "追憶のかなた",
+      "titleLatin": "Tsuioku no Kanata"
     },
     {
       "albumId": "apple:al:1522829999",
@@ -96456,6 +96959,225 @@
       "titleLatin": null
     },
     {
+      "albumId": "apple:al:1683294511",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:fortune_arterial_akai_yakusoku"
+        ],
+        "themes": [
+          {
+            "anime": "Fortune Arterial: Akai Yakusoku",
+            "cover": {
+              "large": "anime/large-cover/rYYlpNZ9cRUm3U7rNS4tfwQmZKbRymPEZFVP6Rlo.png",
+              "small": "anime/small-cover/ljPBf8DQqpBvfugqQq0PkKmPVvIIdOGYITq9Pm39.avif"
+            },
+            "sequence": 1,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "Veil",
+      "artistIds": [
+        "apple:ar:1689055499"
+      ],
+      "durationMs": 207427,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1683294512",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f3/0c/cb/f30ccbeb-0369-9219-1954-80ce7acdc64d/mzaf_6698533329090007378.plus.aac.p.m4a"
+      },
+      "releaseDate": "2010-10-27",
+      "search": {
+        "artist": [
+          "aoitada",
+          "veil"
+        ],
+        "title": [
+          "imisshotheorigin"
+        ]
+      },
+      "songKey": "imissyoutheorigin|apple:ar:1689055499",
+      "storeUrl": "https://music.apple.com/jp/album/i-miss-you-the-origin/1683294511?i=1683294512",
+      "title": "I miss you -the origin-",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1683294511",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:fortune_arterial_akai_yakusoku"
+        ],
+        "themes": [
+          {
+            "anime": "Fortune Arterial: Akai Yakusoku",
+            "cover": {
+              "large": "anime/large-cover/rYYlpNZ9cRUm3U7rNS4tfwQmZKbRymPEZFVP6Rlo.png",
+              "small": "anime/small-cover/ljPBf8DQqpBvfugqQq0PkKmPVvIIdOGYITq9Pm39.avif"
+            },
+            "sequence": 5,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "Veil",
+      "artistIds": [
+        "apple:ar:1689055499"
+      ],
+      "durationMs": 206760,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1683294514",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/aa/06/59/aa06598a-99c1-ade1-8fd3-3766a32dded0/mzaf_3524186328447731512.plus.aac.p.m4a"
+      },
+      "releaseDate": "2010-10-27",
+      "search": {
+        "artist": [
+          "veil"
+        ],
+        "title": [
+          "imisshomisuzusolo"
+        ]
+      },
+      "songKey": "imissyoumisuzusolo|apple:ar:1689055499",
+      "storeUrl": "https://music.apple.com/jp/album/i-miss-you-misuzu-solo/1683294511?i=1683294514",
+      "title": "I miss you misuzu solo",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1683294511",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:fortune_arterial_akai_yakusoku"
+        ],
+        "themes": [
+          {
+            "anime": "Fortune Arterial: Akai Yakusoku",
+            "cover": {
+              "large": "anime/large-cover/rYYlpNZ9cRUm3U7rNS4tfwQmZKbRymPEZFVP6Rlo.png",
+              "small": "anime/small-cover/ljPBf8DQqpBvfugqQq0PkKmPVvIIdOGYITq9Pm39.avif"
+            },
+            "sequence": 2,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "Veil",
+      "artistIds": [
+        "apple:ar:1689055499"
+      ],
+      "durationMs": 207227,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1683294516",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a4/d0/49/a4d04944-d1c7-57ba-86e6-fa19f1da2a5a/mzaf_14443280586705953042.plus.aac.p.m4a"
+      },
+      "releaseDate": "2010-10-27",
+      "search": {
+        "artist": [
+          "aoitada",
+          "veil"
+        ],
+        "title": [
+          "imisshoaoitomisuzu"
+        ]
+      },
+      "songKey": "imissyouaoitomisuzu|apple:ar:1689055499",
+      "storeUrl": "https://music.apple.com/jp/album/i-miss-you-aoi-to-misuzu/1683294511?i=1683294516",
+      "title": "I miss you Aoi to misuzu",
+      "titleLatin": null
+    },
+    {
+      "albumId": "apple:al:1683294511",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:fortune_arterial_akai_yakusoku"
+        ],
+        "themes": [
+          {
+            "anime": "Fortune Arterial: Akai Yakusoku",
+            "cover": {
+              "large": "anime/large-cover/rYYlpNZ9cRUm3U7rNS4tfwQmZKbRymPEZFVP6Rlo.png",
+              "small": "anime/small-cover/ljPBf8DQqpBvfugqQq0PkKmPVvIIdOGYITq9Pm39.avif"
+            },
+            "sequence": 6,
+            "type": "ED"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "Veil",
+      "artistIds": [
+        "apple:ar:1689055499"
+      ],
+      "durationMs": 207560,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:1683294518",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/92/07/05/92070584-051f-ea4c-9b6d-e5da0d8ff666/mzaf_14476576908320145455.plus.aac.p.m4a"
+      },
+      "releaseDate": "2010-10-27",
+      "search": {
+        "artist": [
+          "aoitada",
+          "veil"
+        ],
+        "title": [
+          "imisshoaoisolo"
+        ]
+      },
+      "songKey": "imissyouaoisolo|apple:ar:1689055499",
+      "storeUrl": "https://music.apple.com/jp/album/i-miss-you-aoi-solo/1683294511?i=1683294518",
+      "title": "I miss you Aoi solo",
+      "titleLatin": null
+    },
+    {
       "albumId": "apple:al:1683295514",
       "anime": {
         "franchiseIds": [
@@ -130649,6 +131371,60 @@
       "storeUrl": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%8A%B1%E3%81%AE%E8%89%B2/6813318544?i=6813320397",
       "title": "あなたの花の色",
       "titleLatin": "Anata no Hana no Iro"
+    },
+    {
+      "albumId": "apple:al:6820091788",
+      "anime": {
+        "franchiseIds": [
+          "anime:fr:comet_lucifer"
+        ],
+        "themes": [
+          {
+            "anime": "Comet Lucifer",
+            "cover": {
+              "large": "anime/large-cover/XgCy33yGIFfVCMcYWmtOl1kVNqYFdz4Qgue9fvYL.png",
+              "small": "anime/small-cover/20avPipWsjxKie5NGk0oYdOqKBea1cVvbarwmfdw.avif"
+            },
+            "sequence": null,
+            "type": "IN"
+          }
+        ],
+        "tiers": {
+          "musica": "dificil",
+          "titulo": "dificil"
+        }
+      },
+      "artistDisplay": "TRUE",
+      "artistIds": [
+        "apple:ar:1139014441"
+      ],
+      "durationMs": 255733,
+      "eligible": {
+        "daily": true,
+        "reason": null
+      },
+      "explicit": false,
+      "id": "apple:tr:6820091803",
+      "latinSource": null,
+      "popularity": 0.3333,
+      "preview": {
+        "durationSec": 30,
+        "startSec": 0,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/bd/be/00bdbe72-a8ab-926e-e538-7413c550da4b/mzaf_14306737116712342926.plus.aac.p.m4a"
+      },
+      "releaseDate": "2015-12-23",
+      "search": {
+        "artist": [
+          "true"
+        ],
+        "title": [
+          "storyoflucifer"
+        ]
+      },
+      "songKey": "storyoflucifer|apple:ar:1139014441",
+      "storeUrl": "https://music.apple.com/jp/album/story-of-lucifer/6820091788?i=6820091803",
+      "title": "Story of Lucifer",
+      "titleLatin": null
     },
     {
       "albumId": "apple:al:6825000534",

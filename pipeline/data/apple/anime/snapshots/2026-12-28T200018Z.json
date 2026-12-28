@@ -1,0 +1,597 @@
+{
+  "anime": [
+    {
+      "levels": {
+        "mal": 4
+      },
+      "malId": 44069,
+      "name": "Xian Wang de Richang Shenghuo 2",
+      "season": "fall",
+      "series": [
+        {
+          "name": "Xian Wang de Richang Shenghuo",
+          "slug": "xian_wang_de_richang_shenghuo"
+        }
+      ],
+      "slug": "xian_wang_de_richang_shenghuo_2",
+      "synonyms": [
+        "The Daily Life of the Immortal King Season 2",
+        "仙王的日常生活 第二季",
+        "The Daily Life of the Immortal King 2"
+      ],
+      "themes": [
+        {
+          "artists": [
+            "Liao Jialin"
+          ],
+          "levels": {
+            "animethemes": 3
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Arrival",
+          "stats": {
+            "animethemes": 28
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Wang Xinyu"
+          ],
+          "levels": {
+            "animethemes": 1
+          },
+          "result": "no-artist",
+          "sequence": null,
+          "song": "Around the Stars",
+          "stats": {
+            "animethemes": 7
+          },
+          "track": null,
+          "type": "ED"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "levels": {
+        "mal": 3
+      },
+      "malId": 31318,
+      "name": "Comet Lucifer",
+      "season": "fall",
+      "series": [],
+      "slug": "comet_lucifer",
+      "synonyms": [],
+      "themes": [
+        {
+          "artists": [
+            "fhána"
+          ],
+          "levels": {
+            "animethemes": 3
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "The Seed and the Sower",
+          "stats": {
+            "animethemes": 39
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Ayaka Oohashi",
+            "大橋彩香"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "Oshiete Blue Sky",
+          "stats": {
+            "animethemes": 2,
+            "anisongdb": 21.0
+          },
+          "track": "1054280351",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "TRUE"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "evolve",
+          "stats": {
+            "animethemes": 3,
+            "anisongdb": 20.0
+          },
+          "track": "1074206393",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Ayaka Oohashi",
+            "大橋彩香"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 1
+          },
+          "result": "matched",
+          "sequence": 3,
+          "song": "Hadashi no Mama Demo Kowakunai",
+          "stats": {
+            "animethemes": 2,
+            "anisongdb": 18.0
+          },
+          "track": "1054280352",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "fhána"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 4,
+          "song": "Tsuioku no Kanata",
+          "stats": {
+            "animethemes": 2,
+            "anisongdb": 27.0
+          },
+          "track": "1522679586",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Ayaka Oohashi",
+            "大橋彩香"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": 5,
+          "song": "Hitotsu ni Naritai",
+          "stats": {
+            "animethemes": 3,
+            "anisongdb": 20.0
+          },
+          "track": "1064020941",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "fhána"
+          ],
+          "levels": {
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "Comet Lucifer ~The Seed and the Sower~",
+          "stats": {
+            "anisongdb": 34.0
+          },
+          "track": "1522667521",
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "fhána"
+          ],
+          "levels": {
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Cosmos no You ni",
+          "stats": {
+            "anisongdb": 26.0
+          },
+          "track": "1522667833",
+          "type": "IN"
+        },
+        {
+          "artists": [
+            "TRUE"
+          ],
+          "levels": {
+            "anisongdb": 2
+          },
+          "result": "matched",
+          "sequence": null,
+          "song": "Story of Lucifer",
+          "stats": {
+            "anisongdb": 20.0
+          },
+          "track": "6820091803",
+          "type": "IN"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "levels": {
+        "mal": 3
+      },
+      "malId": 8536,
+      "name": "Fortune Arterial: Akai Yakusoku",
+      "season": "fall",
+      "series": [],
+      "slug": "fortune_arterial_akai_yakusoku",
+      "synonyms": [],
+      "themes": [
+        {
+          "artists": [
+            "lia"
+          ],
+          "levels": {
+            "animethemes": 4,
+            "anisongdb": 3
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "Kizunairo",
+          "stats": {
+            "animethemes": 40,
+            "anisongdb": 37.0
+          },
+          "track": null,
+          "type": "OP"
+        },
+        {
+          "artists": [
+            "Aoi Tada",
+            "Veil"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 1,
+          "song": "I miss you -the origin-",
+          "stats": {
+            "animethemes": 6,
+            "anisongdb": 32.0
+          },
+          "track": "1683294512",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Aoi Tada",
+            "Veil"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 2,
+          "song": "I miss you Aoi to misuzu",
+          "stats": {
+            "animethemes": 1,
+            "anisongdb": 34.0
+          },
+          "track": "1683294516",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Aoi Tada",
+            "Veil"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 3
+          },
+          "result": "ambiguous",
+          "sequence": 3,
+          "song": "I miss you (Gt. Ver. Misuzu to Aoi)",
+          "stats": {
+            "animethemes": 1,
+            "anisongdb": 33.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Aoi Tada",
+            "Veil"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 3
+          },
+          "result": "ambiguous",
+          "sequence": 4,
+          "song": "I miss you (Gt. Ver. Aoi to Misuzu)",
+          "stats": {
+            "animethemes": 2,
+            "anisongdb": 32.0
+          },
+          "track": null,
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Veil"
+          ],
+          "levels": {
+            "animethemes": 0,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 5,
+          "song": "I miss you Misuzu Solo",
+          "stats": {
+            "animethemes": 1,
+            "anisongdb": 32.0
+          },
+          "track": "1683294514",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Aoi Tada",
+            "Veil"
+          ],
+          "levels": {
+            "animethemes": 1,
+            "anisongdb": 3
+          },
+          "result": "matched",
+          "sequence": 6,
+          "song": "I miss you Aoi Solo",
+          "stats": {
+            "animethemes": 3,
+            "anisongdb": 33.0
+          },
+          "track": "1683294518",
+          "type": "ED"
+        },
+        {
+          "artists": [
+            "Veil"
+          ],
+          "levels": {
+            "anisongdb": 1
+          },
+          "result": "no-match",
+          "sequence": null,
+          "song": "Akai Yakusoku",
+          "stats": {
+            "anisongdb": 16.0
+          },
+          "track": null,
+          "type": "IN"
+        }
+      ],
+      "year": 2010
+    }
+  ],
+  "artists": {
+    "1139014441": {
+      "artistName": "TRUE"
+    },
+    "1218079285": {
+      "artistName": "Lia"
+    },
+    "1577254663": {
+      "artistName": "LIA"
+    },
+    "1689055499": {
+      "artistName": "Veil"
+    },
+    "516817774": {
+      "artistName": "fhána"
+    },
+    "902911130": {
+      "artistName": "Ayaka Ohashi"
+    }
+  },
+  "fetchedAt": "2026-12-28T20:00:18Z",
+  "id": "2026-12-28T200018Z",
+  "provider": "apple",
+  "resolved": {
+    "Liao Jialin": [],
+    "Veil": [
+      "1689055499"
+    ],
+    "Wang Xinyu": [],
+    "lia": [
+      "1218079285",
+      "1577254663"
+    ]
+  },
+  "storefront": "jp",
+  "tracks": {
+    "1054280351": {
+      "artistId": "902911130",
+      "artistName": "大橋彩香",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/a2/e9/22/a2e922dd-fe89-6886-adf7-ace9b6d2d1a4/mzm.funktdcz.jpg/100x100bb.jpg",
+      "collectionId": "1054279810",
+      "collectionName": "おしえてブルースカイ - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/89/0f/eb/890feb4c-1558-528b-ca5d-47019a574df3/mzaf_3009039191826091161.plus.aac.p.m4a",
+      "releaseDate": "2015-11-11T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1054280351",
+      "trackName": "おしえてブルースカイ",
+      "trackTimeMillis": 321133,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%97%E3%81%88%E3%81%A6%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B9%E3%82%AB%E3%82%A4/1054279810?i=1054280351&uo=4"
+    },
+    "1054280352": {
+      "artistId": "902911130",
+      "artistName": "大橋彩香",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/a2/e9/22/a2e922dd-fe89-6886-adf7-ace9b6d2d1a4/mzm.funktdcz.jpg/100x100bb.jpg",
+      "collectionId": "1054279810",
+      "collectionName": "おしえてブルースカイ - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/59/8b/7c/598b7c40-3133-20bf-f38f-b98b04d27bdb/mzaf_3514981409249242050.plus.aac.p.m4a",
+      "releaseDate": "2015-11-11T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1054280352",
+      "trackName": "裸足のままでもこわくない",
+      "trackTimeMillis": 284867,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E8%A3%B8%E8%B6%B3%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7%E3%82%82%E3%81%93%E3%82%8F%E3%81%8F%E3%81%AA%E3%81%84/1054279810?i=1054280352&uo=4"
+    },
+    "1064020941": {
+      "artistId": "902911130",
+      "artistName": "大橋彩香",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/86/d3/68/86d36832-7be8-293d-7b7f-8e168f170efa/LACM-14428.jpg/100x100bb.jpg",
+      "collectionId": "1064020940",
+      "collectionName": "ヒトツニナリタイ - Single",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music7/v4/9d/be/6b/9dbe6ba0-4965-5b2e-364d-497b0aff52a2/mzaf_1156751351462015236.plus.aac.p.m4a",
+      "releaseDate": "2015-12-09T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1064020941",
+      "trackName": "ヒトツニナリタイ",
+      "trackTimeMillis": 301267,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%83%92%E3%83%88%E3%83%84%E3%83%8B%E3%83%8A%E3%83%AA%E3%82%BF%E3%82%A4/1064020940?i=1064020941&uo=4"
+    },
+    "1074206393": {
+      "artistId": "1139014441",
+      "artistName": "TRUE",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/dc/17/52/dc1752ad-17fc-5f3b-3676-d4b647dfbe03/LACA-9438.jpg/100x100bb.jpg",
+      "collectionArtistName": "Various Artists",
+      "collectionId": "1074205616",
+      "collectionName": "TVアニメ『コメット・ルシファー』オリジナルサウンドトラック GIFT FROM GARDEN INDIGO",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/76/d3/93/76d393d7-e8b5-dbe3-add3-0f649639cea0/mzaf_7009608123105432987.plus.aac.p.m4a",
+      "releaseDate": "2016-01-13T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1074206393",
+      "trackName": "evolve(TV size)",
+      "trackTimeMillis": 92880,
+      "trackViewUrl": "https://music.apple.com/jp/album/evolve-tv-size/1074205616?i=1074206393&uo=4"
+    },
+    "1522667521": {
+      "artistId": "516817774",
+      "artistName": "fhána",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b4/83/2e/b4832ef3-25bd-8348-a80e-f58c6c1b3d4c/4540774144105_cover.jpg/100x100bb.jpg",
+      "collectionId": "1522667515",
+      "collectionName": "コメットルシファー ~The Seed and the Sower~ 【アニメ盤】 - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/63/3f/d0633faa-23c1-1967-f20c-4f93b6b60348/mzaf_11433139137703300876.plus.aac.p.m4a",
+      "releaseDate": "2015-10-28T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1522667521",
+      "trackName": "コメットルシファー ~The Seed and the Sower~",
+      "trackTimeMillis": 246000,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%A1%E3%83%83%E3%83%88%E3%83%AB%E3%82%B7%E3%83%95%E3%82%A1%E3%83%BC-the-seed-and-the-sower/1522667515?i=1522667521&uo=4"
+    },
+    "1522667833": {
+      "artistId": "516817774",
+      "artistName": "fhána",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b4/83/2e/b4832ef3-25bd-8348-a80e-f58c6c1b3d4c/4540774144105_cover.jpg/100x100bb.jpg",
+      "collectionId": "1522667515",
+      "collectionName": "コメットルシファー ~The Seed and the Sower~ 【アニメ盤】 - EP",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/f4/50/51f45020-8251-d8a0-ab6d-6ee028ab985b/mzaf_4927697879510464369.plus.aac.p.m4a",
+      "releaseDate": "2015-10-28T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1522667833",
+      "trackName": "コスモスのように",
+      "trackTimeMillis": 278000,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB/1522667515?i=1522667833&uo=4"
+    },
+    "1522679586": {
+      "artistId": "516817774",
+      "artistName": "fhána",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/17/1e/b0171eff-0a8d-03f0-dfd3-de6094f7bc9e/4540774155576_cover.jpg/100x100bb.jpg",
+      "collectionId": "1522679094",
+      "collectionName": "What a Wonderful World Line",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/89/a0/9489a011-284e-95c1-d03f-e3989e0c41b0/mzaf_9699860105529176866.plus.aac.p.m4a",
+      "releaseDate": "2016-04-27T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1522679586",
+      "trackName": "追憶のかなた",
+      "trackTimeMillis": 274000,
+      "trackViewUrl": "https://music.apple.com/jp/album/%E8%BF%BD%E6%86%B6%E3%81%AE%E3%81%8B%E3%81%AA%E3%81%9F/1522679094?i=1522679586&uo=4"
+    },
+    "1683294512": {
+      "artistId": "1689055499",
+      "artistName": "Veil",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/67/a8/6667a86f-904c-7e4b-b1b5-21c628030ce5/AMG-7020.jpg/100x100bb.jpg",
+      "collectionId": "1683294511",
+      "collectionName": "I miss you (TVアニメ「FORTUNE ARTERIAL ～赤い約束～」)",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f3/0c/cb/f30ccbeb-0369-9219-1954-80ce7acdc64d/mzaf_6698533329090007378.plus.aac.p.m4a",
+      "releaseDate": "2010-10-27T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1683294512",
+      "trackName": "I miss you -the origin-",
+      "trackTimeMillis": 207427,
+      "trackViewUrl": "https://music.apple.com/jp/album/i-miss-you-the-origin/1683294511?i=1683294512&uo=4"
+    },
+    "1683294514": {
+      "artistId": "1689055499",
+      "artistName": "Veil",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/67/a8/6667a86f-904c-7e4b-b1b5-21c628030ce5/AMG-7020.jpg/100x100bb.jpg",
+      "collectionId": "1683294511",
+      "collectionName": "I miss you (TVアニメ「FORTUNE ARTERIAL ～赤い約束～」)",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/aa/06/59/aa06598a-99c1-ade1-8fd3-3766a32dded0/mzaf_3524186328447731512.plus.aac.p.m4a",
+      "releaseDate": "2010-10-27T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1683294514",
+      "trackName": "I miss you misuzu solo",
+      "trackTimeMillis": 206760,
+      "trackViewUrl": "https://music.apple.com/jp/album/i-miss-you-misuzu-solo/1683294511?i=1683294514&uo=4"
+    },
+    "1683294516": {
+      "artistId": "1689055499",
+      "artistName": "Veil",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/67/a8/6667a86f-904c-7e4b-b1b5-21c628030ce5/AMG-7020.jpg/100x100bb.jpg",
+      "collectionId": "1683294511",
+      "collectionName": "I miss you (TVアニメ「FORTUNE ARTERIAL ～赤い約束～」)",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a4/d0/49/a4d04944-d1c7-57ba-86e6-fa19f1da2a5a/mzaf_14443280586705953042.plus.aac.p.m4a",
+      "releaseDate": "2010-10-27T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1683294516",
+      "trackName": "I miss you Aoi to misuzu",
+      "trackTimeMillis": 207227,
+      "trackViewUrl": "https://music.apple.com/jp/album/i-miss-you-aoi-to-misuzu/1683294511?i=1683294516&uo=4"
+    },
+    "1683294518": {
+      "artistId": "1689055499",
+      "artistName": "Veil",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/67/a8/6667a86f-904c-7e4b-b1b5-21c628030ce5/AMG-7020.jpg/100x100bb.jpg",
+      "collectionId": "1683294511",
+      "collectionName": "I miss you (TVアニメ「FORTUNE ARTERIAL ～赤い約束～」)",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/92/07/05/92070584-051f-ea4c-9b6d-e5da0d8ff666/mzaf_14476576908320145455.plus.aac.p.m4a",
+      "releaseDate": "2010-10-27T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "1683294518",
+      "trackName": "I miss you Aoi solo",
+      "trackTimeMillis": 207560,
+      "trackViewUrl": "https://music.apple.com/jp/album/i-miss-you-aoi-solo/1683294511?i=1683294518&uo=4"
+    },
+    "6820091803": {
+      "artistId": "1139014441",
+      "artistName": "TRUE",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/95/95/a99595fd-5a80-c7fc-0b1c-47afdea72df1/4562409330394.png/100x100bb.jpg",
+      "collectionId": "6820091788",
+      "collectionName": "Joy Heart",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/bd/be/00bdbe72-a8ab-926e-e538-7413c550da4b/mzaf_14306737116712342926.plus.aac.p.m4a",
+      "releaseDate": "2015-12-23T12:00:00Z",
+      "trackExplicitness": "notExplicit",
+      "trackId": "6820091803",
+      "trackName": "Story of Lucifer",
+      "trackTimeMillis": 255733,
+      "trackViewUrl": "https://music.apple.com/jp/album/story-of-lucifer/6820091788?i=6820091803&uo=4"
+    }
+  }
+}
